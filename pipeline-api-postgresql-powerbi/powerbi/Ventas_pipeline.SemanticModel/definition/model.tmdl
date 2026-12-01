@@ -1,0 +1,17 @@
+model Model
+	culture: es-AR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-AR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["CarpetaDatos", "fact_ventas", "dim_fecha", "control_cargas", "control_calidad"]
+
+ref table fact_ventas
+ref table dim_fecha
+ref table control_cargas
+ref table control_calidad
+

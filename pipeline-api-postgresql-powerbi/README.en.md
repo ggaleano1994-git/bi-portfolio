@@ -60,7 +60,13 @@ pip install -r requirements.txt
 python ejecutar_demo.py          # full demo: mock API + two loads
 ```
 
-Power BI model, DAX measures and page layout: [`powerbi/Guia_Power_BI.md`](./powerbi/Guia_Power_BI.md) (in Spanish).
+## Power BI report
+
+`powerbi/Ventas_pipeline.pbip` is a **Power BI project** (TMDL semantic model + PBIR report, plain text and versioned in Git) on top of the `rpt` layer: star schema, 9 DAX measures and two pages (sales in ARS and USD; data quality and run log). How to open it and the DAX measures: [`powerbi/Guia_Power_BI.md`](./powerbi/Guia_Power_BI.md) (in Spanish).
+
+![Sales in pesos and dollars](./Capturas/Tablero_PowerBI_ventas.png)
+
+![Data quality and run log](./Capturas/Tablero_PowerBI_calidad.png)
 
 ## Tech stack
 

@@ -1,0 +1,49 @@
+table control_calidad
+	lineageTag: 79587387-f6dc-49a9-9dc6-b54594d93c99
+
+	column id_carga
+		dataType: int64
+		formatString: 0
+		lineageTag: c29ef475-9597-400b-aa32-f697c7f89b93
+		summarizeBy: none
+		sourceColumn: id_carga
+
+		annotation SummarizationSetBy = Automatic
+
+	column control
+		dataType: string
+		lineageTag: 0f26d18d-ad9e-439b-a38e-346862d04bb2
+		summarizeBy: none
+		sourceColumn: control
+
+		annotation SummarizationSetBy = Automatic
+
+	column resultado
+		dataType: string
+		lineageTag: 1a1a2585-40d4-42e0-9782-61a2e6b72c43
+		summarizeBy: none
+		sourceColumn: resultado
+
+		annotation SummarizationSetBy = Automatic
+
+	column casos
+		dataType: int64
+		formatString: #,0
+		lineageTag: 4b59d442-036f-4f77-a0d2-b13c7c744e26
+		summarizeBy: sum
+		sourceColumn: casos
+
+		annotation SummarizationSetBy = Automatic
+
+	partition control_calidad = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "control_calidad.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"id_carga", Int64.Type}, {"control", type text}, {"resultado", type text}, {"casos", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

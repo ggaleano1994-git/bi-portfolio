@@ -1,0 +1,5 @@
+expression CarpetaDatos = "C:\Demo\pipeline-api-postgresql-powerbi\powerbi\datos\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: f78e2079-1b43-4b14-a8fe-37730817c038
+
+	annotation PBI_ResultType = Text
+

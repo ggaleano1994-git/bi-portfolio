@@ -1,0 +1,11 @@
+id_carga,control,resultado,casos
+1,Días con cotización del día hábil anterior,INFO,13
+1,Días sin cotización,OK,0
+1,Ventas en rpt.fact_ventas sin importe en USD,OK,0
+1,Órdenes con importe menor o igual a cero,OK,0
+1,Órdenes repetidas en stg.ordenes,OK,0
+2,Días con cotización del día hábil anterior,INFO,31
+2,Días sin cotización,OK,0
+2,Ventas en rpt.fact_ventas sin importe en USD,OK,0
+2,Órdenes con importe menor o igual a cero,OK,0
+2,Órdenes repetidas en stg.ordenes,OK,0

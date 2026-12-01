@@ -1,0 +1,107 @@
+table control_cargas
+	lineageTag: 14ded2e6-62b8-4ed3-9f63-1d9c5a6c2a3f
+
+	column id_carga
+		dataType: int64
+		formatString: 0
+		lineageTag: 4351a1ca-bdcb-4049-a5ee-1a06f0b24745
+		summarizeBy: none
+		sourceColumn: id_carga
+
+		annotation SummarizationSetBy = Automatic
+
+	column inicio
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: aa03cee1-cc0b-4e7c-aaf6-6061f75a637f
+		summarizeBy: none
+		sourceColumn: inicio
+
+		annotation SummarizationSetBy = Automatic
+
+	column fin
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: 1989c9e3-9350-45ab-adbb-8814707ebfce
+		summarizeBy: none
+		sourceColumn: fin
+
+		annotation SummarizationSetBy = Automatic
+
+	column marca_agua_desde
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: 66f5dbd1-1a00-4d0d-b37f-463e4b116074
+		summarizeBy: none
+		sourceColumn: marca_agua_desde
+
+		annotation SummarizationSetBy = Automatic
+
+	column marca_agua_hasta
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: 4696f7dc-e9ff-4a50-8bb4-479ea739b790
+		summarizeBy: none
+		sourceColumn: marca_agua_hasta
+
+		annotation SummarizationSetBy = Automatic
+
+	column ordenes_recibidas
+		dataType: int64
+		formatString: #,0
+		lineageTag: 7fe986e5-48f7-44fe-8120-9e950291069a
+		summarizeBy: sum
+		sourceColumn: ordenes_recibidas
+
+		annotation SummarizationSetBy = Automatic
+
+	column ordenes_nuevas
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2d1b51c7-0b59-49a3-97ea-be6ac48bcfca
+		summarizeBy: sum
+		sourceColumn: ordenes_nuevas
+
+		annotation SummarizationSetBy = Automatic
+
+	column cotizaciones_nuevas
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8ea9d63d-2363-43f2-895e-d82ac8874fed
+		summarizeBy: sum
+		sourceColumn: cotizaciones_nuevas
+
+		annotation SummarizationSetBy = Automatic
+
+	column reintentos
+		dataType: int64
+		formatString: #,0
+		lineageTag: 054300fc-eedb-440e-98ef-68862abe4609
+		summarizeBy: sum
+		sourceColumn: reintentos
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado
+		dataType: string
+		lineageTag: 5df98aa3-9527-4b5c-8a67-5f1569514e75
+		summarizeBy: none
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = Automatic
+
+	partition control_cargas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "control_cargas.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Vacios = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, {"marca_agua_desde"}),
+				    Fechas = Table.TransformColumns(Vacios, List.Transform({"inicio", "fin", "marca_agua_desde", "marca_agua_hasta"},
+				        (c) => {c, each if _ = null then null else DateTime.FromText(Text.Start(_, 19), "en-US"), type datetime})),
+				    Tipos = Table.TransformColumnTypes(Fechas, {{"id_carga", Int64.Type}, {"ordenes_recibidas", Int64.Type}, {"ordenes_nuevas", Int64.Type}, {"cotizaciones_nuevas", Int64.Type}, {"reintentos", Int64.Type}, {"estado", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

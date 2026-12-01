@@ -1,0 +1,166 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "6d5ab120e95e4226a1cf",
+  "position": {
+    "x": 20,
+    "y": 84,
+    "z": 14000,
+    "height": 150,
+    "width": 1240,
+    "tabOrder": 14000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_cargas"
+                    }
+                  },
+                  "Property": "id_carga"
+                }
+              },
+              "queryRef": "control_cargas.id_carga",
+              "nativeQueryRef": "Carga",
+              "displayName": "Carga"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_cargas"
+                    }
+                  },
+                  "Property": "marca_agua_desde"
+                }
+              },
+              "queryRef": "control_cargas.marca_agua_desde",
+              "nativeQueryRef": "Desde",
+              "displayName": "Desde"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_cargas"
+                    }
+                  },
+                  "Property": "marca_agua_hasta"
+                }
+              },
+              "queryRef": "control_cargas.marca_agua_hasta",
+              "nativeQueryRef": "Hasta",
+              "displayName": "Hasta"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_cargas"
+                    }
+                  },
+                  "Property": "ordenes_recibidas"
+                }
+              },
+              "queryRef": "control_cargas.ordenes_recibidas",
+              "nativeQueryRef": "Órdenes recibidas",
+              "displayName": "Órdenes recibidas"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_cargas"
+                    }
+                  },
+                  "Property": "ordenes_nuevas"
+                }
+              },
+              "queryRef": "control_cargas.ordenes_nuevas",
+              "nativeQueryRef": "Fotos nuevas",
+              "displayName": "Fotos nuevas"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_cargas"
+                    }
+                  },
+                  "Property": "cotizaciones_nuevas"
+                }
+              },
+              "queryRef": "control_cargas.cotizaciones_nuevas",
+              "nativeQueryRef": "Cotizaciones BCRA",
+              "displayName": "Cotizaciones BCRA"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_cargas"
+                    }
+                  },
+                  "Property": "reintentos"
+                }
+              },
+              "queryRef": "control_cargas.reintentos",
+              "nativeQueryRef": "Reintentos",
+              "displayName": "Reintentos"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_cargas"
+                    }
+                  },
+                  "Property": "estado"
+                }
+              },
+              "queryRef": "control_cargas.estado",
+              "nativeQueryRef": "Estado",
+              "displayName": "Estado"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bitácora de cargas (raw.control_cargas)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

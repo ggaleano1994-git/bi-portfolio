@@ -1,42 +1,38 @@
-# Tablero de Power BI sobre la capa `rpt`
+# Tablero de Power BI (`Ventas_pipeline.pbip`)
 
-## Conexión
-1. **Obtener datos > Base de datos PostgreSQL**. Servidor `localhost:5432` (o el de tu `.env`), base `demo_pipeline`, modo **Importar**.
-2. Elegí `rpt.fact_ventas` y `rpt.dim_fecha`. Para la página de calidad sumá `raw.control_cargas` y `raw.control_calidad`.
-3. Relación: `dim_fecha[fecha]` 1 → * `fact_ventas[fecha]`. Marcá `dim_fecha` como **tabla de fechas**.
+El tablero está guardado como **proyecto de Power BI (PBIP)**: el modelo en TMDL y el informe en PBIR, en texto plano, para poder versionarlo en Git y revisar cada cambio.
+
+## Cómo abrirlo
+
+1. Copiá la carpeta `powerbi/datos/` a `C:\Demo\pipeline-api-postgresql-powerbi\powerbi\datos\`, o abrí el proyecto y cambiá el parámetro **CarpetaDatos** (Transformar datos > Editar parámetros) por la ruta de tu carpeta `datos\`.
+2. Abrí `Ventas_pipeline.pbip` con Power BI Desktop y tocá **Actualizar**.
+3. Para tener un único archivo: **Archivo > Guardar como > .pbix**.
+
+Los CSV de `datos/` son una exportación de la capa `rpt` (y de la bitácora `raw`) que generó `ejecutar_demo.py`, para abrir el tablero sin instalar PostgreSQL. Para conectarlo directo a la base, se reemplaza el origen de cada tabla por **PostgreSQL** (`localhost`, base `demo_pipeline`) apuntando a `rpt.fact_ventas`, `rpt.dim_fecha`, `raw.control_cargas` y `raw.control_calidad`.
+
+## Modelo
+
+- `fact_ventas` (17.033 órdenes) → `dim_fecha` (marcada como tabla de fechas), relación por `fecha`.
+- `control_calidad` → `control_cargas`, relación por `id_carga`.
+- Power Query traduce los estados (`paid` → Pagada, `cancelled` → Cancelada, `refunded` → Devuelta) y los medios de pago.
 
 ## Medidas DAX
 
 ```DAX
 Ventas ARS = CALCULATE ( SUM ( fact_ventas[importe_ars] ), fact_ventas[es_venta_efectiva] = TRUE () )
-
 Ventas USD = CALCULATE ( SUM ( fact_ventas[importe_usd] ), fact_ventas[es_venta_efectiva] = TRUE () )
-
 Órdenes pagadas = CALCULATE ( COUNTROWS ( fact_ventas ), fact_ventas[es_venta_efectiva] = TRUE () )
-
 Ticket promedio ARS = DIVIDE ( [Ventas ARS], [Órdenes pagadas] )
-
 Tipo de cambio implícito = DIVIDE ( [Ventas ARS], [Ventas USD] )
-
-% Canceladas = DIVIDE ( CALCULATE ( COUNTROWS ( fact_ventas ), fact_ventas[estado] = "cancelled" ), COUNTROWS ( fact_ventas ) )
-
-% Devueltas = DIVIDE ( CALCULATE ( COUNTROWS ( fact_ventas ), fact_ventas[estado] = "refunded" ), COUNTROWS ( fact_ventas ) )
-
+% Canceladas = DIVIDE ( CALCULATE ( COUNTROWS ( fact_ventas ), fact_ventas[estado] = "Cancelada" ), COUNTROWS ( fact_ventas ) )
+% Devueltas = DIVIDE ( CALCULATE ( COUNTROWS ( fact_ventas ), fact_ventas[estado] = "Devuelta" ), COUNTROWS ( fact_ventas ) )
 Ventas USD mes anterior = CALCULATE ( [Ventas USD], DATEADD ( dim_fecha[fecha], -1, MONTH ) )
-
 Var % Ventas USD = DIVIDE ( [Ventas USD] - [Ventas USD mes anterior], [Ventas USD mes anterior] )
 ```
 
-## Páginas sugeridas
-**1. Ventas en pesos y en dólares**
-- Tarjetas: Ventas ARS, Ventas USD, Órdenes pagadas, Ticket promedio ARS, Var % Ventas USD.
-- Gráfico de líneas por `dim_fecha[fecha]`: Ventas ARS y Ventas USD en eje secundario. Muestra cuánto del crecimiento en pesos es real en dólares.
-- Barras por canal y por categoría; barras horizontales por provincia.
-- Segmentadores: mes, canal, medio de pago.
+## Páginas
 
-**2. Calidad y cargas**
-- Tabla de `raw.control_cargas`: carga, desde, hasta, recibidas, nuevas, cotizaciones, reintentos, estado.
-- Tabla de `raw.control_calidad` de la última carga, con formato condicional (OK verde, REVISAR rojo, INFO gris).
-- Tarjetas: % Canceladas y % Devueltas.
+1. **Ventas en pesos y en dólares:** tarjetas (ventas en pesos y en dólares, órdenes pagadas, ticket promedio, tipo de cambio implícito), ventas diarias en pesos (columnas) y en dólares (línea), ventas por canal y por categoría, y segmentadores de mes, canal y medio de pago.
+2. **Calidad y cargas:** bitácora de cada ejecución del pipeline, controles de calidad por carga, % de órdenes canceladas y devueltas y tipo de cambio implícito por mes.
 
-Guardá el archivo como `powerbi/Ventas_pipeline.pbix` y exportá una captura de cada página a `Capturas/`.
+La caída del último día en el gráfico diario es esperable: son órdenes del 30/11 que al momento del corte todavía estaban pendientes de pago.

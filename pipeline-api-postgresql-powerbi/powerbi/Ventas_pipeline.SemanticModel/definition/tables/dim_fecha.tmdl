@@ -1,0 +1,70 @@
+table dim_fecha
+	lineageTag: 7afec567-3aa1-4318-9a8c-a64b636af31b
+	dataCategory: Time
+
+	column fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		isKey
+		lineageTag: a635ce32-6f8c-4f13-878b-94d0e02f4dbe
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 736414e8-3a6d-498b-bcda-fea48f6ba1e3
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes
+		dataType: int64
+		formatString: 0
+		lineageTag: b554a4c2-c9fe-456d-92be-6290e7104c69
+		summarizeBy: none
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio_mes
+		dataType: string
+		lineageTag: 196c5915-c573-4d98-a818-90c3863c029d
+		summarizeBy: none
+		sourceColumn: anio_mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column dia_semana
+		dataType: int64
+		formatString: 0
+		lineageTag: d8bea477-ce05-4912-8178-298aaa697058
+		summarizeBy: none
+		sourceColumn: dia_semana
+
+		annotation SummarizationSetBy = Automatic
+
+	column es_fin_de_semana
+		dataType: boolean
+		lineageTag: 6fd2d90b-7f1c-4344-a9c5-7c559619fc58
+		summarizeBy: none
+		sourceColumn: es_fin_de_semana
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_fecha = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "dim_fecha.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"fecha", type date}, {"anio", Int64.Type}, {"mes", Int64.Type}, {"anio_mes", type text}, {"dia_semana", Int64.Type}}, "en-US"),
+				    Finde = Table.TransformColumns(Tipos, {{"es_fin_de_semana", each _ = "t", type logical}})
+				in
+				    Finde
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "b0d539f8824c4da691f4",
+  "position": {
+    "x": 1035,
+    "y": 248,
+    "z": 17000,
+    "height": 110,
+    "width": 225,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_ventas"
+                    }
+                  },
+                  "Property": "% Devueltas"
+                }
+              },
+              "queryRef": "fact_ventas.% Devueltas",
+              "nativeQueryRef": "Órdenes devueltas",
+              "displayName": "Órdenes devueltas"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

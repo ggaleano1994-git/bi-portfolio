@@ -73,7 +73,13 @@ python api_simulada/servidor.py --corte 2026-11-30
 python pipeline/pipeline.py      # en otra terminal; programable con el Programador de tareas o cron
 ```
 
-El tablero de Power BI se arma sobre la capa `rpt`: conexión, medidas DAX y páginas en [`powerbi/Guia_Power_BI.md`](./powerbi/Guia_Power_BI.md).
+## Tablero en Power BI
+
+`powerbi/Ventas_pipeline.pbip` es un **proyecto de Power BI** (modelo en TMDL e informe en PBIR, en texto plano y versionado en Git) sobre la capa `rpt`: modelo estrella, 9 medidas DAX y dos páginas. Cómo abrirlo, el modelo y las medidas: [`powerbi/Guia_Power_BI.md`](./powerbi/Guia_Power_BI.md).
+
+![Tablero de ventas en pesos y en dólares](./Capturas/Tablero_PowerBI_ventas.png)
+
+![Calidad de datos y bitácora de cargas](./Capturas/Tablero_PowerBI_calidad.png)
 
 ## Stack técnico
 

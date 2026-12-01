@@ -1,0 +1,158 @@
+table fact_ventas
+	lineageTag: 0ff299b1-b4d5-424b-aa06-75bcbb2c9ce5
+
+	measure 'Ventas ARS' = CALCULATE ( SUM ( fact_ventas[importe_ars] ), fact_ventas[es_venta_efectiva] = TRUE () )
+		formatString: \$ #,0
+		lineageTag: 2a6b6d2d-5fbb-47c8-b468-5c8e87cb32f9
+
+	measure 'Ventas USD' = CALCULATE ( SUM ( fact_ventas[importe_usd] ), fact_ventas[es_venta_efectiva] = TRUE () )
+		formatString: \U\S\$ #,0
+		lineageTag: 065086b5-8b69-4fab-ae6d-a4eebb2e231f
+
+	measure 'Órdenes pagadas' = CALCULATE ( COUNTROWS ( fact_ventas ), fact_ventas[es_venta_efectiva] = TRUE () )
+		formatString: #,0
+		lineageTag: a662361c-61b2-4c38-8c58-44e0bc0bf70a
+
+	measure 'Ticket promedio ARS' = DIVIDE ( [Ventas ARS], [Órdenes pagadas] )
+		formatString: \$ #,0
+		lineageTag: cec18c24-a32b-4a96-8dfa-7131330cabb2
+
+	measure 'Tipo de cambio implícito' = DIVIDE ( [Ventas ARS], [Ventas USD] )
+		formatString: \$ #,0.00
+		lineageTag: ab490016-9747-4167-b372-8916ea573ccc
+
+	measure '% Canceladas' = DIVIDE ( CALCULATE ( COUNTROWS ( fact_ventas ), fact_ventas[estado] = "Cancelada" ), COUNTROWS ( fact_ventas ) )
+		formatString: 0.0%
+		lineageTag: 24d007ee-185c-49fb-9a24-e2de8ea7c0ac
+
+	measure '% Devueltas' = DIVIDE ( CALCULATE ( COUNTROWS ( fact_ventas ), fact_ventas[estado] = "Devuelta" ), COUNTROWS ( fact_ventas ) )
+		formatString: 0.0%
+		lineageTag: cb060218-8629-4187-8121-9712b46ade73
+
+	measure 'Ventas USD mes anterior' = CALCULATE ( [Ventas USD], DATEADD ( dim_fecha[fecha], -1, MONTH ) )
+		formatString: \U\S\$ #,0
+		lineageTag: ff73dfb7-9367-4be7-af65-c058e146abe1
+
+	measure 'Var % Ventas USD' = DIVIDE ( [Ventas USD] - [Ventas USD mes anterior], [Ventas USD mes anterior] )
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 56b96197-08b5-48fb-806d-486fdd1f226c
+
+	column order_id
+		dataType: string
+		lineageTag: b27f2570-c106-436b-9934-16be09ec3494
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: f3e5ac4e-9469-4767-a3f2-7cc3ef480f67
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+	column canal
+		dataType: string
+		lineageTag: 1c77d071-ac55-4381-9ce0-f648462006ed
+		summarizeBy: none
+		sourceColumn: canal
+
+		annotation SummarizationSetBy = Automatic
+
+	column provincia
+		dataType: string
+		lineageTag: 59f10ac2-2c8e-42dc-bdc6-5fe2c63a6413
+		summarizeBy: none
+		sourceColumn: provincia
+
+		annotation SummarizationSetBy = Automatic
+
+	column categoria
+		dataType: string
+		lineageTag: b36d0b1e-b38b-45ba-b458-e5f0703e2655
+		summarizeBy: none
+		sourceColumn: categoria
+
+		annotation SummarizationSetBy = Automatic
+
+	column medio_pago
+		dataType: string
+		lineageTag: 1da75d77-9131-4da3-8acc-45ae1d419198
+		summarizeBy: none
+		sourceColumn: medio_pago
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado
+		dataType: string
+		lineageTag: 0a00ce07-c64b-4f0e-9495-db91a1b7920f
+		summarizeBy: none
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidades
+		dataType: int64
+		formatString: #,0
+		lineageTag: dd853208-2cfb-4f9d-ac5e-eb6a11aed002
+		summarizeBy: sum
+		sourceColumn: unidades
+
+		annotation SummarizationSetBy = Automatic
+
+	column importe_ars
+		dataType: double
+		formatString: \$ #,0
+		lineageTag: 40a00651-4a8b-42e0-8e4c-e1bfadd8aca2
+		summarizeBy: sum
+		sourceColumn: importe_ars
+
+		annotation SummarizationSetBy = Automatic
+
+	column cotizacion_usd
+		dataType: double
+		formatString: \$ #,0.00
+		lineageTag: 279c36f8-f4d2-4fd4-80b2-170df17d5a53
+		summarizeBy: none
+		sourceColumn: cotizacion_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column importe_usd
+		dataType: double
+		formatString: \U\S\$ #,0
+		lineageTag: 2b9aa542-0318-431f-b44f-a4bad7fd866c
+		summarizeBy: sum
+		sourceColumn: importe_usd
+
+		annotation SummarizationSetBy = Automatic
+
+	column es_venta_efectiva
+		dataType: boolean
+		isHidden
+		lineageTag: 49008c64-5ff1-4579-9a89-9187f485b0ce
+		summarizeBy: none
+		sourceColumn: es_venta_efectiva
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_ventas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "fact_ventas.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"fecha", type date}, {"unidades", Int64.Type}, {"importe_ars", type number}, {"cotizacion_usd", type number}, {"importe_usd", type number}}, "en-US"),
+				    Textos = Table.TransformColumns(Tipos, {
+				        {"es_venta_efectiva", each _ = "t", type logical},
+				        {"estado", each Record.FieldOrDefault([paid = "Pagada", pending = "Pendiente", cancelled = "Cancelada", refunded = "Devuelta"], _, _), type text},
+				        {"medio_pago", each Record.FieldOrDefault([mercadopago = "Mercado Pago", tarjeta = "Tarjeta", transferencia = "Transferencia"], _, _), type text},
+				        {"canal", each Text.Proper(_), type text}})
+				in
+				    Textos
+
+	annotation PBI_ResultType = Table
+

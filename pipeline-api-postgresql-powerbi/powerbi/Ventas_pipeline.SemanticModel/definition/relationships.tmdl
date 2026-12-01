@@ -1,0 +1,8 @@
+relationship be762565-f6df-450a-a2ba-904e2a0832b9
+	fromColumn: fact_ventas.fecha
+	toColumn: dim_fecha.fecha
+
+relationship e56d932c-0f1b-45cf-870b-1465e41bfb3a
+	fromColumn: control_calidad.id_carga
+	toColumn: control_cargas.id_carga
+

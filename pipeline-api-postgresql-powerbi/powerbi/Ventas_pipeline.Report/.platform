@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Ventas_pipeline"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d0aabad3-d097-4675-b694-451098a848c9"
+  }
+}

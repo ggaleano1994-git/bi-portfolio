@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "03ae7262072d4f1fb574",
+  "position": {
+    "x": 20,
+    "y": 248,
+    "z": 15000,
+    "height": 457,
+    "width": 760,
+    "tabOrder": 15000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_calidad"
+                    }
+                  },
+                  "Property": "id_carga"
+                }
+              },
+              "queryRef": "control_calidad.id_carga",
+              "nativeQueryRef": "Carga",
+              "displayName": "Carga"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_calidad"
+                    }
+                  },
+                  "Property": "control"
+                }
+              },
+              "queryRef": "control_calidad.control",
+              "nativeQueryRef": "Control",
+              "displayName": "Control"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_calidad"
+                    }
+                  },
+                  "Property": "resultado"
+                }
+              },
+              "queryRef": "control_calidad.resultado",
+              "nativeQueryRef": "Resultado",
+              "displayName": "Resultado"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "control_calidad"
+                    }
+                  },
+                  "Property": "casos"
+                }
+              },
+              "queryRef": "control_calidad.casos",
+              "nativeQueryRef": "Casos",
+              "displayName": "Casos"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Controles de calidad por carga (raw.control_calidad)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
