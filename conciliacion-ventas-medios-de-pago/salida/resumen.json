@@ -1,0 +1,89 @@
+{
+ "ordenes": 2400,
+ "pagadas": 2333,
+ "conciliadas": 2266,
+ "alt_aut": 40,
+ "alt_pag": 6,
+ "dif_total": 675925.0,
+ "explicada": 675925.0,
+ "sin_explicar": 0.0,
+ "por_medio": [
+  {
+   "Medio de pago": "Mercado Pago",
+   "Órdenes pagadas": 1298,
+   "Venta del sistema": 89978200.0,
+   "Cobrado (bruto)": 89631225.0,
+   "Diferencia": 346975.0,
+   "Comisiones, aranceles e impuestos": 6633519.59,
+   "Neto a cobrar": 82997705.41
+  },
+  {
+   "Medio de pago": "Tarjeta (Payway)",
+   "Órdenes pagadas": 750,
+   "Venta del sistema": 52180250.0,
+   "Cobrado (bruto)": 51955550.0,
+   "Diferencia": 224700.0,
+   "Comisiones, aranceles e impuestos": 1759896.79,
+   "Neto a cobrar": 50195653.21
+  },
+  {
+   "Medio de pago": "Transferencia",
+   "Órdenes pagadas": 285,
+   "Venta del sistema": 19268600.0,
+   "Cobrado (bruto)": 19164350.0,
+   "Diferencia": 104250.0,
+   "Comisiones, aranceles e impuestos": 0.0,
+   "Neto a cobrar": 19164350.0
+  }
+ ],
+ "total": {
+  "Órdenes pagadas": 2333.0,
+  "Venta del sistema": 161427050.0,
+  "Cobrado (bruto)": 160751125.0,
+  "Diferencia": 675925.0,
+  "Comisiones, aranceles e impuestos": 8393416.379999999,
+  "Neto a cobrar": 152357708.62
+ },
+ "categorias": [
+  {
+   "Diferencia encontrada": "Sin cobro",
+   "Casos": 31,
+   "Importe": 1807100.0,
+   "Qué hacer": "Pedir el comprobante al cliente o revisar si pagó por otro medio."
+  },
+  {
+   "Diferencia encontrada": "Devuelta en el medio de pago",
+   "Casos": 9,
+   "Importe": 677500.0,
+   "Qué hacer": "Anular la venta o emitir la nota de crédito en el sistema."
+  },
+  {
+   "Diferencia encontrada": "Diferencia de importe",
+   "Casos": 16,
+   "Importe": 63025.0,
+   "Qué hacer": "Revisar descuentos aplicados o reclamar el saldo al cliente."
+  },
+  {
+   "Diferencia encontrada": "Cobro duplicado",
+   "Casos": 11,
+   "Importe": -882700.0,
+   "Qué hacer": "Devolver al cliente el cobro de más."
+  },
+  {
+   "Diferencia encontrada": "Cobro de orden cancelada",
+   "Casos": 4,
+   "Importe": -194850.0,
+   "Qué hacer": "Devolver el dinero o reactivar la orden."
+  },
+  {
+   "Diferencia encontrada": "Cobro sin orden",
+   "Casos": 12,
+   "Importe": -794150.0,
+   "Qué hacer": "Identificar la venta y cargarla en el sistema."
+  }
+ ],
+ "acreditaciones": {
+  "Conciliada": 20,
+  "Se acredita en noviembre": 2
+ }
+}

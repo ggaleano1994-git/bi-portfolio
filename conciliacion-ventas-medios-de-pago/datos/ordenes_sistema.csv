@@ -1,0 +1,2401 @@
+orden_id,fecha,cliente,medio_pago,importe,estado,cod_autorizacion
+PED-10001,2026-10-01 08:04,"Gómez, Lucía",Tarjeta (Payway),21750.00,Pagada,457529
+PED-10002,2026-10-01 08:05,"Pérez, Julieta",Mercado Pago,98100.00,Pagada,
+PED-10003,2026-10-01 08:07,"Aguirre, Mateo",Mercado Pago,42450.00,Pagada,
+PED-10004,2026-10-01 08:12,"Pérez, Santiago",Mercado Pago,33250.00,Cancelada,
+PED-10005,2026-10-01 08:12,"Medina, Ignacio",Mercado Pago,165200.00,Pagada,
+PED-10006,2026-10-01 08:13,"Molina, Facundo",Tarjeta (Payway),77750.00,Pagada,010831
+PED-10007,2026-10-01 08:15,"Cabrera, Ignacio",Mercado Pago,28050.00,Pagada,
+PED-10008,2026-10-01 08:36,"Ruiz, Julieta",Mercado Pago,56100.00,Pagada,
+PED-10009,2026-10-01 08:45,"Fernández, Santiago",Transferencia,85450.00,Pagada,
+PED-10010,2026-10-01 09:00,"Pérez, Lucía",Tarjeta (Payway),74250.00,Pagada,758928
+PED-10011,2026-10-01 09:01,"Castro, Martina",Mercado Pago,61050.00,Pagada,
+PED-10012,2026-10-01 09:14,"Cabrera, Tomás",Tarjeta (Payway),78050.00,Pagada,144407
+PED-10013,2026-10-01 09:14,"Molina, Lucía",Transferencia,18000.00,Pagada,
+PED-10014,2026-10-01 09:43,"Acosta, Joaquín",Mercado Pago,47300.00,Pagada,
+PED-10015,2026-10-01 09:55,"Ramírez, Florencia",Mercado Pago,89000.00,Pagada,
+PED-10016,2026-10-01 10:07,"Martínez, Julieta",Mercado Pago,31100.00,Pagada,
+PED-10017,2026-10-01 10:16,"Ramírez, Agustina",Transferencia,39650.00,Pagada,
+PED-10018,2026-10-01 10:25,"Ortiz, Paula",Transferencia,57550.00,Pagada,
+PED-10019,2026-10-01 10:31,"González, Tomás",Mercado Pago,44050.00,Pagada,
+PED-10020,2026-10-01 11:14,"Sosa, Lautaro",Tarjeta (Payway),110800.00,Pagada,044340
+PED-10021,2026-10-01 12:15,"Ortiz, Facundo",Mercado Pago,49950.00,Pagada,
+PED-10022,2026-10-01 12:15,"Cabrera, Ignacio",Tarjeta (Payway),62600.00,Pagada,147481
+PED-10023,2026-10-01 12:20,"Ortiz, Camila",Mercado Pago,41550.00,Pagada,
+PED-10024,2026-10-01 12:34,"Suárez, Lucía",Mercado Pago,47400.00,Pagada,
+PED-10025,2026-10-01 12:43,"Torres, Facundo",Mercado Pago,162600.00,Pagada,
+PED-10026,2026-10-01 13:01,"Ruiz, Nicolás",Mercado Pago,27100.00,Pagada,
+PED-10027,2026-10-01 13:01,"Benítez, Mateo",Mercado Pago,18900.00,Pagada,
+PED-10028,2026-10-01 13:05,"Ramírez, Lautaro",Mercado Pago,93800.00,Pagada,
+PED-10029,2026-10-01 13:08,"Martínez, Facundo",Mercado Pago,42300.00,Pagada,
+PED-10030,2026-10-01 13:09,"Castro, Martina",Tarjeta (Payway),76850.00,Pagada,
+PED-10031,2026-10-01 13:23,"Torres, Julieta",Mercado Pago,36650.00,Pagada,
+PED-10032,2026-10-01 13:52,"Díaz, Santiago",Tarjeta (Payway),48850.00,Pagada,449677
+PED-10033,2026-10-01 13:58,"Cabrera, Lucía",Mercado Pago,103950.00,Pagada,
+PED-10034,2026-10-01 14:44,"Álvarez, Valentina",Transferencia,81150.00,Pagada,
+PED-10035,2026-10-01 15:02,"Romero, Nicolás",Transferencia,68100.00,Pagada,
+PED-10036,2026-10-01 15:09,"Álvarez, Lautaro",Mercado Pago,45300.00,Pagada,
+PED-10037,2026-10-01 15:26,"Silva, Paula",Transferencia,62350.00,Pagada,
+PED-10038,2026-10-01 16:11,"Medina, Agustina",Mercado Pago,79250.00,Pagada,
+PED-10039,2026-10-01 16:47,"Luna, Matías",Tarjeta (Payway),59750.00,Pagada,434449
+PED-10040,2026-10-01 16:53,"Acosta, Tomás",Mercado Pago,43500.00,Pagada,
+PED-10041,2026-10-01 16:54,"Benítez, Camila",Mercado Pago,44300.00,Pagada,
+PED-10042,2026-10-01 17:26,"Medina, Lautaro",Transferencia,46950.00,Pagada,
+PED-10043,2026-10-01 17:39,"Benítez, Micaela",Tarjeta (Payway),65950.00,Pagada,566458
+PED-10044,2026-10-01 17:44,"Castro, Camila",Mercado Pago,43100.00,Pagada,
+PED-10045,2026-10-01 17:46,"Gómez, Facundo",Mercado Pago,40050.00,Pagada,
+PED-10046,2026-10-01 17:59,"Torres, Matías",Mercado Pago,87500.00,Pagada,
+PED-10047,2026-10-01 18:12,"Castro, Camila",Tarjeta (Payway),41650.00,Pagada,547968
+PED-10048,2026-10-01 18:24,"Castro, Valentina",Mercado Pago,47400.00,Pagada,
+PED-10049,2026-10-01 18:24,"Álvarez, Tomás",Mercado Pago,84350.00,Pagada,
+PED-10050,2026-10-01 18:31,"Ramírez, Martina",Mercado Pago,30800.00,Cancelada,
+PED-10051,2026-10-01 18:32,"González, Camila",Mercado Pago,64050.00,Pagada,
+PED-10052,2026-10-01 18:34,"González, Julieta",Tarjeta (Payway),23550.00,Pagada,415677
+PED-10053,2026-10-01 18:38,"Martínez, Matías",Tarjeta (Payway),32900.00,Pagada,354274
+PED-10054,2026-10-01 18:53,"Aguirre, Ignacio",Mercado Pago,45500.00,Cancelada,
+PED-10055,2026-10-01 19:05,"Pérez, Valentina",Mercado Pago,100500.00,Pagada,
+PED-10056,2026-10-01 19:10,"Flores, Franco",Mercado Pago,49200.00,Pagada,
+PED-10057,2026-10-01 19:29,"González, Julieta",Mercado Pago,43150.00,Pagada,
+PED-10058,2026-10-01 20:00,"Giménez, Matías",Tarjeta (Payway),79250.00,Pagada,662984
+PED-10059,2026-10-01 20:14,"Giménez, Facundo",Tarjeta (Payway),30500.00,Pagada,
+PED-10060,2026-10-01 21:24,"Flores, Ignacio",Tarjeta (Payway),40250.00,Pagada,529371
+PED-10061,2026-10-01 21:26,"Rodríguez, Joaquín",Mercado Pago,159300.00,Cancelada,
+PED-10062,2026-10-01 22:32,"Ruiz, Lautaro",Transferencia,33700.00,Pagada,
+PED-10063,2026-10-01 22:48,"Acosta, Paula",Mercado Pago,61000.00,Pagada,
+PED-10064,2026-10-01 22:57,"Cabrera, Camila",Transferencia,24850.00,Pagada,
+PED-10065,2026-10-01 23:09,"Díaz, Camila",Tarjeta (Payway),96900.00,Pagada,582653
+PED-10066,2026-10-01 23:21,"Herrera, Joaquín",Mercado Pago,47400.00,Pagada,
+PED-10067,2026-10-01 23:21,"Rodríguez, Facundo",Mercado Pago,45500.00,Pagada,
+PED-10068,2026-10-01 23:29,"Gómez, Franco",Mercado Pago,75900.00,Pagada,
+PED-10069,2026-10-01 23:39,"Flores, Mateo",Mercado Pago,47200.00,Pagada,
+PED-10070,2026-10-02 08:26,"López, Mateo",Tarjeta (Payway),44200.00,Pagada,774731
+PED-10071,2026-10-02 09:06,"González, Mateo",Transferencia,75450.00,Pagada,
+PED-10072,2026-10-02 09:12,"Benítez, Tomás",Tarjeta (Payway),57850.00,Pagada,727907
+PED-10073,2026-10-02 09:17,"Ramírez, Nicolás",Transferencia,69400.00,Pagada,
+PED-10074,2026-10-02 09:35,"Díaz, Julieta",Tarjeta (Payway),54100.00,Pagada,850215
+PED-10075,2026-10-02 10:11,"López, Lucía",Mercado Pago,31750.00,Pagada,
+PED-10076,2026-10-02 10:39,"Luna, Lautaro",Tarjeta (Payway),64550.00,Pagada,393977
+PED-10077,2026-10-02 11:06,"Castro, Mateo",Mercado Pago,26100.00,Pagada,
+PED-10078,2026-10-02 11:10,"Núñez, Tomás",Tarjeta (Payway),61050.00,Pagada,731960
+PED-10079,2026-10-02 11:36,"Molina, Santiago",Mercado Pago,33750.00,Pagada,
+PED-10080,2026-10-02 11:40,"Silva, Mateo",Mercado Pago,193300.00,Pagada,
+PED-10081,2026-10-02 11:48,"Juárez, Agustina",Transferencia,76400.00,Cancelada,
+PED-10082,2026-10-02 11:58,"Martínez, Paula",Transferencia,85650.00,Pagada,
+PED-10083,2026-10-02 12:00,"Juárez, Mateo",Mercado Pago,62850.00,Pagada,
+PED-10084,2026-10-02 12:13,"Rodríguez, Santiago",Mercado Pago,27700.00,Pagada,
+PED-10085,2026-10-02 12:18,"Benítez, Camila",Tarjeta (Payway),34750.00,Pagada,345703
+PED-10086,2026-10-02 12:39,"Díaz, Agustina",Tarjeta (Payway),73800.00,Pagada,060799
+PED-10087,2026-10-02 12:53,"Flores, Julieta",Transferencia,50700.00,Pagada,
+PED-10088,2026-10-02 13:14,"Silva, Micaela",Mercado Pago,18000.00,Pagada,
+PED-10089,2026-10-02 13:41,"Juárez, Mateo",Mercado Pago,32250.00,Pagada,
+PED-10090,2026-10-02 14:00,"Ruiz, Matías",Transferencia,18000.00,Pagada,
+PED-10091,2026-10-02 14:11,"Acosta, Florencia",Mercado Pago,50500.00,Pagada,
+PED-10092,2026-10-02 14:21,"Pérez, Paula",Mercado Pago,98450.00,Pagada,
+PED-10093,2026-10-02 14:29,"Juárez, Matías",Mercado Pago,36500.00,Pagada,
+PED-10094,2026-10-02 14:30,"Romero, Ignacio",Mercado Pago,33900.00,Pagada,
+PED-10095,2026-10-02 14:39,"Núñez, Lautaro",Mercado Pago,54350.00,Pagada,
+PED-10096,2026-10-02 14:52,"Medina, Joaquín",Mercado Pago,30450.00,Pagada,
+PED-10097,2026-10-02 14:58,"González, Lucía",Tarjeta (Payway),36500.00,Pagada,
+PED-10098,2026-10-02 14:58,"Silva, Santiago",Tarjeta (Payway),68200.00,Pagada,280109
+PED-10099,2026-10-02 15:09,"Ruiz, Lautaro",Mercado Pago,41450.00,Pagada,
+PED-10100,2026-10-02 15:31,"Molina, Lucía",Mercado Pago,53950.00,Cancelada,
+PED-10101,2026-10-02 16:10,"Fernández, Matías",Mercado Pago,61400.00,Pagada,
+PED-10102,2026-10-02 16:20,"Torres, Joaquín",Mercado Pago,51500.00,Pagada,
+PED-10103,2026-10-02 16:29,"Medina, Tomás",Mercado Pago,46850.00,Pagada,
+PED-10104,2026-10-02 16:30,"Ramírez, Julieta",Mercado Pago,59200.00,Pagada,
+PED-10105,2026-10-02 16:49,"Sosa, Sofía",Mercado Pago,67550.00,Pagada,
+PED-10106,2026-10-02 16:53,"Castro, Lautaro",Transferencia,21950.00,Pagada,
+PED-10107,2026-10-02 17:10,"Juárez, Martina",Mercado Pago,38250.00,Pagada,
+PED-10108,2026-10-02 17:13,"Álvarez, Lucía",Tarjeta (Payway),71550.00,Pagada,816805
+PED-10109,2026-10-02 17:24,"Aguirre, Mateo",Transferencia,56050.00,Pagada,
+PED-10110,2026-10-02 17:54,"Ortiz, Florencia",Mercado Pago,104200.00,Pagada,
+PED-10111,2026-10-02 18:14,"Suárez, Valentina",Mercado Pago,99100.00,Pagada,
+PED-10112,2026-10-02 18:14,"Fernández, Paula",Tarjeta (Payway),131550.00,Pagada,539246
+PED-10113,2026-10-02 18:15,"Luna, Micaela",Mercado Pago,52150.00,Pagada,
+PED-10114,2026-10-02 18:27,"Pérez, Agustina",Mercado Pago,35450.00,Pagada,
+PED-10115,2026-10-02 18:35,"Ramírez, Agustina",Mercado Pago,72600.00,Pagada,
+PED-10116,2026-10-02 18:37,"Gómez, Paula",Tarjeta (Payway),143200.00,Pagada,622304
+PED-10117,2026-10-02 18:48,"Giménez, Valentina",Mercado Pago,56600.00,Pagada,
+PED-10118,2026-10-02 18:56,"Molina, Julieta",Mercado Pago,75900.00,Pagada,
+PED-10119,2026-10-02 18:59,"Suárez, Franco",Tarjeta (Payway),55650.00,Pagada,821411
+PED-10120,2026-10-02 19:01,"Silva, Santiago",Tarjeta (Payway),39650.00,Pagada,539869
+PED-10121,2026-10-02 19:06,"Castro, Lucía",Mercado Pago,77450.00,Pagada,
+PED-10122,2026-10-02 19:13,"Ortiz, Florencia",Mercado Pago,21650.00,Pagada,
+PED-10123,2026-10-02 19:21,"Herrera, Joaquín",Mercado Pago,47400.00,Pagada,
+PED-10124,2026-10-02 19:32,"Ramírez, Tomás",Mercado Pago,51250.00,Pagada,
+PED-10125,2026-10-02 19:39,"Silva, Micaela",Mercado Pago,123900.00,Pagada,
+PED-10126,2026-10-02 20:33,"Suárez, Franco",Tarjeta (Payway),55650.00,Pagada,760501
+PED-10127,2026-10-02 20:51,"Benítez, Sofía",Mercado Pago,36650.00,Pagada,
+PED-10128,2026-10-02 20:58,"Medina, Valentina",Mercado Pago,70100.00,Pagada,
+PED-10129,2026-10-02 21:01,"Juárez, Agustina",Mercado Pago,117450.00,Pagada,
+PED-10130,2026-10-02 21:01,"Luna, Lucía",Mercado Pago,49300.00,Pagada,
+PED-10131,2026-10-02 21:15,"Romero, Camila",Mercado Pago,67400.00,Pagada,
+PED-10132,2026-10-02 21:23,"Medina, Paula",Tarjeta (Payway),30350.00,Pagada,480626
+PED-10133,2026-10-02 21:30,"González, Franco",Transferencia,47200.00,Pagada,
+PED-10134,2026-10-02 21:38,"Aguirre, Lucía",Tarjeta (Payway),82200.00,Pagada,853766
+PED-10135,2026-10-02 21:51,"Luna, Martina",Mercado Pago,43000.00,Pagada,
+PED-10136,2026-10-02 21:57,"Álvarez, Sofía",Tarjeta (Payway),36200.00,Pagada,430758
+PED-10137,2026-10-02 22:08,"Acosta, Mateo",Mercado Pago,170450.00,Pagada,
+PED-10138,2026-10-02 22:11,"González, Camila",Transferencia,170300.00,Pagada,
+PED-10139,2026-10-02 22:12,"Herrera, Franco",Mercado Pago,56800.00,Pagada,
+PED-10140,2026-10-02 22:30,"Gómez, Tomás",Mercado Pago,61150.00,Pagada,
+PED-10141,2026-10-02 22:31,"Giménez, Florencia",Mercado Pago,40700.00,Pagada,
+PED-10142,2026-10-02 22:39,"Fernández, Ignacio",Mercado Pago,46700.00,Pagada,
+PED-10143,2026-10-02 22:42,"Molina, Mateo",Mercado Pago,48050.00,Pagada,
+PED-10144,2026-10-02 22:50,"González, Micaela",Tarjeta (Payway),48250.00,Pagada,199872
+PED-10145,2026-10-02 23:19,"Álvarez, Tomás",Mercado Pago,131400.00,Pagada,
+PED-10146,2026-10-02 23:24,"Romero, Nicolás",Tarjeta (Payway),75500.00,Pagada,370222
+PED-10147,2026-10-02 23:26,"Juárez, Lucía",Mercado Pago,90300.00,Pagada,
+PED-10148,2026-10-02 23:27,"Medina, Tomás",Transferencia,45750.00,Pagada,
+PED-10149,2026-10-02 23:35,"Rodríguez, Agustina",Mercado Pago,65050.00,Pagada,
+PED-10150,2026-10-02 23:38,"Ruiz, Lautaro",Mercado Pago,125450.00,Cancelada,
+PED-10151,2026-10-03 08:17,"Cabrera, Facundo",Tarjeta (Payway),18000.00,Pagada,982448
+PED-10152,2026-10-03 08:26,"Juárez, Micaela",Tarjeta (Payway),55150.00,Pagada,024093
+PED-10153,2026-10-03 08:33,"Medina, Agustina",Mercado Pago,36850.00,Pagada,
+PED-10154,2026-10-03 08:33,"Aguirre, Mateo",Transferencia,31350.00,Pagada,
+PED-10155,2026-10-03 09:19,"Fernández, Agustina",Mercado Pago,112950.00,Pagada,
+PED-10156,2026-10-03 09:36,"Flores, Joaquín",Mercado Pago,20200.00,Pagada,
+PED-10157,2026-10-03 09:44,"Herrera, Sofía",Transferencia,39850.00,Pagada,
+PED-10158,2026-10-03 09:57,"Rodríguez, Paula",Tarjeta (Payway),41950.00,Pagada,473605
+PED-10159,2026-10-03 09:58,"Fernández, Franco",Transferencia,38900.00,Pagada,
+PED-10160,2026-10-03 10:02,"Ruiz, Julieta",Mercado Pago,58850.00,Pagada,
+PED-10161,2026-10-03 10:15,"Ortiz, Camila",Transferencia,44050.00,Pagada,
+PED-10162,2026-10-03 10:37,"Giménez, Lautaro",Tarjeta (Payway),90750.00,Pagada,342922
+PED-10163,2026-10-03 11:05,"Núñez, Tomás",Mercado Pago,191600.00,Pagada,
+PED-10164,2026-10-03 11:12,"Medina, Florencia",Tarjeta (Payway),65050.00,Pagada,277773
+PED-10165,2026-10-03 11:17,"Romero, Florencia",Mercado Pago,186500.00,Pagada,
+PED-10166,2026-10-03 11:25,"Díaz, Lautaro",Mercado Pago,39750.00,Pagada,
+PED-10167,2026-10-03 12:00,"Molina, Matías",Mercado Pago,19500.00,Pagada,
+PED-10168,2026-10-03 12:16,"Benítez, Agustina",Mercado Pago,55600.00,Pagada,
+PED-10169,2026-10-03 12:19,"Giménez, Lautaro",Tarjeta (Payway),69850.00,Cancelada,484576
+PED-10170,2026-10-03 12:26,"Acosta, Valentina",Mercado Pago,196800.00,Pagada,
+PED-10171,2026-10-03 12:46,"Ruiz, Nicolás",Mercado Pago,49400.00,Cancelada,
+PED-10172,2026-10-03 12:56,"Molina, Ignacio",Mercado Pago,34650.00,Pagada,
+PED-10173,2026-10-03 13:05,"Molina, Nicolás",Transferencia,135200.00,Pagada,
+PED-10174,2026-10-03 13:17,"Juárez, Lautaro",Mercado Pago,97850.00,Pagada,
+PED-10175,2026-10-03 13:22,"Pérez, Joaquín",Tarjeta (Payway),98200.00,Pagada,195794
+PED-10176,2026-10-03 13:38,"Sosa, Tomás",Transferencia,29700.00,Pagada,
+PED-10177,2026-10-03 13:52,"Castro, Joaquín",Mercado Pago,168750.00,Pagada,
+PED-10178,2026-10-03 13:55,"Gómez, Facundo",Mercado Pago,101600.00,Pagada,
+PED-10179,2026-10-03 13:56,"Benítez, Julieta",Tarjeta (Payway),43450.00,Pagada,
+PED-10180,2026-10-03 14:48,"Suárez, Franco",Mercado Pago,172950.00,Pagada,
+PED-10181,2026-10-03 14:50,"Silva, Ignacio",Tarjeta (Payway),71150.00,Pagada,527490
+PED-10182,2026-10-03 14:57,"Ortiz, Florencia",Transferencia,35900.00,Pagada,
+PED-10183,2026-10-03 15:09,"Fernández, Valentina",Transferencia,45850.00,Pagada,
+PED-10184,2026-10-03 15:32,"Sosa, Julieta",Transferencia,116800.00,Pagada,
+PED-10185,2026-10-03 15:43,"Giménez, Florencia",Transferencia,109900.00,Pagada,
+PED-10186,2026-10-03 15:43,"Ortiz, Sofía",Mercado Pago,45200.00,Pagada,
+PED-10187,2026-10-03 15:51,"Rodríguez, Martina",Tarjeta (Payway),40500.00,Pagada,700157
+PED-10188,2026-10-03 15:56,"González, Facundo",Mercado Pago,30600.00,Pagada,
+PED-10189,2026-10-03 16:05,"Ortiz, Agustina",Transferencia,25250.00,Pagada,
+PED-10190,2026-10-03 16:07,"Acosta, Paula",Tarjeta (Payway),43500.00,Pagada,169213
+PED-10191,2026-10-03 16:11,"Ruiz, Mateo",Tarjeta (Payway),240000.00,Pagada,268090
+PED-10192,2026-10-03 16:13,"Ortiz, Micaela",Mercado Pago,50700.00,Pagada,
+PED-10193,2026-10-03 16:30,"Herrera, Franco",Mercado Pago,69700.00,Pagada,
+PED-10194,2026-10-03 16:51,"Gómez, Matías",Mercado Pago,24500.00,Pagada,
+PED-10195,2026-10-03 17:22,"Suárez, Julieta",Tarjeta (Payway),88100.00,Pagada,227500
+PED-10196,2026-10-03 17:23,"Romero, Lucía",Mercado Pago,75000.00,Pagada,
+PED-10197,2026-10-03 17:48,"Silva, Joaquín",Tarjeta (Payway),88550.00,Pagada,293411
+PED-10198,2026-10-03 17:50,"Flores, Camila",Mercado Pago,43050.00,Pagada,
+PED-10199,2026-10-03 18:11,"Ortiz, Martina",Mercado Pago,93400.00,Pagada,
+PED-10200,2026-10-03 18:22,"Ortiz, Florencia",Tarjeta (Payway),158150.00,Pagada,857961
+PED-10201,2026-10-03 18:30,"Fernández, Martina",Mercado Pago,104150.00,Pagada,
+PED-10202,2026-10-03 19:10,"Luna, Facundo",Mercado Pago,90500.00,Pagada,
+PED-10203,2026-10-03 19:19,"Ortiz, Paula",Mercado Pago,41850.00,Pagada,
+PED-10204,2026-10-03 19:40,"Cabrera, Agustina",Tarjeta (Payway),63500.00,Pagada,577054
+PED-10205,2026-10-03 19:42,"Giménez, Lucía",Mercado Pago,104950.00,Pagada,
+PED-10206,2026-10-03 19:52,"Álvarez, Mateo",Mercado Pago,48800.00,Pagada,
+PED-10207,2026-10-03 19:56,"Silva, Ignacio",Tarjeta (Payway),107950.00,Pagada,264369
+PED-10208,2026-10-03 20:02,"Cabrera, Julieta",Mercado Pago,23350.00,Pagada,
+PED-10209,2026-10-03 20:02,"Benítez, Joaquín",Transferencia,61250.00,Pagada,
+PED-10210,2026-10-03 20:05,"Fernández, Lautaro",Tarjeta (Payway),157750.00,Pagada,505722
+PED-10211,2026-10-03 20:42,"Ramírez, Lautaro",Tarjeta (Payway),41800.00,Pagada,373607
+PED-10212,2026-10-03 21:06,"Suárez, Franco",Mercado Pago,108600.00,Pagada,
+PED-10213,2026-10-03 21:10,"Juárez, Micaela",Mercado Pago,75700.00,Pagada,
+PED-10214,2026-10-03 21:24,"Suárez, Franco",Transferencia,26950.00,Pagada,
+PED-10215,2026-10-03 21:27,"Ruiz, Julieta",Mercado Pago,26600.00,Pagada,
+PED-10216,2026-10-03 21:45,"González, Santiago",Mercado Pago,53000.00,Pagada,
+PED-10217,2026-10-03 22:10,"Juárez, Joaquín",Mercado Pago,61750.00,Pagada,
+PED-10218,2026-10-03 22:31,"Rodríguez, Lautaro",Mercado Pago,116200.00,Pagada,
+PED-10219,2026-10-03 23:12,"Herrera, Matías",Mercado Pago,115700.00,Pagada,
+PED-10220,2026-10-03 23:14,"Aguirre, Mateo",Tarjeta (Payway),74550.00,Pagada,179169
+PED-10221,2026-10-03 23:14,"Díaz, Agustina",Mercado Pago,63250.00,Pagada,
+PED-10222,2026-10-03 23:23,"Martínez, Lautaro",Mercado Pago,51450.00,Pagada,
+PED-10223,2026-10-03 23:23,"Luna, Joaquín",Transferencia,61000.00,Pagada,
+PED-10224,2026-10-03 23:24,"Benítez, Nicolás",Mercado Pago,34650.00,Pagada,
+PED-10225,2026-10-03 23:40,"Martínez, Mateo",Mercado Pago,78550.00,Pagada,
+PED-10226,2026-10-03 23:45,"Álvarez, Valentina",Mercado Pago,38050.00,Pagada,
+PED-10227,2026-10-04 08:00,"López, Micaela",Mercado Pago,64100.00,Pagada,
+PED-10228,2026-10-04 08:02,"Martínez, Tomás",Mercado Pago,93500.00,Pagada,
+PED-10229,2026-10-04 08:03,"Romero, Franco",Mercado Pago,57500.00,Pagada,
+PED-10230,2026-10-04 08:17,"Rodríguez, Julieta",Transferencia,66000.00,Pagada,
+PED-10231,2026-10-04 08:40,"Martínez, Lucía",Mercado Pago,127250.00,Pagada,
+PED-10232,2026-10-04 08:46,"Núñez, Nicolás",Transferencia,166300.00,Pagada,
+PED-10233,2026-10-04 08:57,"Ruiz, Micaela",Mercado Pago,52150.00,Pagada,
+PED-10234,2026-10-04 08:58,"Acosta, Martina",Mercado Pago,87950.00,Pagada,
+PED-10235,2026-10-04 09:10,"Ortiz, Ignacio",Transferencia,150500.00,Pagada,
+PED-10236,2026-10-04 09:26,"Suárez, Valentina",Mercado Pago,36100.00,Pagada,
+PED-10237,2026-10-04 10:16,"Giménez, Facundo",Mercado Pago,108200.00,Pagada,
+PED-10238,2026-10-04 10:26,"Martínez, Nicolás",Mercado Pago,61600.00,Pagada,
+PED-10239,2026-10-04 10:28,"González, Lucía",Tarjeta (Payway),44450.00,Pagada,147997
+PED-10240,2026-10-04 10:28,"Álvarez, Camila",Mercado Pago,76900.00,Pagada,
+PED-10241,2026-10-04 10:30,"Flores, Micaela",Tarjeta (Payway),32150.00,Pagada,206008
+PED-10242,2026-10-04 10:36,"Díaz, Franco",Tarjeta (Payway),36400.00,Pagada,574458
+PED-10243,2026-10-04 10:43,"Benítez, Nicolás",Transferencia,82250.00,Pagada,
+PED-10244,2026-10-04 10:49,"Medina, Ignacio",Mercado Pago,99850.00,Pagada,
+PED-10245,2026-10-04 10:53,"González, Tomás",Mercado Pago,31200.00,Pagada,
+PED-10246,2026-10-04 11:14,"Álvarez, Paula",Mercado Pago,25050.00,Pagada,
+PED-10247,2026-10-04 11:23,"Ruiz, Agustina",Mercado Pago,167800.00,Pagada,
+PED-10248,2026-10-04 11:52,"Luna, Matías",Tarjeta (Payway),100200.00,Pagada,090801
+PED-10249,2026-10-04 11:52,"Díaz, Valentina",Mercado Pago,26500.00,Pagada,
+PED-10250,2026-10-04 12:11,"Martínez, Nicolás",Mercado Pago,195300.00,Pagada,
+PED-10251,2026-10-04 12:41,"Sosa, Santiago",Tarjeta (Payway),87900.00,Pagada,804966
+PED-10252,2026-10-04 13:28,"Pérez, Tomás",Tarjeta (Payway),28800.00,Pagada,087539
+PED-10253,2026-10-04 13:32,"Martínez, Julieta",Tarjeta (Payway),87300.00,Cancelada,487038
+PED-10254,2026-10-04 14:41,"Torres, Sofía",Tarjeta (Payway),59200.00,Pagada,247661
+PED-10255,2026-10-04 14:42,"Ruiz, Nicolás",Tarjeta (Payway),35050.00,Pagada,299666
+PED-10256,2026-10-04 14:48,"Romero, Julieta",Tarjeta (Payway),76450.00,Pagada,025584
+PED-10257,2026-10-04 14:55,"Giménez, Julieta",Mercado Pago,38050.00,Pagada,
+PED-10258,2026-10-04 14:55,"Herrera, Micaela",Mercado Pago,60900.00,Pagada,
+PED-10259,2026-10-04 15:00,"Ruiz, Facundo",Mercado Pago,68250.00,Pagada,
+PED-10260,2026-10-04 15:11,"Ramírez, Paula",Mercado Pago,69950.00,Pagada,
+PED-10261,2026-10-04 15:13,"Medina, Julieta",Mercado Pago,104700.00,Pagada,
+PED-10262,2026-10-04 15:41,"Castro, Florencia",Transferencia,65400.00,Pagada,
+PED-10263,2026-10-04 15:42,"Díaz, Ignacio",Mercado Pago,58550.00,Pagada,
+PED-10264,2026-10-04 16:06,"Díaz, Camila",Transferencia,123350.00,Pagada,
+PED-10265,2026-10-04 16:10,"Castro, Santiago",Transferencia,25450.00,Pagada,
+PED-10266,2026-10-04 16:21,"Flores, Franco",Mercado Pago,88150.00,Pagada,
+PED-10267,2026-10-04 16:35,"Castro, Florencia",Tarjeta (Payway),69600.00,Pagada,139060
+PED-10268,2026-10-04 16:43,"Luna, Tomás",Tarjeta (Payway),38800.00,Pagada,972923
+PED-10269,2026-10-04 16:46,"Aguirre, Agustina",Transferencia,65200.00,Pagada,
+PED-10270,2026-10-04 17:41,"López, Franco",Transferencia,46400.00,Pagada,
+PED-10271,2026-10-04 17:42,"Gómez, Lautaro",Mercado Pago,196450.00,Pagada,
+PED-10272,2026-10-04 17:58,"Medina, Lucía",Tarjeta (Payway),167800.00,Pagada,715414
+PED-10273,2026-10-04 18:05,"Ramírez, Matías",Tarjeta (Payway),29950.00,Pagada,986298
+PED-10274,2026-10-04 18:09,"Cabrera, Nicolás",Mercado Pago,50650.00,Pagada,
+PED-10275,2026-10-04 18:22,"Medina, Ignacio",Mercado Pago,62650.00,Pagada,
+PED-10276,2026-10-04 18:29,"Torres, Nicolás",Transferencia,85500.00,Pagada,
+PED-10277,2026-10-04 18:30,"Suárez, Florencia",Tarjeta (Payway),89950.00,Pagada,716058
+PED-10278,2026-10-04 18:32,"Suárez, Camila",Transferencia,72950.00,Pagada,
+PED-10279,2026-10-04 18:33,"Suárez, Paula",Mercado Pago,67150.00,Pagada,
+PED-10280,2026-10-04 18:37,"Romero, Sofía",Mercado Pago,101050.00,Pagada,
+PED-10281,2026-10-04 18:45,"Sosa, Micaela",Transferencia,49350.00,Pagada,
+PED-10282,2026-10-04 18:48,"Cabrera, Camila",Tarjeta (Payway),42500.00,Pagada,971687
+PED-10283,2026-10-04 18:50,"Ramírez, Julieta",Transferencia,49350.00,Pagada,
+PED-10284,2026-10-04 18:53,"Fernández, Camila",Tarjeta (Payway),27050.00,Pagada,059620
+PED-10285,2026-10-04 18:56,"Medina, Ignacio",Mercado Pago,71500.00,Pagada,
+PED-10286,2026-10-04 19:10,"López, Ignacio",Mercado Pago,69200.00,Pagada,
+PED-10287,2026-10-04 19:21,"Fernández, Camila",Transferencia,102500.00,Pagada,
+PED-10288,2026-10-04 19:31,"Fernández, Julieta",Mercado Pago,53850.00,Pagada,
+PED-10289,2026-10-04 19:36,"Herrera, Franco",Mercado Pago,66200.00,Pagada,
+PED-10290,2026-10-04 19:40,"Ortiz, Nicolás",Mercado Pago,106650.00,Pagada,
+PED-10291,2026-10-04 19:55,"Cabrera, Micaela",Mercado Pago,35850.00,Pagada,
+PED-10292,2026-10-04 20:05,"Luna, Micaela",Mercado Pago,64450.00,Pagada,
+PED-10293,2026-10-04 20:41,"Núñez, Florencia",Mercado Pago,81500.00,Pagada,
+PED-10294,2026-10-04 20:44,"Silva, Micaela",Mercado Pago,71700.00,Pagada,
+PED-10295,2026-10-04 20:50,"Martínez, Florencia",Tarjeta (Payway),88350.00,Pagada,039120
+PED-10296,2026-10-04 21:11,"Herrera, Nicolás",Tarjeta (Payway),44200.00,Pagada,843370
+PED-10297,2026-10-04 21:23,"Sosa, Santiago",Mercado Pago,58350.00,Pagada,
+PED-10298,2026-10-04 21:55,"López, Facundo",Mercado Pago,66900.00,Pagada,
+PED-10299,2026-10-04 21:58,"Luna, Mateo",Mercado Pago,101800.00,Pagada,
+PED-10300,2026-10-04 22:05,"Álvarez, Paula",Mercado Pago,79300.00,Pagada,
+PED-10301,2026-10-04 22:29,"Díaz, Agustina",Mercado Pago,100550.00,Pagada,
+PED-10302,2026-10-04 22:37,"Núñez, Micaela",Mercado Pago,56700.00,Pagada,
+PED-10303,2026-10-04 22:44,"Acosta, Micaela",Tarjeta (Payway),18000.00,Pagada,883362
+PED-10304,2026-10-04 22:57,"Giménez, Julieta",Transferencia,51500.00,Cancelada,
+PED-10305,2026-10-04 23:13,"Pérez, Joaquín",Transferencia,64950.00,Pagada,
+PED-10306,2026-10-04 23:34,"Suárez, Joaquín",Mercado Pago,52500.00,Pagada,
+PED-10307,2026-10-04 23:44,"Ramírez, Joaquín",Mercado Pago,42100.00,Pagada,
+PED-10308,2026-10-04 23:55,"Torres, Florencia",Mercado Pago,50600.00,Pagada,
+PED-10309,2026-10-05 08:04,"López, Paula",Mercado Pago,89700.00,Pagada,
+PED-10310,2026-10-05 08:07,"Rodríguez, Lautaro",Mercado Pago,96550.00,Pagada,
+PED-10311,2026-10-05 08:29,"Flores, Micaela",Tarjeta (Payway),23150.00,Pagada,434581
+PED-10312,2026-10-05 08:34,"Ramírez, Tomás",Tarjeta (Payway),44550.00,Pagada,448160
+PED-10313,2026-10-05 08:41,"Álvarez, Franco",Mercado Pago,125400.00,Pagada,
+PED-10314,2026-10-05 08:54,"Ruiz, Nicolás",Tarjeta (Payway),46700.00,Pagada,200993
+PED-10315,2026-10-05 09:10,"Romero, Lucía",Mercado Pago,71000.00,Pagada,
+PED-10316,2026-10-05 09:12,"Giménez, Florencia",Tarjeta (Payway),49100.00,Pagada,556470
+PED-10317,2026-10-05 09:20,"Rodríguez, Paula",Mercado Pago,45500.00,Pagada,
+PED-10318,2026-10-05 09:36,"Molina, Facundo",Mercado Pago,46950.00,Pagada,
+PED-10319,2026-10-05 09:38,"Martínez, Mateo",Mercado Pago,70100.00,Pagada,
+PED-10320,2026-10-05 09:42,"Flores, Lucía",Mercado Pago,67900.00,Pagada,
+PED-10321,2026-10-05 09:45,"Giménez, Camila",Mercado Pago,85750.00,Pagada,
+PED-10322,2026-10-05 09:46,"López, Agustina",Mercado Pago,27550.00,Pagada,
+PED-10323,2026-10-05 09:50,"Ortiz, Mateo",Mercado Pago,48700.00,Pagada,
+PED-10324,2026-10-05 09:51,"Medina, Lautaro",Mercado Pago,59700.00,Pagada,
+PED-10325,2026-10-05 10:08,"Gómez, Camila",Tarjeta (Payway),18000.00,Pagada,227393
+PED-10326,2026-10-05 10:13,"Benítez, Paula",Tarjeta (Payway),137400.00,Pagada,531427
+PED-10327,2026-10-05 10:24,"Romero, Paula",Mercado Pago,31200.00,Pagada,
+PED-10328,2026-10-05 10:38,"González, Valentina",Mercado Pago,107100.00,Pagada,
+PED-10329,2026-10-05 10:38,"Núñez, Julieta",Mercado Pago,58900.00,Pagada,
+PED-10330,2026-10-05 10:46,"Acosta, Martina",Transferencia,68200.00,Pagada,
+PED-10331,2026-10-05 11:08,"Luna, Franco",Tarjeta (Payway),26500.00,Pagada,636271
+PED-10332,2026-10-05 11:18,"Fernández, Agustina",Mercado Pago,61100.00,Pagada,
+PED-10333,2026-10-05 11:20,"Luna, Valentina",Mercado Pago,44700.00,Pagada,
+PED-10334,2026-10-05 11:27,"Ramírez, Nicolás",Mercado Pago,51150.00,Pagada,
+PED-10335,2026-10-05 11:51,"Herrera, Agustina",Mercado Pago,126650.00,Pagada,
+PED-10336,2026-10-05 11:56,"Ortiz, Valentina",Tarjeta (Payway),93550.00,Pagada,146860
+PED-10337,2026-10-05 12:01,"Romero, Micaela",Mercado Pago,40700.00,Pagada,
+PED-10338,2026-10-05 12:14,"López, Facundo",Mercado Pago,67600.00,Pagada,
+PED-10339,2026-10-05 12:45,"Álvarez, Lucía",Tarjeta (Payway),95150.00,Pagada,534980
+PED-10340,2026-10-05 12:46,"Álvarez, Mateo",Tarjeta (Payway),103600.00,Pagada,874019
+PED-10341,2026-10-05 12:57,"Gómez, Ignacio",Mercado Pago,151150.00,Pagada,
+PED-10342,2026-10-05 13:00,"Núñez, Micaela",Tarjeta (Payway),59100.00,Pagada,775556
+PED-10343,2026-10-05 13:09,"Romero, Camila",Mercado Pago,46600.00,Pagada,
+PED-10344,2026-10-05 13:12,"Benítez, Sofía",Transferencia,41750.00,Pagada,
+PED-10345,2026-10-05 13:37,"Juárez, Lucía",Mercado Pago,42000.00,Pagada,
+PED-10346,2026-10-05 14:22,"Gómez, Matías",Tarjeta (Payway),67200.00,Pagada,227300
+PED-10347,2026-10-05 14:32,"Suárez, Valentina",Mercado Pago,97950.00,Pagada,
+PED-10348,2026-10-05 14:40,"Díaz, Nicolás",Tarjeta (Payway),58950.00,Pagada,393140
+PED-10349,2026-10-05 14:55,"Medina, Agustina",Tarjeta (Payway),47450.00,Pagada,480333
+PED-10350,2026-10-05 15:01,"Medina, Facundo",Mercado Pago,18000.00,Pagada,
+PED-10351,2026-10-05 15:05,"Ortiz, Micaela",Mercado Pago,122800.00,Pagada,
+PED-10352,2026-10-05 15:06,"Sosa, Micaela",Transferencia,67800.00,Pagada,
+PED-10353,2026-10-05 15:21,"López, Lucía",Mercado Pago,87350.00,Pagada,
+PED-10354,2026-10-05 15:37,"Núñez, Lautaro",Tarjeta (Payway),70100.00,Pagada,792929
+PED-10355,2026-10-05 16:07,"Ramírez, Paula",Tarjeta (Payway),31750.00,Pagada,
+PED-10356,2026-10-05 16:10,"Romero, Santiago",Tarjeta (Payway),49350.00,Pagada,483831
+PED-10357,2026-10-05 16:15,"Juárez, Florencia",Mercado Pago,46500.00,Pagada,
+PED-10358,2026-10-05 16:21,"Fernández, Santiago",Tarjeta (Payway),75850.00,Pagada,643260
+PED-10359,2026-10-05 16:26,"Medina, Valentina",Mercado Pago,97750.00,Pagada,
+PED-10360,2026-10-05 16:52,"Torres, Ignacio",Tarjeta (Payway),94750.00,Pagada,660808
+PED-10361,2026-10-05 16:53,"Gómez, Nicolás",Tarjeta (Payway),44800.00,Pagada,116532
+PED-10362,2026-10-05 17:02,"González, Micaela",Mercado Pago,38250.00,Pagada,
+PED-10363,2026-10-05 17:06,"Romero, Tomás",Mercado Pago,60750.00,Pagada,
+PED-10364,2026-10-05 17:15,"Álvarez, Micaela",Tarjeta (Payway),67300.00,Pagada,174441
+PED-10365,2026-10-05 17:23,"Castro, Tomás",Mercado Pago,44450.00,Pagada,
+PED-10366,2026-10-05 17:24,"Suárez, Mateo",Mercado Pago,26650.00,Pagada,
+PED-10367,2026-10-05 18:08,"Aguirre, Micaela",Transferencia,138050.00,Pagada,
+PED-10368,2026-10-05 18:11,"Ortiz, Nicolás",Transferencia,80400.00,Pagada,
+PED-10369,2026-10-05 18:35,"Luna, Tomás",Mercado Pago,38100.00,Pagada,
+PED-10370,2026-10-05 18:36,"Álvarez, Joaquín",Tarjeta (Payway),141750.00,Pagada,043265
+PED-10371,2026-10-05 18:46,"Luna, Joaquín",Mercado Pago,33400.00,Pagada,
+PED-10372,2026-10-05 18:47,"Sosa, Ignacio",Mercado Pago,58700.00,Pagada,
+PED-10373,2026-10-05 18:52,"Ortiz, Camila",Tarjeta (Payway),115350.00,Pagada,972748
+PED-10374,2026-10-05 18:57,"Cabrera, Franco",Tarjeta (Payway),60400.00,Pagada,782848
+PED-10375,2026-10-05 19:02,"Giménez, Agustina",Mercado Pago,89800.00,Pagada,
+PED-10376,2026-10-05 19:06,"Pérez, Sofía",Tarjeta (Payway),66300.00,Pagada,051941
+PED-10377,2026-10-05 19:36,"Juárez, Joaquín",Mercado Pago,93950.00,Pagada,
+PED-10378,2026-10-05 19:38,"Ortiz, Tomás",Tarjeta (Payway),36750.00,Pagada,132061
+PED-10379,2026-10-05 20:09,"Díaz, Valentina",Mercado Pago,95800.00,Pagada,
+PED-10380,2026-10-05 20:22,"Aguirre, Camila",Transferencia,41300.00,Pagada,
+PED-10381,2026-10-05 20:29,"González, Valentina",Mercado Pago,37900.00,Pagada,
+PED-10382,2026-10-05 20:45,"Silva, Agustina",Transferencia,64900.00,Pagada,
+PED-10383,2026-10-05 20:49,"Herrera, Facundo",Transferencia,110150.00,Pagada,
+PED-10384,2026-10-05 21:55,"Giménez, Lucía",Tarjeta (Payway),44650.00,Pagada,680425
+PED-10385,2026-10-05 22:10,"Rodríguez, Julieta",Mercado Pago,80000.00,Pagada,
+PED-10386,2026-10-05 22:23,"Suárez, Paula",Tarjeta (Payway),128350.00,Pagada,396450
+PED-10387,2026-10-05 22:43,"Herrera, Julieta",Tarjeta (Payway),52300.00,Pagada,514785
+PED-10388,2026-10-05 22:43,"Luna, Lucía",Tarjeta (Payway),36900.00,Pagada,255986
+PED-10389,2026-10-05 22:58,"Álvarez, Ignacio",Tarjeta (Payway),34150.00,Pagada,406829
+PED-10390,2026-10-05 22:59,"Álvarez, Santiago",Mercado Pago,36250.00,Pagada,
+PED-10391,2026-10-05 23:06,"González, Nicolás",Mercado Pago,52200.00,Pagada,
+PED-10392,2026-10-05 23:12,"Rodríguez, Santiago",Transferencia,56650.00,Pagada,
+PED-10393,2026-10-05 23:39,"González, Florencia",Mercado Pago,85500.00,Pagada,
+PED-10394,2026-10-05 23:44,"Juárez, Facundo",Transferencia,25600.00,Pagada,
+PED-10395,2026-10-05 23:53,"Juárez, Julieta",Transferencia,150600.00,Pagada,
+PED-10396,2026-10-05 23:54,"Pérez, Facundo",Mercado Pago,95200.00,Pagada,
+PED-10397,2026-10-05 23:55,"Flores, Camila",Mercado Pago,132350.00,Pagada,
+PED-10398,2026-10-06 08:05,"González, Santiago",Mercado Pago,18000.00,Pagada,
+PED-10399,2026-10-06 08:34,"Juárez, Nicolás",Mercado Pago,59450.00,Pagada,
+PED-10400,2026-10-06 08:45,"Romero, Lucía",Mercado Pago,88750.00,Pagada,
+PED-10401,2026-10-06 09:15,"González, Paula",Mercado Pago,84400.00,Pagada,
+PED-10402,2026-10-06 09:58,"Giménez, Ignacio",Mercado Pago,68350.00,Pagada,
+PED-10403,2026-10-06 10:16,"Fernández, Julieta",Mercado Pago,80600.00,Pagada,
+PED-10404,2026-10-06 10:17,"Pérez, Santiago",Mercado Pago,76550.00,Pagada,
+PED-10405,2026-10-06 10:25,"Luna, Lautaro",Mercado Pago,72750.00,Pagada,
+PED-10406,2026-10-06 10:29,"Castro, Florencia",Mercado Pago,74550.00,Pagada,
+PED-10407,2026-10-06 10:35,"Díaz, Micaela",Tarjeta (Payway),73150.00,Pagada,970461
+PED-10408,2026-10-06 11:08,"Giménez, Florencia",Tarjeta (Payway),49750.00,Pagada,232030
+PED-10409,2026-10-06 11:24,"Juárez, Paula",Tarjeta (Payway),37150.00,Pagada,490932
+PED-10410,2026-10-06 11:32,"Herrera, Valentina",Mercado Pago,44900.00,Pagada,
+PED-10411,2026-10-06 11:37,"Juárez, Valentina",Mercado Pago,107700.00,Pagada,
+PED-10412,2026-10-06 11:42,"Silva, Paula",Transferencia,56800.00,Pagada,
+PED-10413,2026-10-06 11:59,"Luna, Sofía",Mercado Pago,69950.00,Pagada,
+PED-10414,2026-10-06 12:36,"Álvarez, Santiago",Tarjeta (Payway),79450.00,Pagada,325837
+PED-10415,2026-10-06 12:51,"Romero, Camila",Mercado Pago,92100.00,Pagada,
+PED-10416,2026-10-06 13:04,"Álvarez, Micaela",Transferencia,41450.00,Pagada,
+PED-10417,2026-10-06 13:36,"Álvarez, Sofía",Mercado Pago,43650.00,Pagada,
+PED-10418,2026-10-06 13:41,"Giménez, Tomás",Mercado Pago,78250.00,Pagada,
+PED-10419,2026-10-06 14:05,"Giménez, Joaquín",Transferencia,72700.00,Pagada,
+PED-10420,2026-10-06 14:22,"Benítez, Agustina",Mercado Pago,72850.00,Pagada,
+PED-10421,2026-10-06 14:27,"González, Florencia",Transferencia,82450.00,Pagada,
+PED-10422,2026-10-06 15:06,"Rodríguez, Joaquín",Tarjeta (Payway),71400.00,Pagada,496923
+PED-10423,2026-10-06 15:24,"Benítez, Agustina",Mercado Pago,78250.00,Cancelada,
+PED-10424,2026-10-06 15:37,"Núñez, Lautaro",Mercado Pago,50300.00,Pagada,
+PED-10425,2026-10-06 15:47,"Díaz, Sofía",Tarjeta (Payway),45150.00,Pagada,449793
+PED-10426,2026-10-06 15:55,"Ramírez, Mateo",Mercado Pago,91950.00,Pagada,
+PED-10427,2026-10-06 15:57,"Díaz, Lautaro",Mercado Pago,31950.00,Pagada,
+PED-10428,2026-10-06 16:14,"Benítez, Facundo",Tarjeta (Payway),39850.00,Pagada,755955
+PED-10429,2026-10-06 16:18,"Ortiz, Franco",Transferencia,24900.00,Pagada,
+PED-10430,2026-10-06 16:30,"González, Matías",Tarjeta (Payway),79950.00,Pagada,653036
+PED-10431,2026-10-06 16:39,"Sosa, Franco",Transferencia,34500.00,Pagada,
+PED-10432,2026-10-06 16:42,"Ruiz, Florencia",Mercado Pago,59750.00,Pagada,
+PED-10433,2026-10-06 16:49,"Acosta, Lautaro",Mercado Pago,28400.00,Pagada,
+PED-10434,2026-10-06 16:49,"Rodríguez, Ignacio",Transferencia,62650.00,Pagada,
+PED-10435,2026-10-06 16:51,"Ramírez, Agustina",Mercado Pago,65900.00,Pagada,
+PED-10436,2026-10-06 16:52,"Juárez, Matías",Mercado Pago,43850.00,Cancelada,
+PED-10437,2026-10-06 16:53,"Díaz, Camila",Mercado Pago,126750.00,Pagada,
+PED-10438,2026-10-06 17:36,"Giménez, Lautaro",Mercado Pago,66150.00,Pagada,
+PED-10439,2026-10-06 17:47,"González, Mateo",Mercado Pago,96850.00,Pagada,
+PED-10440,2026-10-06 18:10,"Pérez, Mateo",Transferencia,125400.00,Pagada,
+PED-10441,2026-10-06 18:16,"Díaz, Ignacio",Mercado Pago,24500.00,Pagada,
+PED-10442,2026-10-06 18:21,"Sosa, Julieta",Mercado Pago,56250.00,Pagada,
+PED-10443,2026-10-06 18:27,"Álvarez, Mateo",Mercado Pago,105300.00,Pagada,
+PED-10444,2026-10-06 18:30,"Castro, Facundo",Mercado Pago,66200.00,Pagada,
+PED-10445,2026-10-06 18:38,"Sosa, Valentina",Mercado Pago,20950.00,Pagada,
+PED-10446,2026-10-06 19:18,"Castro, Martina",Tarjeta (Payway),140950.00,Pagada,993490
+PED-10447,2026-10-06 19:22,"Torres, Agustina",Mercado Pago,53950.00,Cancelada,
+PED-10448,2026-10-06 19:25,"Ramírez, Julieta",Mercado Pago,92200.00,Pagada,
+PED-10449,2026-10-06 19:36,"Fernández, Facundo",Mercado Pago,73350.00,Pagada,
+PED-10450,2026-10-06 19:44,"Ruiz, Micaela",Tarjeta (Payway),49650.00,Pagada,459678
+PED-10451,2026-10-06 20:02,"Rodríguez, Martina",Tarjeta (Payway),91550.00,Pagada,547452
+PED-10452,2026-10-06 20:23,"Pérez, Santiago",Mercado Pago,85200.00,Pagada,
+PED-10453,2026-10-06 20:50,"Silva, Matías",Mercado Pago,81800.00,Pagada,
+PED-10454,2026-10-06 21:07,"Castro, Franco",Mercado Pago,57550.00,Pagada,
+PED-10455,2026-10-06 21:16,"Aguirre, Micaela",Mercado Pago,62100.00,Pagada,
+PED-10456,2026-10-06 21:44,"Juárez, Franco",Mercado Pago,104500.00,Pagada,
+PED-10457,2026-10-06 22:00,"Benítez, Lautaro",Mercado Pago,19650.00,Pagada,
+PED-10458,2026-10-06 22:03,"Álvarez, Ignacio",Tarjeta (Payway),85300.00,Pagada,253753
+PED-10459,2026-10-06 22:10,"Juárez, Paula",Mercado Pago,29300.00,Pagada,
+PED-10460,2026-10-06 22:16,"Fernández, Valentina",Mercado Pago,80900.00,Pagada,
+PED-10461,2026-10-06 22:17,"Luna, Sofía",Mercado Pago,20000.00,Pagada,
+PED-10462,2026-10-06 22:20,"Pérez, Matías",Mercado Pago,51000.00,Pagada,
+PED-10463,2026-10-06 22:32,"Giménez, Facundo",Tarjeta (Payway),44600.00,Pagada,954583
+PED-10464,2026-10-06 22:52,"Romero, Paula",Transferencia,96950.00,Pagada,
+PED-10465,2026-10-06 22:53,"Acosta, Florencia",Mercado Pago,97800.00,Pagada,
+PED-10466,2026-10-06 23:02,"Medina, Nicolás",Transferencia,19050.00,Pagada,
+PED-10467,2026-10-06 23:10,"Flores, Franco",Mercado Pago,66500.00,Pagada,
+PED-10468,2026-10-06 23:14,"Medina, Florencia",Tarjeta (Payway),55500.00,Pagada,916979
+PED-10469,2026-10-07 08:07,"Torres, Mateo",Mercado Pago,54150.00,Pagada,
+PED-10470,2026-10-07 08:11,"Ruiz, Joaquín",Tarjeta (Payway),35150.00,Pagada,245811
+PED-10471,2026-10-07 08:30,"Fernández, Facundo",Mercado Pago,56500.00,Pagada,
+PED-10472,2026-10-07 08:54,"Juárez, Facundo",Mercado Pago,54350.00,Pagada,
+PED-10473,2026-10-07 08:55,"Rodríguez, Sofía",Transferencia,71450.00,Pagada,
+PED-10474,2026-10-07 09:00,"Giménez, Martina",Tarjeta (Payway),55600.00,Pagada,320860
+PED-10475,2026-10-07 09:07,"Díaz, Sofía",Tarjeta (Payway),59800.00,Pagada,557007
+PED-10476,2026-10-07 09:43,"Medina, Mateo",Tarjeta (Payway),145150.00,Pagada,845921
+PED-10477,2026-10-07 09:58,"Pérez, Matías",Mercado Pago,37750.00,Pagada,
+PED-10478,2026-10-07 10:15,"Cabrera, Lucía",Tarjeta (Payway),57150.00,Pagada,913987
+PED-10479,2026-10-07 10:25,"Medina, Camila",Mercado Pago,23250.00,Pagada,
+PED-10480,2026-10-07 10:26,"Castro, Florencia",Mercado Pago,154750.00,Pagada,
+PED-10481,2026-10-07 10:45,"Cabrera, Mateo",Transferencia,80100.00,Pagada,
+PED-10482,2026-10-07 10:46,"Molina, Facundo",Tarjeta (Payway),38500.00,Pagada,256863
+PED-10483,2026-10-07 10:47,"Martínez, Florencia",Tarjeta (Payway),56900.00,Cancelada,717513
+PED-10484,2026-10-07 10:55,"Acosta, Micaela",Mercado Pago,61400.00,Pagada,
+PED-10485,2026-10-07 11:02,"Molina, Camila",Mercado Pago,58900.00,Pagada,
+PED-10486,2026-10-07 11:07,"Molina, Joaquín",Mercado Pago,162100.00,Pagada,
+PED-10487,2026-10-07 11:23,"Pérez, Martina",Mercado Pago,89150.00,Pagada,
+PED-10488,2026-10-07 11:34,"Juárez, Julieta",Mercado Pago,18000.00,Pagada,
+PED-10489,2026-10-07 11:39,"Gómez, Matías",Mercado Pago,47200.00,Pagada,
+PED-10490,2026-10-07 11:45,"Ortiz, Lautaro",Mercado Pago,63150.00,Pagada,
+PED-10491,2026-10-07 11:48,"Molina, Ignacio",Mercado Pago,73150.00,Pagada,
+PED-10492,2026-10-07 12:14,"Acosta, Tomás",Mercado Pago,51000.00,Pagada,
+PED-10493,2026-10-07 12:23,"Cabrera, Facundo",Mercado Pago,54450.00,Pagada,
+PED-10494,2026-10-07 13:06,"Gómez, Mateo",Transferencia,109350.00,Pagada,
+PED-10495,2026-10-07 13:09,"Ortiz, Facundo",Tarjeta (Payway),26350.00,Pagada,873070
+PED-10496,2026-10-07 13:17,"Martínez, Martina",Tarjeta (Payway),69100.00,Pagada,713440
+PED-10497,2026-10-07 13:50,"Ortiz, Nicolás",Transferencia,82100.00,Pagada,
+PED-10498,2026-10-07 13:50,"Castro, Mateo",Mercado Pago,31700.00,Pagada,
+PED-10499,2026-10-07 13:53,"Aguirre, Franco",Tarjeta (Payway),42100.00,Pagada,707436
+PED-10500,2026-10-07 14:07,"Gómez, Tomás",Tarjeta (Payway),102000.00,Pagada,610007
+PED-10501,2026-10-07 14:17,"Torres, Julieta",Tarjeta (Payway),18450.00,Pagada,486349
+PED-10502,2026-10-07 14:22,"Luna, Lautaro",Mercado Pago,22700.00,Pagada,
+PED-10503,2026-10-07 14:28,"Herrera, Micaela",Tarjeta (Payway),40700.00,Pagada,991888
+PED-10504,2026-10-07 14:47,"Medina, Franco",Mercado Pago,88550.00,Pagada,
+PED-10505,2026-10-07 14:48,"Torres, Facundo",Mercado Pago,23000.00,Pagada,
+PED-10506,2026-10-07 15:22,"Castro, Valentina",Tarjeta (Payway),88550.00,Pagada,837815
+PED-10507,2026-10-07 15:40,"Romero, Mateo",Tarjeta (Payway),42000.00,Pagada,527577
+PED-10508,2026-10-07 15:47,"Suárez, Facundo",Tarjeta (Payway),45750.00,Pagada,495636
+PED-10509,2026-10-07 16:44,"Silva, Valentina",Mercado Pago,34750.00,Pagada,
+PED-10510,2026-10-07 17:02,"Ruiz, Paula",Tarjeta (Payway),94750.00,Pagada,241836
+PED-10511,2026-10-07 17:11,"Medina, Tomás",Tarjeta (Payway),28200.00,Pagada,531545
+PED-10512,2026-10-07 17:15,"Benítez, Santiago",Tarjeta (Payway),97700.00,Pagada,256610
+PED-10513,2026-10-07 17:21,"Herrera, Matías",Tarjeta (Payway),61150.00,Pagada,
+PED-10514,2026-10-07 17:26,"Giménez, Facundo",Tarjeta (Payway),240000.00,Pagada,499629
+PED-10515,2026-10-07 17:30,"López, Facundo",Mercado Pago,94000.00,Pagada,
+PED-10516,2026-10-07 18:04,"Luna, Florencia",Mercado Pago,41950.00,Pagada,
+PED-10517,2026-10-07 18:08,"Acosta, Micaela",Tarjeta (Payway),113050.00,Pagada,482994
+PED-10518,2026-10-07 18:18,"López, Sofía",Mercado Pago,39800.00,Pagada,
+PED-10519,2026-10-07 18:29,"Álvarez, Nicolás",Mercado Pago,18000.00,Pagada,
+PED-10520,2026-10-07 18:53,"Núñez, Franco",Mercado Pago,43050.00,Pagada,
+PED-10521,2026-10-07 18:56,"Sosa, Martina",Tarjeta (Payway),36900.00,Pagada,415329
+PED-10522,2026-10-07 19:09,"González, Lucía",Mercado Pago,103050.00,Pagada,
+PED-10523,2026-10-07 19:17,"Castro, Joaquín",Mercado Pago,38500.00,Pagada,
+PED-10524,2026-10-07 19:36,"Herrera, Santiago",Tarjeta (Payway),211050.00,Pagada,357054
+PED-10525,2026-10-07 19:49,"Juárez, Mateo",Tarjeta (Payway),53650.00,Pagada,927594
+PED-10526,2026-10-07 20:00,"Ruiz, Valentina",Transferencia,31300.00,Pagada,
+PED-10527,2026-10-07 20:08,"Martínez, Sofía",Mercado Pago,32800.00,Pagada,
+PED-10528,2026-10-07 20:15,"Silva, Mateo",Mercado Pago,34150.00,Pagada,
+PED-10529,2026-10-07 20:17,"Cabrera, Camila",Tarjeta (Payway),72700.00,Pagada,508700
+PED-10530,2026-10-07 20:20,"Herrera, Tomás",Transferencia,120150.00,Pagada,
+PED-10531,2026-10-07 20:22,"Flores, Matías",Mercado Pago,63550.00,Pagada,
+PED-10532,2026-10-07 20:51,"Pérez, Micaela",Mercado Pago,85300.00,Pagada,
+PED-10533,2026-10-07 20:58,"Gómez, Agustina",Tarjeta (Payway),54750.00,Pagada,502678
+PED-10534,2026-10-07 21:05,"Castro, Florencia",Transferencia,60200.00,Pagada,
+PED-10535,2026-10-07 21:32,"Medina, Camila",Mercado Pago,67350.00,Pagada,
+PED-10536,2026-10-07 21:34,"Ruiz, Valentina",Mercado Pago,76450.00,Pagada,
+PED-10537,2026-10-07 22:13,"Aguirre, Paula",Mercado Pago,54050.00,Pagada,
+PED-10538,2026-10-07 22:25,"González, Martina",Tarjeta (Payway),30200.00,Pagada,120639
+PED-10539,2026-10-07 23:00,"Silva, Valentina",Mercado Pago,78650.00,Pagada,
+PED-10540,2026-10-07 23:01,"Giménez, Matías",Mercado Pago,28100.00,Pagada,
+PED-10541,2026-10-07 23:06,"Ruiz, Florencia",Mercado Pago,47750.00,Pagada,
+PED-10542,2026-10-07 23:16,"Ramírez, Micaela",Tarjeta (Payway),50000.00,Pagada,018271
+PED-10543,2026-10-07 23:21,"Acosta, Agustina",Tarjeta (Payway),99850.00,Pagada,281341
+PED-10544,2026-10-07 23:31,"Benítez, Martina",Mercado Pago,106050.00,Pagada,
+PED-10545,2026-10-07 23:37,"Cabrera, Paula",Tarjeta (Payway),47000.00,Pagada,344810
+PED-10546,2026-10-07 23:56,"Sosa, Sofía",Tarjeta (Payway),116150.00,Pagada,444325
+PED-10547,2026-10-08 08:09,"Pérez, Micaela",Mercado Pago,79100.00,Pagada,
+PED-10548,2026-10-08 08:15,"Herrera, Paula",Mercado Pago,34700.00,Pagada,
+PED-10549,2026-10-08 08:20,"Silva, Micaela",Mercado Pago,72000.00,Pagada,
+PED-10550,2026-10-08 08:31,"Flores, Lautaro",Mercado Pago,43050.00,Pagada,
+PED-10551,2026-10-08 08:53,"Castro, Matías",Mercado Pago,106500.00,Pagada,
+PED-10552,2026-10-08 10:03,"Benítez, Franco",Transferencia,100800.00,Pagada,
+PED-10553,2026-10-08 10:19,"Rodríguez, Matías",Mercado Pago,75550.00,Pagada,
+PED-10554,2026-10-08 10:28,"Ruiz, Agustina",Mercado Pago,58250.00,Pagada,
+PED-10555,2026-10-08 10:33,"Castro, Florencia",Tarjeta (Payway),43450.00,Pagada,270670
+PED-10556,2026-10-08 10:39,"Ortiz, Facundo",Tarjeta (Payway),30250.00,Pagada,023040
+PED-10557,2026-10-08 10:57,"Castro, Julieta",Mercado Pago,39600.00,Pagada,
+PED-10558,2026-10-08 11:25,"Giménez, Camila",Tarjeta (Payway),60600.00,Pagada,837401
+PED-10559,2026-10-08 11:54,"Martínez, Martina",Tarjeta (Payway),36950.00,Pagada,510604
+PED-10560,2026-10-08 12:00,"Aguirre, Tomás",Tarjeta (Payway),34750.00,Pagada,740501
+PED-10561,2026-10-08 12:06,"Flores, Nicolás",Mercado Pago,90650.00,Pagada,
+PED-10562,2026-10-08 12:28,"Torres, Micaela",Mercado Pago,61500.00,Pagada,
+PED-10563,2026-10-08 12:28,"Juárez, Matías",Tarjeta (Payway),44400.00,Pagada,298225
+PED-10564,2026-10-08 12:37,"Núñez, Lautaro",Mercado Pago,84300.00,Pagada,
+PED-10565,2026-10-08 12:55,"Fernández, Facundo",Tarjeta (Payway),164950.00,Pagada,751999
+PED-10566,2026-10-08 13:00,"Pérez, Tomás",Tarjeta (Payway),23100.00,Pagada,506854
+PED-10567,2026-10-08 13:05,"Álvarez, Lucía",Mercado Pago,52800.00,Pagada,
+PED-10568,2026-10-08 13:10,"Silva, Franco",Tarjeta (Payway),23400.00,Pagada,073751
+PED-10569,2026-10-08 13:16,"Cabrera, Facundo",Mercado Pago,54250.00,Pagada,
+PED-10570,2026-10-08 13:19,"Silva, Ignacio",Mercado Pago,174300.00,Pagada,
+PED-10571,2026-10-08 13:29,"Rodríguez, Paula",Mercado Pago,170300.00,Pagada,
+PED-10572,2026-10-08 13:31,"Herrera, Lucía",Transferencia,45150.00,Pagada,
+PED-10573,2026-10-08 13:37,"González, Lautaro",Tarjeta (Payway),56500.00,Pagada,090121
+PED-10574,2026-10-08 13:59,"Aguirre, Nicolás",Transferencia,80250.00,Cancelada,
+PED-10575,2026-10-08 14:26,"Ruiz, Matías",Mercado Pago,74700.00,Pagada,
+PED-10576,2026-10-08 14:52,"Ruiz, Paula",Tarjeta (Payway),121800.00,Pagada,161541
+PED-10577,2026-10-08 15:36,"Castro, Santiago",Tarjeta (Payway),32750.00,Pagada,644492
+PED-10578,2026-10-08 15:41,"Herrera, Ignacio",Tarjeta (Payway),75050.00,Pagada,326449
+PED-10579,2026-10-08 15:42,"Martínez, Santiago",Transferencia,52700.00,Pagada,
+PED-10580,2026-10-08 15:53,"Juárez, Paula",Tarjeta (Payway),37500.00,Pagada,076368
+PED-10581,2026-10-08 16:01,"Torres, Sofía",Transferencia,62850.00,Pagada,
+PED-10582,2026-10-08 16:03,"Gómez, Julieta",Tarjeta (Payway),42800.00,Pagada,328136
+PED-10583,2026-10-08 16:30,"Rodríguez, Paula",Tarjeta (Payway),32800.00,Pagada,994849
+PED-10584,2026-10-08 16:50,"Rodríguez, Camila",Mercado Pago,73650.00,Pagada,
+PED-10585,2026-10-08 17:09,"Gómez, Santiago",Tarjeta (Payway),49000.00,Pagada,742032
+PED-10586,2026-10-08 17:20,"Núñez, Julieta",Mercado Pago,129150.00,Pagada,
+PED-10587,2026-10-08 17:39,"Núñez, Lautaro",Mercado Pago,33050.00,Pagada,
+PED-10588,2026-10-08 17:45,"Flores, Agustina",Tarjeta (Payway),55200.00,Pagada,725989
+PED-10589,2026-10-08 17:45,"Fernández, Franco",Tarjeta (Payway),36350.00,Pagada,439437
+PED-10590,2026-10-08 18:12,"Juárez, Lucía",Mercado Pago,156650.00,Pagada,
+PED-10591,2026-10-08 18:18,"Torres, Facundo",Mercado Pago,38650.00,Pagada,
+PED-10592,2026-10-08 18:26,"Pérez, Ignacio",Mercado Pago,41500.00,Pagada,
+PED-10593,2026-10-08 18:48,"Molina, Joaquín",Mercado Pago,87700.00,Pagada,
+PED-10594,2026-10-08 19:05,"Díaz, Sofía",Mercado Pago,43650.00,Pagada,
+PED-10595,2026-10-08 19:25,"Flores, Facundo",Transferencia,37200.00,Pagada,
+PED-10596,2026-10-08 19:34,"Giménez, Tomás",Tarjeta (Payway),36100.00,Pagada,991467
+PED-10597,2026-10-08 19:39,"Castro, Paula",Mercado Pago,55250.00,Pagada,
+PED-10598,2026-10-08 19:40,"Luna, Santiago",Mercado Pago,60150.00,Pagada,
+PED-10599,2026-10-08 19:43,"Cabrera, Micaela",Mercado Pago,93000.00,Pagada,
+PED-10600,2026-10-08 20:21,"Giménez, Martina",Mercado Pago,48300.00,Pagada,
+PED-10601,2026-10-08 20:46,"Cabrera, Ignacio",Tarjeta (Payway),27050.00,Pagada,567872
+PED-10602,2026-10-08 21:09,"Molina, Julieta",Mercado Pago,148200.00,Pagada,
+PED-10603,2026-10-08 21:17,"González, Martina",Tarjeta (Payway),75300.00,Pagada,629303
+PED-10604,2026-10-08 21:18,"Díaz, Camila",Tarjeta (Payway),90450.00,Pagada,304578
+PED-10605,2026-10-08 21:46,"Benítez, Lautaro",Mercado Pago,66500.00,Pagada,
+PED-10606,2026-10-08 22:06,"Sosa, Martina",Tarjeta (Payway),37700.00,Pagada,677435
+PED-10607,2026-10-08 22:25,"Acosta, Franco",Tarjeta (Payway),56550.00,Cancelada,561109
+PED-10608,2026-10-08 22:44,"Silva, Ignacio",Transferencia,73050.00,Pagada,
+PED-10609,2026-10-08 22:47,"Torres, Micaela",Mercado Pago,47250.00,Pagada,
+PED-10610,2026-10-08 22:54,"Flores, Ignacio",Mercado Pago,46050.00,Pagada,
+PED-10611,2026-10-08 22:56,"Giménez, Florencia",Mercado Pago,18550.00,Pagada,
+PED-10612,2026-10-08 23:03,"Fernández, Tomás",Mercado Pago,117750.00,Pagada,
+PED-10613,2026-10-08 23:15,"Flores, Mateo",Mercado Pago,31600.00,Pagada,
+PED-10614,2026-10-08 23:17,"Ruiz, Camila",Mercado Pago,54100.00,Pagada,
+PED-10615,2026-10-08 23:28,"Cabrera, Sofía",Transferencia,120850.00,Pagada,
+PED-10616,2026-10-08 23:28,"Flores, Paula",Tarjeta (Payway),101550.00,Pagada,174497
+PED-10617,2026-10-08 23:33,"Ramírez, Julieta",Mercado Pago,42650.00,Pagada,
+PED-10618,2026-10-08 23:52,"Torres, Agustina",Mercado Pago,63900.00,Pagada,
+PED-10619,2026-10-09 08:16,"Torres, Sofía",Mercado Pago,70000.00,Pagada,
+PED-10620,2026-10-09 08:26,"Ramírez, Agustina",Tarjeta (Payway),78350.00,Pagada,573212
+PED-10621,2026-10-09 08:29,"Sosa, Agustina",Tarjeta (Payway),108750.00,Pagada,200580
+PED-10622,2026-10-09 08:37,"Pérez, Matías",Tarjeta (Payway),99300.00,Pagada,720604
+PED-10623,2026-10-09 08:37,"Gómez, Florencia",Transferencia,32150.00,Pagada,
+PED-10624,2026-10-09 08:56,"Pérez, Lautaro",Mercado Pago,98950.00,Pagada,
+PED-10625,2026-10-09 08:58,"Álvarez, Lautaro",Mercado Pago,123600.00,Cancelada,
+PED-10626,2026-10-09 09:09,"Molina, Micaela",Mercado Pago,28250.00,Pagada,
+PED-10627,2026-10-09 09:29,"Romero, Florencia",Tarjeta (Payway),41100.00,Pagada,612603
+PED-10628,2026-10-09 09:29,"Rodríguez, Martina",Mercado Pago,42650.00,Pagada,
+PED-10629,2026-10-09 09:30,"Díaz, Sofía",Mercado Pago,41600.00,Pagada,
+PED-10630,2026-10-09 09:50,"Silva, Florencia",Mercado Pago,63700.00,Cancelada,
+PED-10631,2026-10-09 10:17,"Ruiz, Valentina",Tarjeta (Payway),36950.00,Pagada,547325
+PED-10632,2026-10-09 10:23,"Flores, Micaela",Tarjeta (Payway),36050.00,Pagada,707679
+PED-10633,2026-10-09 11:12,"Acosta, Mateo",Mercado Pago,43450.00,Pagada,
+PED-10634,2026-10-09 11:21,"Álvarez, Micaela",Mercado Pago,51950.00,Pagada,
+PED-10635,2026-10-09 11:57,"Juárez, Mateo",Tarjeta (Payway),92300.00,Pagada,749280
+PED-10636,2026-10-09 12:03,"Silva, Lucía",Tarjeta (Payway),61850.00,Cancelada,928273
+PED-10637,2026-10-09 12:43,"Silva, Matías",Mercado Pago,39800.00,Pagada,
+PED-10638,2026-10-09 12:55,"Torres, Tomás",Tarjeta (Payway),22150.00,Pagada,
+PED-10639,2026-10-09 13:08,"Ortiz, Facundo",Mercado Pago,48050.00,Pagada,
+PED-10640,2026-10-09 13:48,"Benítez, Nicolás",Mercado Pago,64800.00,Pagada,
+PED-10641,2026-10-09 14:10,"Acosta, Paula",Tarjeta (Payway),41400.00,Pagada,248158
+PED-10642,2026-10-09 14:19,"Díaz, Micaela",Mercado Pago,28650.00,Pagada,
+PED-10643,2026-10-09 15:31,"Rodríguez, Sofía",Tarjeta (Payway),29050.00,Pagada,494404
+PED-10644,2026-10-09 15:38,"González, Florencia",Mercado Pago,18000.00,Pagada,
+PED-10645,2026-10-09 15:43,"Núñez, Mateo",Transferencia,48050.00,Pagada,
+PED-10646,2026-10-09 17:04,"Díaz, Martina",Tarjeta (Payway),119750.00,Pagada,185654
+PED-10647,2026-10-09 17:07,"Pérez, Sofía",Tarjeta (Payway),160700.00,Pagada,333683
+PED-10648,2026-10-09 17:12,"Juárez, Tomás",Tarjeta (Payway),25350.00,Pagada,230798
+PED-10649,2026-10-09 17:26,"Flores, Micaela",Mercado Pago,56000.00,Pagada,
+PED-10650,2026-10-09 17:43,"Álvarez, Paula",Mercado Pago,66050.00,Pagada,
+PED-10651,2026-10-09 17:45,"González, Florencia",Tarjeta (Payway),37800.00,Pagada,053235
+PED-10652,2026-10-09 17:58,"Silva, Camila",Mercado Pago,118350.00,Pagada,
+PED-10653,2026-10-09 18:03,"Pérez, Mateo",Mercado Pago,28050.00,Pagada,
+PED-10654,2026-10-09 18:04,"Torres, Agustina",Transferencia,34700.00,Pagada,
+PED-10655,2026-10-09 18:07,"Molina, Micaela",Mercado Pago,53950.00,Pagada,
+PED-10656,2026-10-09 18:08,"Suárez, Mateo",Mercado Pago,43750.00,Pagada,
+PED-10657,2026-10-09 18:13,"González, Santiago",Tarjeta (Payway),82350.00,Pagada,081395
+PED-10658,2026-10-09 18:13,"Giménez, Matías",Mercado Pago,55250.00,Pagada,
+PED-10659,2026-10-09 18:29,"Ortiz, Florencia",Transferencia,29450.00,Pagada,
+PED-10660,2026-10-09 18:30,"Sosa, Ignacio",Mercado Pago,240000.00,Pagada,
+PED-10661,2026-10-09 18:33,"Torres, Joaquín",Mercado Pago,45050.00,Pagada,
+PED-10662,2026-10-09 18:34,"Silva, Sofía",Tarjeta (Payway),31300.00,Pagada,559152
+PED-10663,2026-10-09 18:38,"Benítez, Florencia",Mercado Pago,191500.00,Pagada,
+PED-10664,2026-10-09 18:48,"Acosta, Florencia",Mercado Pago,72600.00,Pagada,
+PED-10665,2026-10-09 19:22,"Ramírez, Camila",Tarjeta (Payway),19150.00,Pagada,438005
+PED-10666,2026-10-09 19:23,"Ramírez, Julieta",Tarjeta (Payway),57300.00,Cancelada,204967
+PED-10667,2026-10-09 19:25,"Giménez, Sofía",Mercado Pago,49750.00,Pagada,
+PED-10668,2026-10-09 19:44,"Ortiz, Facundo",Mercado Pago,127400.00,Pagada,
+PED-10669,2026-10-09 19:51,"Ortiz, Lautaro",Mercado Pago,57650.00,Pagada,
+PED-10670,2026-10-09 20:00,"Gómez, Ignacio",Mercado Pago,36300.00,Pagada,
+PED-10671,2026-10-09 20:06,"Ortiz, Micaela",Mercado Pago,29750.00,Pagada,
+PED-10672,2026-10-09 20:09,"Benítez, Santiago",Mercado Pago,65950.00,Pagada,
+PED-10673,2026-10-09 20:36,"Aguirre, Tomás",Mercado Pago,240000.00,Pagada,
+PED-10674,2026-10-09 21:06,"Núñez, Micaela",Mercado Pago,59450.00,Pagada,
+PED-10675,2026-10-09 21:28,"Cabrera, Ignacio",Mercado Pago,73750.00,Pagada,
+PED-10676,2026-10-09 21:53,"Martínez, Paula",Transferencia,71900.00,Pagada,
+PED-10677,2026-10-09 22:12,"Molina, Franco",Mercado Pago,37900.00,Pagada,
+PED-10678,2026-10-09 22:16,"Suárez, Micaela",Mercado Pago,63950.00,Pagada,
+PED-10679,2026-10-09 22:22,"Benítez, Valentina",Transferencia,22200.00,Pagada,
+PED-10680,2026-10-09 22:39,"Aguirre, Paula",Mercado Pago,18000.00,Pagada,
+PED-10681,2026-10-09 22:41,"Torres, Tomás",Transferencia,48150.00,Pagada,
+PED-10682,2026-10-09 22:44,"Aguirre, Franco",Tarjeta (Payway),55500.00,Pagada,
+PED-10683,2026-10-09 22:46,"Díaz, Joaquín",Mercado Pago,65750.00,Pagada,
+PED-10684,2026-10-09 22:47,"Rodríguez, Paula",Tarjeta (Payway),61100.00,Pagada,006839
+PED-10685,2026-10-10 08:49,"Martínez, Matías",Transferencia,112050.00,Pagada,
+PED-10686,2026-10-10 09:08,"Medina, Mateo",Tarjeta (Payway),63750.00,Pagada,185756
+PED-10687,2026-10-10 09:34,"Acosta, Martina",Tarjeta (Payway),115350.00,Pagada,203957
+PED-10688,2026-10-10 09:39,"Martínez, Florencia",Tarjeta (Payway),60100.00,Pagada,390887
+PED-10689,2026-10-10 10:05,"Castro, Franco",Transferencia,117000.00,Pagada,
+PED-10690,2026-10-10 10:10,"Juárez, Sofía",Tarjeta (Payway),63050.00,Cancelada,861809
+PED-10691,2026-10-10 10:29,"Torres, Tomás",Mercado Pago,72050.00,Pagada,
+PED-10692,2026-10-10 10:50,"Medina, Joaquín",Tarjeta (Payway),30850.00,Pagada,142856
+PED-10693,2026-10-10 11:06,"Herrera, Santiago",Tarjeta (Payway),43450.00,Pagada,748910
+PED-10694,2026-10-10 11:17,"Herrera, Facundo",Mercado Pago,68150.00,Cancelada,
+PED-10695,2026-10-10 11:19,"Molina, Sofía",Mercado Pago,44900.00,Pagada,
+PED-10696,2026-10-10 11:27,"Silva, Paula",Mercado Pago,35750.00,Pagada,
+PED-10697,2026-10-10 11:38,"Acosta, Franco",Mercado Pago,100550.00,Pagada,
+PED-10698,2026-10-10 11:42,"López, Ignacio",Mercado Pago,54400.00,Pagada,
+PED-10699,2026-10-10 12:09,"Acosta, Julieta",Mercado Pago,31250.00,Pagada,
+PED-10700,2026-10-10 12:43,"Giménez, Florencia",Mercado Pago,59850.00,Pagada,
+PED-10701,2026-10-10 12:45,"Luna, Agustina",Tarjeta (Payway),67550.00,Pagada,126857
+PED-10702,2026-10-10 12:52,"Silva, Santiago",Mercado Pago,38250.00,Pagada,
+PED-10703,2026-10-10 12:53,"Martínez, Lucía",Transferencia,77650.00,Pagada,
+PED-10704,2026-10-10 13:13,"Álvarez, Lucía",Mercado Pago,95050.00,Pagada,
+PED-10705,2026-10-10 13:22,"Flores, Facundo",Mercado Pago,46950.00,Pagada,
+PED-10706,2026-10-10 13:36,"Ortiz, Facundo",Transferencia,24550.00,Pagada,
+PED-10707,2026-10-10 13:37,"Gómez, Micaela",Tarjeta (Payway),67250.00,Pagada,120717
+PED-10708,2026-10-10 14:10,"Ortiz, Joaquín",Tarjeta (Payway),49350.00,Pagada,759128
+PED-10709,2026-10-10 14:32,"Aguirre, Sofía",Mercado Pago,56950.00,Pagada,
+PED-10710,2026-10-10 14:35,"Flores, Lucía",Mercado Pago,95500.00,Pagada,
+PED-10711,2026-10-10 14:55,"Benítez, Julieta",Mercado Pago,75600.00,Pagada,
+PED-10712,2026-10-10 15:02,"Díaz, Lucía",Mercado Pago,49100.00,Pagada,
+PED-10713,2026-10-10 15:18,"Ortiz, Sofía",Mercado Pago,84650.00,Pagada,
+PED-10714,2026-10-10 15:26,"Herrera, Agustina",Tarjeta (Payway),33700.00,Pagada,842240
+PED-10715,2026-10-10 15:27,"Juárez, Tomás",Mercado Pago,58050.00,Pagada,
+PED-10716,2026-10-10 15:43,"Ramírez, Micaela",Tarjeta (Payway),71800.00,Pagada,891183
+PED-10717,2026-10-10 16:00,"Rodríguez, Valentina",Mercado Pago,22900.00,Pagada,
+PED-10718,2026-10-10 16:20,"Álvarez, Florencia",Tarjeta (Payway),87850.00,Pagada,974420
+PED-10719,2026-10-10 16:43,"Herrera, Facundo",Mercado Pago,87050.00,Pagada,
+PED-10720,2026-10-10 16:52,"López, Julieta",Mercado Pago,30100.00,Pagada,
+PED-10721,2026-10-10 16:54,"Suárez, Valentina",Mercado Pago,46200.00,Pagada,
+PED-10722,2026-10-10 17:01,"Juárez, Joaquín",Mercado Pago,154900.00,Pagada,
+PED-10723,2026-10-10 17:04,"Martínez, Florencia",Mercado Pago,54600.00,Pagada,
+PED-10724,2026-10-10 17:05,"Gómez, Camila",Tarjeta (Payway),53250.00,Pagada,334259
+PED-10725,2026-10-10 17:50,"Juárez, Florencia",Mercado Pago,44900.00,Pagada,
+PED-10726,2026-10-10 18:06,"Juárez, Nicolás",Tarjeta (Payway),48350.00,Pagada,168645
+PED-10727,2026-10-10 18:10,"Álvarez, Tomás",Mercado Pago,28050.00,Pagada,
+PED-10728,2026-10-10 18:46,"Aguirre, Facundo",Tarjeta (Payway),18000.00,Pagada,
+PED-10729,2026-10-10 18:49,"Ortiz, Paula",Mercado Pago,45000.00,Pagada,
+PED-10730,2026-10-10 19:07,"Pérez, Martina",Tarjeta (Payway),57050.00,Pagada,440536
+PED-10731,2026-10-10 19:10,"Martínez, Florencia",Mercado Pago,58000.00,Pagada,
+PED-10732,2026-10-10 19:34,"Silva, Nicolás",Mercado Pago,26950.00,Pagada,
+PED-10733,2026-10-10 19:35,"Medina, Mateo",Tarjeta (Payway),65300.00,Pagada,233291
+PED-10734,2026-10-10 19:39,"Ruiz, Valentina",Transferencia,78650.00,Pagada,
+PED-10735,2026-10-10 19:53,"Ortiz, Joaquín",Transferencia,61350.00,Pagada,
+PED-10736,2026-10-10 20:06,"González, Ignacio",Tarjeta (Payway),119450.00,Pagada,164516
+PED-10737,2026-10-10 20:19,"González, Martina",Tarjeta (Payway),80800.00,Pagada,332293
+PED-10738,2026-10-10 20:20,"Suárez, Santiago",Tarjeta (Payway),95400.00,Pagada,770557
+PED-10739,2026-10-10 20:32,"Luna, Nicolás",Transferencia,137500.00,Pagada,
+PED-10740,2026-10-10 20:55,"Ruiz, Micaela",Mercado Pago,46850.00,Pagada,
+PED-10741,2026-10-10 21:03,"Luna, Julieta",Mercado Pago,35600.00,Pagada,
+PED-10742,2026-10-10 21:10,"Díaz, Santiago",Mercado Pago,50300.00,Pagada,
+PED-10743,2026-10-10 21:19,"Rodríguez, Franco",Tarjeta (Payway),53700.00,Pagada,292369
+PED-10744,2026-10-10 21:24,"Martínez, Joaquín",Tarjeta (Payway),123600.00,Pagada,595395
+PED-10745,2026-10-10 22:18,"Díaz, Micaela",Tarjeta (Payway),64800.00,Pagada,371085
+PED-10746,2026-10-10 22:45,"Suárez, Tomás",Transferencia,54850.00,Pagada,
+PED-10747,2026-10-10 22:57,"Herrera, Lautaro",Transferencia,80750.00,Pagada,
+PED-10748,2026-10-10 23:10,"Flores, Facundo",Mercado Pago,55100.00,Pagada,
+PED-10749,2026-10-10 23:44,"Martínez, Martina",Mercado Pago,38450.00,Pagada,
+PED-10750,2026-10-10 23:57,"Herrera, Martina",Mercado Pago,72050.00,Pagada,
+PED-10751,2026-10-10 23:58,"Luna, Agustina",Transferencia,89450.00,Pagada,
+PED-10752,2026-10-11 08:03,"Torres, Florencia",Mercado Pago,67600.00,Pagada,
+PED-10753,2026-10-11 08:14,"Herrera, Lucía",Mercado Pago,55250.00,Pagada,
+PED-10754,2026-10-11 08:16,"Ruiz, Martina",Mercado Pago,108700.00,Pagada,
+PED-10755,2026-10-11 08:19,"Aguirre, Micaela",Mercado Pago,83350.00,Pagada,
+PED-10756,2026-10-11 08:34,"Silva, Martina",Mercado Pago,57800.00,Pagada,
+PED-10757,2026-10-11 08:48,"Álvarez, Micaela",Mercado Pago,56500.00,Pagada,
+PED-10758,2026-10-11 09:07,"Medina, Agustina",Mercado Pago,67700.00,Pagada,
+PED-10759,2026-10-11 09:46,"Torres, Valentina",Tarjeta (Payway),166300.00,Pagada,701855
+PED-10760,2026-10-11 09:46,"Gómez, Santiago",Mercado Pago,34350.00,Pagada,
+PED-10761,2026-10-11 09:46,"Cabrera, Franco",Tarjeta (Payway),105450.00,Pagada,127124
+PED-10762,2026-10-11 10:02,"Torres, Micaela",Mercado Pago,48600.00,Pagada,
+PED-10763,2026-10-11 10:06,"Ramírez, Micaela",Mercado Pago,18000.00,Pagada,
+PED-10764,2026-10-11 10:16,"Fernández, Mateo",Tarjeta (Payway),71750.00,Pagada,131172
+PED-10765,2026-10-11 10:16,"Herrera, Tomás",Tarjeta (Payway),64650.00,Pagada,138775
+PED-10766,2026-10-11 10:22,"Cabrera, Lautaro",Tarjeta (Payway),24750.00,Pagada,794062
+PED-10767,2026-10-11 10:31,"Giménez, Paula",Mercado Pago,30450.00,Pagada,
+PED-10768,2026-10-11 10:44,"López, Lautaro",Mercado Pago,30050.00,Pagada,
+PED-10769,2026-10-11 10:48,"Benítez, Nicolás",Tarjeta (Payway),95900.00,Pagada,889404
+PED-10770,2026-10-11 11:07,"Medina, Camila",Mercado Pago,73900.00,Pagada,
+PED-10771,2026-10-11 11:23,"Ruiz, Martina",Mercado Pago,27450.00,Pagada,
+PED-10772,2026-10-11 11:30,"Cabrera, Camila",Tarjeta (Payway),64000.00,Pagada,243432
+PED-10773,2026-10-11 11:39,"Martínez, Nicolás",Transferencia,31800.00,Pagada,
+PED-10774,2026-10-11 12:03,"Suárez, Paula",Mercado Pago,52550.00,Pagada,
+PED-10775,2026-10-11 12:10,"Herrera, Sofía",Mercado Pago,56600.00,Pagada,
+PED-10776,2026-10-11 12:14,"Fernández, Joaquín",Mercado Pago,22100.00,Pagada,
+PED-10777,2026-10-11 12:19,"Pérez, Mateo",Transferencia,88000.00,Pagada,
+PED-10778,2026-10-11 12:41,"Castro, Julieta",Mercado Pago,31500.00,Pagada,
+PED-10779,2026-10-11 12:51,"Martínez, Paula",Mercado Pago,55100.00,Pagada,
+PED-10780,2026-10-11 13:43,"Medina, Facundo",Mercado Pago,45650.00,Pagada,
+PED-10781,2026-10-11 13:56,"Romero, Valentina",Mercado Pago,38800.00,Pagada,
+PED-10782,2026-10-11 14:17,"Rodríguez, Sofía",Mercado Pago,38750.00,Pagada,
+PED-10783,2026-10-11 14:31,"López, Joaquín",Mercado Pago,37850.00,Pagada,
+PED-10784,2026-10-11 14:46,"Ortiz, Sofía",Tarjeta (Payway),147300.00,Pagada,968156
+PED-10785,2026-10-11 14:47,"Rodríguez, Camila",Mercado Pago,59600.00,Pagada,
+PED-10786,2026-10-11 15:06,"Suárez, Mateo",Tarjeta (Payway),60750.00,Pagada,204510
+PED-10787,2026-10-11 15:14,"Benítez, Ignacio",Mercado Pago,64150.00,Pagada,
+PED-10788,2026-10-11 15:21,"Acosta, Joaquín",Tarjeta (Payway),85700.00,Pagada,658008
+PED-10789,2026-10-11 15:29,"Ramírez, Facundo",Mercado Pago,84300.00,Pagada,
+PED-10790,2026-10-11 16:10,"Gómez, Joaquín",Transferencia,34800.00,Pagada,
+PED-10791,2026-10-11 16:14,"Sosa, Lucía",Tarjeta (Payway),49850.00,Pagada,007959
+PED-10792,2026-10-11 16:36,"López, Matías",Tarjeta (Payway),90000.00,Pagada,917884
+PED-10793,2026-10-11 16:42,"Suárez, Ignacio",Tarjeta (Payway),40550.00,Pagada,735635
+PED-10794,2026-10-11 16:47,"López, Mateo",Mercado Pago,240000.00,Pagada,
+PED-10795,2026-10-11 16:50,"López, Florencia",Mercado Pago,33300.00,Pagada,
+PED-10796,2026-10-11 17:02,"Juárez, Lucía",Mercado Pago,65250.00,Pagada,
+PED-10797,2026-10-11 17:22,"Álvarez, Facundo",Tarjeta (Payway),164650.00,Pagada,885885
+PED-10798,2026-10-11 17:22,"Herrera, Mateo",Mercado Pago,55550.00,Pagada,
+PED-10799,2026-10-11 17:48,"Martínez, Tomás",Mercado Pago,109350.00,Pagada,
+PED-10800,2026-10-11 18:04,"Martínez, Camila",Mercado Pago,29300.00,Pagada,
+PED-10801,2026-10-11 18:08,"Castro, Martina",Mercado Pago,93350.00,Pagada,
+PED-10802,2026-10-11 18:22,"Díaz, Paula",Mercado Pago,161900.00,Pagada,
+PED-10803,2026-10-11 18:23,"Torres, Matías",Mercado Pago,42850.00,Pagada,
+PED-10804,2026-10-11 18:48,"Romero, Camila",Tarjeta (Payway),123200.00,Pagada,795791
+PED-10805,2026-10-11 19:02,"Medina, Tomás",Tarjeta (Payway),36350.00,Pagada,079945
+PED-10806,2026-10-11 19:09,"Giménez, Tomás",Tarjeta (Payway),69300.00,Pagada,225460
+PED-10807,2026-10-11 19:09,"López, Santiago",Mercado Pago,59000.00,Pagada,
+PED-10808,2026-10-11 19:22,"Juárez, Julieta",Mercado Pago,43250.00,Pagada,
+PED-10809,2026-10-11 19:27,"Sosa, Tomás",Transferencia,75650.00,Pagada,
+PED-10810,2026-10-11 19:28,"Herrera, Facundo",Mercado Pago,50700.00,Pagada,
+PED-10811,2026-10-11 19:31,"Núñez, Julieta",Transferencia,240000.00,Pagada,
+PED-10812,2026-10-11 19:46,"Álvarez, Joaquín",Tarjeta (Payway),87800.00,Pagada,926805
+PED-10813,2026-10-11 19:47,"Luna, Valentina",Tarjeta (Payway),42750.00,Pagada,088616
+PED-10814,2026-10-11 19:50,"Gómez, Mateo",Mercado Pago,49550.00,Pagada,
+PED-10815,2026-10-11 20:06,"López, Santiago",Tarjeta (Payway),31600.00,Pagada,116738
+PED-10816,2026-10-11 20:26,"Medina, Ignacio",Mercado Pago,29200.00,Pagada,
+PED-10817,2026-10-11 21:03,"Molina, Lucía",Mercado Pago,37250.00,Pagada,
+PED-10818,2026-10-11 21:14,"Álvarez, Joaquín",Mercado Pago,92850.00,Pagada,
+PED-10819,2026-10-11 21:17,"López, Agustina",Tarjeta (Payway),79700.00,Pagada,705993
+PED-10820,2026-10-11 22:05,"Acosta, Agustina",Tarjeta (Payway),30350.00,Pagada,040177
+PED-10821,2026-10-11 22:18,"Flores, Santiago",Mercado Pago,30600.00,Pagada,
+PED-10822,2026-10-11 22:41,"González, Joaquín",Mercado Pago,73950.00,Pagada,
+PED-10823,2026-10-11 22:51,"Núñez, Tomás",Tarjeta (Payway),72000.00,Pagada,770395
+PED-10824,2026-10-11 23:32,"Molina, Martina",Transferencia,71950.00,Pagada,
+PED-10825,2026-10-11 23:39,"Cabrera, Santiago",Tarjeta (Payway),57450.00,Pagada,960499
+PED-10826,2026-10-12 08:26,"Sosa, Julieta",Tarjeta (Payway),52500.00,Pagada,689884
+PED-10827,2026-10-12 09:01,"González, Ignacio",Mercado Pago,60300.00,Pagada,
+PED-10828,2026-10-12 09:29,"Fernández, Sofía",Mercado Pago,37700.00,Pagada,
+PED-10829,2026-10-12 09:35,"Cabrera, Lautaro",Transferencia,79650.00,Pagada,
+PED-10830,2026-10-12 09:45,"Ruiz, Lautaro",Mercado Pago,36350.00,Pagada,
+PED-10831,2026-10-12 10:16,"Cabrera, Martina",Mercado Pago,115100.00,Pagada,
+PED-10832,2026-10-12 10:30,"Sosa, Martina",Tarjeta (Payway),101950.00,Pagada,227571
+PED-10833,2026-10-12 10:32,"Ruiz, Florencia",Mercado Pago,47000.00,Pagada,
+PED-10834,2026-10-12 10:35,"Martínez, Julieta",Mercado Pago,95800.00,Pagada,
+PED-10835,2026-10-12 10:42,"Díaz, Florencia",Tarjeta (Payway),51550.00,Pagada,037657
+PED-10836,2026-10-12 10:58,"Ortiz, Santiago",Tarjeta (Payway),56300.00,Cancelada,894470
+PED-10837,2026-10-12 11:05,"Ruiz, Camila",Tarjeta (Payway),104500.00,Pagada,187162
+PED-10838,2026-10-12 11:25,"Álvarez, Nicolás",Tarjeta (Payway),107900.00,Pagada,515653
+PED-10839,2026-10-12 11:25,"Rodríguez, Franco",Tarjeta (Payway),47800.00,Pagada,492415
+PED-10840,2026-10-12 11:26,"Sosa, Sofía",Mercado Pago,50200.00,Pagada,
+PED-10841,2026-10-12 11:45,"Gómez, Ignacio",Transferencia,60150.00,Pagada,
+PED-10842,2026-10-12 11:59,"Álvarez, Nicolás",Mercado Pago,39850.00,Pagada,
+PED-10843,2026-10-12 12:01,"Molina, Paula",Tarjeta (Payway),73950.00,Pagada,081933
+PED-10844,2026-10-12 12:17,"Núñez, Franco",Mercado Pago,53250.00,Pagada,
+PED-10845,2026-10-12 12:18,"Benítez, Camila",Transferencia,59400.00,Pagada,
+PED-10846,2026-10-12 12:21,"Martínez, Julieta",Transferencia,44050.00,Pagada,
+PED-10847,2026-10-12 12:38,"Sosa, Agustina",Mercado Pago,67150.00,Pagada,
+PED-10848,2026-10-12 12:40,"Núñez, Sofía",Mercado Pago,41450.00,Pagada,
+PED-10849,2026-10-12 12:52,"Pérez, Martina",Tarjeta (Payway),105250.00,Pagada,876745
+PED-10850,2026-10-12 13:00,"Benítez, Lucía",Tarjeta (Payway),114950.00,Pagada,
+PED-10851,2026-10-12 13:04,"González, Paula",Transferencia,18000.00,Pagada,
+PED-10852,2026-10-12 13:29,"Cabrera, Ignacio",Tarjeta (Payway),38950.00,Pagada,854711
+PED-10853,2026-10-12 13:31,"Cabrera, Tomás",Mercado Pago,64400.00,Pagada,
+PED-10854,2026-10-12 13:36,"Ortiz, Joaquín",Tarjeta (Payway),95450.00,Pagada,820576
+PED-10855,2026-10-12 14:02,"Rodríguez, Julieta",Mercado Pago,145950.00,Pagada,
+PED-10856,2026-10-12 14:20,"Suárez, Martina",Tarjeta (Payway),48450.00,Pagada,179859
+PED-10857,2026-10-12 15:06,"Ortiz, Camila",Tarjeta (Payway),65000.00,Pagada,354118
+PED-10858,2026-10-12 15:07,"Gómez, Micaela",Tarjeta (Payway),51600.00,Pagada,578032
+PED-10859,2026-10-12 15:09,"Luna, Camila",Mercado Pago,144100.00,Cancelada,
+PED-10860,2026-10-12 15:14,"Medina, Micaela",Mercado Pago,172550.00,Pagada,
+PED-10861,2026-10-12 15:30,"Sosa, Lautaro",Transferencia,71100.00,Pagada,
+PED-10862,2026-10-12 15:47,"Molina, Camila",Tarjeta (Payway),45300.00,Pagada,356917
+PED-10863,2026-10-12 15:48,"Romero, Paula",Mercado Pago,29450.00,Pagada,
+PED-10864,2026-10-12 15:59,"Medina, Lucía",Tarjeta (Payway),50750.00,Pagada,048508
+PED-10865,2026-10-12 16:11,"Romero, Nicolás",Mercado Pago,32700.00,Pagada,
+PED-10866,2026-10-12 16:15,"Suárez, Agustina",Mercado Pago,93050.00,Pagada,
+PED-10867,2026-10-12 16:19,"Suárez, Mateo",Transferencia,30950.00,Pagada,
+PED-10868,2026-10-12 16:36,"López, Ignacio",Mercado Pago,117750.00,Pagada,
+PED-10869,2026-10-12 16:52,"Giménez, Julieta",Transferencia,26400.00,Pagada,
+PED-10870,2026-10-12 16:59,"Cabrera, Facundo",Mercado Pago,59550.00,Pagada,
+PED-10871,2026-10-12 17:01,"López, Santiago",Mercado Pago,52650.00,Pagada,
+PED-10872,2026-10-12 17:03,"Flores, Franco",Tarjeta (Payway),126200.00,Pagada,611665
+PED-10873,2026-10-12 17:18,"Romero, Florencia",Mercado Pago,42650.00,Pagada,
+PED-10874,2026-10-12 17:20,"Molina, Nicolás",Transferencia,48600.00,Pagada,
+PED-10875,2026-10-12 17:20,"Acosta, Martina",Tarjeta (Payway),44200.00,Pagada,118698
+PED-10876,2026-10-12 17:22,"Molina, Martina",Mercado Pago,77600.00,Pagada,
+PED-10877,2026-10-12 17:48,"Ramírez, Facundo",Mercado Pago,95150.00,Pagada,
+PED-10878,2026-10-12 17:59,"Benítez, Matías",Mercado Pago,37400.00,Pagada,
+PED-10879,2026-10-12 18:03,"Suárez, Sofía",Mercado Pago,34500.00,Pagada,
+PED-10880,2026-10-12 18:08,"Ortiz, Joaquín",Mercado Pago,129950.00,Pagada,
+PED-10881,2026-10-12 18:15,"Medina, Santiago",Mercado Pago,18800.00,Pagada,
+PED-10882,2026-10-12 18:51,"Ortiz, Julieta",Mercado Pago,30500.00,Pagada,
+PED-10883,2026-10-12 18:53,"Ramírez, Matías",Mercado Pago,136300.00,Pagada,
+PED-10884,2026-10-12 18:56,"Martínez, Micaela",Mercado Pago,118200.00,Pagada,
+PED-10885,2026-10-12 18:56,"Aguirre, Martina",Tarjeta (Payway),146450.00,Pagada,460281
+PED-10886,2026-10-12 18:58,"Romero, Tomás",Mercado Pago,73950.00,Pagada,
+PED-10887,2026-10-12 18:59,"Núñez, Agustina",Tarjeta (Payway),81250.00,Pagada,405815
+PED-10888,2026-10-12 19:12,"Aguirre, Lucía",Tarjeta (Payway),24250.00,Pagada,157538
+PED-10889,2026-10-12 19:14,"Luna, Ignacio",Tarjeta (Payway),106000.00,Pagada,037872
+PED-10890,2026-10-12 19:14,"Flores, Paula",Mercado Pago,157900.00,Pagada,
+PED-10891,2026-10-12 19:19,"Benítez, Camila",Transferencia,18450.00,Pagada,
+PED-10892,2026-10-12 19:29,"Medina, Facundo",Tarjeta (Payway),188550.00,Pagada,165983
+PED-10893,2026-10-12 19:33,"Ramírez, Camila",Mercado Pago,29650.00,Pagada,
+PED-10894,2026-10-12 19:42,"Luna, Joaquín",Mercado Pago,18350.00,Pagada,
+PED-10895,2026-10-12 19:48,"Acosta, Florencia",Mercado Pago,97050.00,Pagada,
+PED-10896,2026-10-12 19:57,"Díaz, Camila",Mercado Pago,32050.00,Pagada,
+PED-10897,2026-10-12 20:06,"Ramírez, Martina",Mercado Pago,140250.00,Pagada,
+PED-10898,2026-10-12 20:25,"González, Joaquín",Mercado Pago,119100.00,Pagada,
+PED-10899,2026-10-12 20:53,"Molina, Micaela",Tarjeta (Payway),60650.00,Cancelada,139406
+PED-10900,2026-10-12 21:08,"Juárez, Valentina",Tarjeta (Payway),49450.00,Pagada,
+PED-10901,2026-10-12 21:20,"Álvarez, Lucía",Tarjeta (Payway),99550.00,Pagada,352580
+PED-10902,2026-10-12 21:30,"Medina, Agustina",Mercado Pago,96650.00,Pagada,
+PED-10903,2026-10-12 21:35,"Flores, Paula",Transferencia,20650.00,Pagada,
+PED-10904,2026-10-12 21:40,"Álvarez, Agustina",Tarjeta (Payway),91850.00,Pagada,835668
+PED-10905,2026-10-12 21:47,"López, Mateo",Tarjeta (Payway),39600.00,Cancelada,456092
+PED-10906,2026-10-12 21:48,"Herrera, Mateo",Tarjeta (Payway),66300.00,Pagada,405112
+PED-10907,2026-10-12 22:28,"Cabrera, Julieta",Transferencia,73850.00,Pagada,
+PED-10908,2026-10-12 23:09,"Martínez, Franco",Tarjeta (Payway),75300.00,Pagada,646886
+PED-10909,2026-10-12 23:22,"Pérez, Ignacio",Tarjeta (Payway),69150.00,Pagada,701048
+PED-10910,2026-10-12 23:43,"Rodríguez, Paula",Mercado Pago,50050.00,Pagada,
+PED-10911,2026-10-12 23:58,"Medina, Nicolás",Mercado Pago,41250.00,Pagada,
+PED-10912,2026-10-13 08:47,"Acosta, Lucía",Mercado Pago,199750.00,Pagada,
+PED-10913,2026-10-13 08:55,"Castro, Sofía",Tarjeta (Payway),161300.00,Pagada,964165
+PED-10914,2026-10-13 09:19,"Núñez, Santiago",Mercado Pago,91150.00,Pagada,
+PED-10915,2026-10-13 09:27,"Giménez, Nicolás",Mercado Pago,39300.00,Pagada,
+PED-10916,2026-10-13 09:46,"Juárez, Florencia",Tarjeta (Payway),83100.00,Pagada,740274
+PED-10917,2026-10-13 09:51,"Silva, Paula",Tarjeta (Payway),74100.00,Pagada,991628
+PED-10918,2026-10-13 09:54,"Giménez, Lautaro",Transferencia,34250.00,Pagada,
+PED-10919,2026-10-13 09:59,"Romero, Lucía",Mercado Pago,54950.00,Pagada,
+PED-10920,2026-10-13 11:14,"Castro, Martina",Mercado Pago,72100.00,Pagada,
+PED-10921,2026-10-13 11:30,"Ramírez, Camila",Mercado Pago,144900.00,Pagada,
+PED-10922,2026-10-13 11:52,"González, Santiago",Mercado Pago,74600.00,Cancelada,
+PED-10923,2026-10-13 12:00,"Benítez, Ignacio",Tarjeta (Payway),108050.00,Pagada,619757
+PED-10924,2026-10-13 12:00,"Romero, Camila",Mercado Pago,35000.00,Pagada,
+PED-10925,2026-10-13 12:14,"Ramírez, Valentina",Tarjeta (Payway),240000.00,Pagada,209252
+PED-10926,2026-10-13 12:25,"Martínez, Ignacio",Transferencia,46400.00,Pagada,
+PED-10927,2026-10-13 12:54,"Gómez, Lucía",Mercado Pago,59450.00,Pagada,
+PED-10928,2026-10-13 13:06,"Juárez, Agustina",Tarjeta (Payway),48350.00,Pagada,770898
+PED-10929,2026-10-13 13:07,"Luna, Florencia",Mercado Pago,66150.00,Pagada,
+PED-10930,2026-10-13 13:11,"Juárez, Julieta",Tarjeta (Payway),20750.00,Pagada,760410
+PED-10931,2026-10-13 13:30,"Álvarez, Martina",Mercado Pago,64250.00,Pagada,
+PED-10932,2026-10-13 13:34,"Ramírez, Franco",Tarjeta (Payway),18500.00,Pagada,157694
+PED-10933,2026-10-13 13:39,"Romero, Lucía",Tarjeta (Payway),31350.00,Pagada,254746
+PED-10934,2026-10-13 14:00,"Silva, Paula",Transferencia,46450.00,Pagada,
+PED-10935,2026-10-13 14:09,"Herrera, Lucía",Mercado Pago,54350.00,Pagada,
+PED-10936,2026-10-13 14:09,"Molina, Lucía",Tarjeta (Payway),76750.00,Pagada,688895
+PED-10937,2026-10-13 14:14,"Fernández, Lautaro",Mercado Pago,113100.00,Pagada,
+PED-10938,2026-10-13 14:27,"Ramírez, Ignacio",Mercado Pago,94200.00,Pagada,
+PED-10939,2026-10-13 14:32,"Aguirre, Facundo",Tarjeta (Payway),41750.00,Pagada,186280
+PED-10940,2026-10-13 14:42,"Castro, Martina",Tarjeta (Payway),70950.00,Pagada,467951
+PED-10941,2026-10-13 15:17,"Suárez, Ignacio",Mercado Pago,62100.00,Pagada,
+PED-10942,2026-10-13 15:18,"Sosa, Tomás",Tarjeta (Payway),153350.00,Pagada,
+PED-10943,2026-10-13 15:25,"Flores, Matías",Tarjeta (Payway),42900.00,Pagada,369018
+PED-10944,2026-10-13 15:27,"Benítez, Matías",Mercado Pago,111200.00,Pagada,
+PED-10945,2026-10-13 15:28,"Romero, Mateo",Transferencia,69900.00,Pagada,
+PED-10946,2026-10-13 15:43,"Ortiz, Agustina",Mercado Pago,43600.00,Pagada,
+PED-10947,2026-10-13 15:47,"Rodríguez, Paula",Mercado Pago,27050.00,Pagada,
+PED-10948,2026-10-13 15:53,"Ramírez, Julieta",Mercado Pago,48050.00,Pagada,
+PED-10949,2026-10-13 15:53,"Silva, Franco",Mercado Pago,172500.00,Pagada,
+PED-10950,2026-10-13 15:55,"Álvarez, Julieta",Tarjeta (Payway),86500.00,Pagada,351523
+PED-10951,2026-10-13 16:18,"Ruiz, Facundo",Mercado Pago,54000.00,Pagada,
+PED-10952,2026-10-13 16:40,"Martínez, Lautaro",Mercado Pago,61400.00,Pagada,
+PED-10953,2026-10-13 17:00,"Silva, Mateo",Tarjeta (Payway),67850.00,Pagada,578948
+PED-10954,2026-10-13 17:16,"Núñez, Ignacio",Mercado Pago,22050.00,Pagada,
+PED-10955,2026-10-13 17:23,"Acosta, Micaela",Tarjeta (Payway),104650.00,Pagada,458769
+PED-10956,2026-10-13 17:41,"Díaz, Mateo",Mercado Pago,25400.00,Pagada,
+PED-10957,2026-10-13 17:55,"Herrera, Matías",Tarjeta (Payway),96850.00,Pagada,404500
+PED-10958,2026-10-13 18:06,"Aguirre, Lautaro",Tarjeta (Payway),42550.00,Pagada,457451
+PED-10959,2026-10-13 18:12,"Fernández, Franco",Tarjeta (Payway),31350.00,Pagada,096001
+PED-10960,2026-10-13 18:13,"Romero, Florencia",Mercado Pago,113400.00,Pagada,
+PED-10961,2026-10-13 18:16,"Silva, Florencia",Mercado Pago,95700.00,Pagada,
+PED-10962,2026-10-13 18:18,"Romero, Lucía",Tarjeta (Payway),91550.00,Pagada,073861
+PED-10963,2026-10-13 18:33,"Ruiz, Valentina",Mercado Pago,54250.00,Pagada,
+PED-10964,2026-10-13 18:34,"Giménez, Joaquín",Mercado Pago,32800.00,Pagada,
+PED-10965,2026-10-13 18:51,"Juárez, Joaquín",Mercado Pago,234650.00,Pagada,
+PED-10966,2026-10-13 19:05,"Pérez, Tomás",Mercado Pago,49750.00,Pagada,
+PED-10967,2026-10-13 19:40,"Ramírez, Camila",Mercado Pago,27150.00,Pagada,
+PED-10968,2026-10-13 19:54,"Pérez, Matías",Transferencia,67800.00,Pagada,
+PED-10969,2026-10-13 20:06,"Ramírez, Martina",Mercado Pago,67700.00,Pagada,
+PED-10970,2026-10-13 20:22,"Medina, Lucía",Mercado Pago,116800.00,Pagada,
+PED-10971,2026-10-13 20:29,"Giménez, Facundo",Mercado Pago,54900.00,Pagada,
+PED-10972,2026-10-13 20:32,"Ruiz, Santiago",Tarjeta (Payway),63700.00,Pagada,371382
+PED-10973,2026-10-13 20:50,"Pérez, Ignacio",Tarjeta (Payway),31400.00,Pagada,986698
+PED-10974,2026-10-13 21:00,"Juárez, Santiago",Mercado Pago,38050.00,Pagada,
+PED-10975,2026-10-13 21:07,"Giménez, Camila",Mercado Pago,24800.00,Pagada,
+PED-10976,2026-10-13 22:06,"Castro, Florencia",Tarjeta (Payway),109500.00,Pagada,350518
+PED-10977,2026-10-13 22:34,"Benítez, Lucía",Mercado Pago,109550.00,Pagada,
+PED-10978,2026-10-13 22:42,"Juárez, Agustina",Mercado Pago,44100.00,Pagada,
+PED-10979,2026-10-13 22:44,"Ruiz, Mateo",Tarjeta (Payway),152800.00,Pagada,671554
+PED-10980,2026-10-13 22:50,"Fernández, Camila",Mercado Pago,101300.00,Pagada,
+PED-10981,2026-10-13 22:59,"Giménez, Joaquín",Mercado Pago,90900.00,Cancelada,
+PED-10982,2026-10-13 23:06,"Gómez, Nicolás",Mercado Pago,124700.00,Pagada,
+PED-10983,2026-10-13 23:11,"Romero, Micaela",Mercado Pago,69150.00,Pagada,
+PED-10984,2026-10-13 23:14,"Castro, Lucía",Mercado Pago,106050.00,Pagada,
+PED-10985,2026-10-13 23:29,"Ortiz, Matías",Transferencia,25900.00,Pagada,
+PED-10986,2026-10-13 23:40,"Romero, Sofía",Tarjeta (Payway),25400.00,Pagada,082658
+PED-10987,2026-10-13 23:48,"Cabrera, Valentina",Tarjeta (Payway),119500.00,Pagada,298043
+PED-10988,2026-10-13 23:50,"González, Sofía",Mercado Pago,97100.00,Pagada,
+PED-10989,2026-10-14 08:11,"Juárez, Paula",Tarjeta (Payway),50450.00,Pagada,883810
+PED-10990,2026-10-14 08:12,"Castro, Sofía",Tarjeta (Payway),46950.00,Pagada,670846
+PED-10991,2026-10-14 08:31,"Giménez, Agustina",Mercado Pago,23350.00,Pagada,
+PED-10992,2026-10-14 08:43,"Sosa, Camila",Transferencia,122600.00,Cancelada,
+PED-10993,2026-10-14 08:45,"Molina, Ignacio",Tarjeta (Payway),61050.00,Pagada,733234
+PED-10994,2026-10-14 08:46,"Suárez, Lucía",Mercado Pago,168500.00,Pagada,
+PED-10995,2026-10-14 09:05,"Giménez, Valentina",Tarjeta (Payway),69050.00,Pagada,
+PED-10996,2026-10-14 09:29,"Ortiz, Florencia",Mercado Pago,37200.00,Pagada,
+PED-10997,2026-10-14 09:36,"Silva, Santiago",Tarjeta (Payway),119750.00,Pagada,924209
+PED-10998,2026-10-14 09:49,"Gómez, Martina",Mercado Pago,42200.00,Pagada,
+PED-10999,2026-10-14 10:02,"Pérez, Matías",Transferencia,42450.00,Pagada,
+PED-11000,2026-10-14 10:07,"Silva, Matías",Transferencia,68500.00,Pagada,
+PED-11001,2026-10-14 10:23,"Acosta, Tomás",Mercado Pago,36800.00,Pagada,
+PED-11002,2026-10-14 10:30,"Romero, Martina",Tarjeta (Payway),87300.00,Pagada,297214
+PED-11003,2026-10-14 10:47,"Fernández, Julieta",Mercado Pago,75050.00,Pagada,
+PED-11004,2026-10-14 11:04,"Giménez, Camila",Tarjeta (Payway),64000.00,Pagada,
+PED-11005,2026-10-14 11:29,"Molina, Tomás",Tarjeta (Payway),75850.00,Pagada,131464
+PED-11006,2026-10-14 11:29,"Giménez, Tomás",Transferencia,42250.00,Pagada,
+PED-11007,2026-10-14 11:33,"Medina, Santiago",Mercado Pago,34600.00,Pagada,
+PED-11008,2026-10-14 11:44,"Cabrera, Valentina",Mercado Pago,47550.00,Pagada,
+PED-11009,2026-10-14 12:10,"Castro, Santiago",Mercado Pago,146450.00,Pagada,
+PED-11010,2026-10-14 12:35,"Suárez, Santiago",Mercado Pago,57850.00,Pagada,
+PED-11011,2026-10-14 12:38,"Gómez, Joaquín",Tarjeta (Payway),58050.00,Pagada,821293
+PED-11012,2026-10-14 12:44,"Sosa, Mateo",Mercado Pago,18000.00,Pagada,
+PED-11013,2026-10-14 12:46,"Suárez, Ignacio",Mercado Pago,25850.00,Pagada,
+PED-11014,2026-10-14 13:29,"Flores, Ignacio",Tarjeta (Payway),78000.00,Pagada,791028
+PED-11015,2026-10-14 14:23,"Gómez, Camila",Mercado Pago,32850.00,Pagada,
+PED-11016,2026-10-14 14:23,"Cabrera, Tomás",Mercado Pago,207750.00,Pagada,
+PED-11017,2026-10-14 14:30,"Aguirre, Camila",Mercado Pago,96500.00,Pagada,
+PED-11018,2026-10-14 14:38,"Torres, Facundo",Mercado Pago,97800.00,Pagada,
+PED-11019,2026-10-14 14:57,"Ramírez, Sofía",Transferencia,63050.00,Pagada,
+PED-11020,2026-10-14 15:02,"González, Facundo",Tarjeta (Payway),110700.00,Pagada,812623
+PED-11021,2026-10-14 15:03,"Gómez, Sofía",Transferencia,38250.00,Pagada,
+PED-11022,2026-10-14 15:06,"Cabrera, Valentina",Mercado Pago,24300.00,Pagada,
+PED-11023,2026-10-14 15:24,"Sosa, Julieta",Tarjeta (Payway),70350.00,Pagada,562251
+PED-11024,2026-10-14 15:25,"Acosta, Ignacio",Mercado Pago,20350.00,Pagada,
+PED-11025,2026-10-14 16:05,"González, Agustina",Mercado Pago,99150.00,Pagada,
+PED-11026,2026-10-14 16:11,"Sosa, Florencia",Mercado Pago,88200.00,Pagada,
+PED-11027,2026-10-14 16:43,"Silva, Julieta",Mercado Pago,144100.00,Pagada,
+PED-11028,2026-10-14 16:49,"Herrera, Martina",Mercado Pago,58500.00,Pagada,
+PED-11029,2026-10-14 17:10,"López, Santiago",Tarjeta (Payway),26250.00,Pagada,740532
+PED-11030,2026-10-14 17:15,"Fernández, Martina",Transferencia,59750.00,Cancelada,
+PED-11031,2026-10-14 17:19,"Luna, Santiago",Mercado Pago,28150.00,Pagada,
+PED-11032,2026-10-14 18:07,"Ortiz, Facundo",Mercado Pago,32900.00,Pagada,
+PED-11033,2026-10-14 18:11,"Torres, Valentina",Mercado Pago,135800.00,Pagada,
+PED-11034,2026-10-14 19:17,"Rodríguez, Joaquín",Tarjeta (Payway),58050.00,Pagada,
+PED-11035,2026-10-14 19:26,"Fernández, Martina",Mercado Pago,31000.00,Pagada,
+PED-11036,2026-10-14 19:28,"López, Tomás",Mercado Pago,51150.00,Pagada,
+PED-11037,2026-10-14 19:32,"Castro, Micaela",Mercado Pago,28900.00,Pagada,
+PED-11038,2026-10-14 19:44,"Ortiz, Florencia",Mercado Pago,59600.00,Pagada,
+PED-11039,2026-10-14 20:00,"Rodríguez, Micaela",Mercado Pago,79700.00,Pagada,
+PED-11040,2026-10-14 20:05,"Ruiz, Camila",Tarjeta (Payway),102250.00,Pagada,349201
+PED-11041,2026-10-14 20:42,"Gómez, Facundo",Mercado Pago,54550.00,Pagada,
+PED-11042,2026-10-14 20:45,"Torres, Joaquín",Mercado Pago,88400.00,Pagada,
+PED-11043,2026-10-14 20:51,"Silva, Julieta",Mercado Pago,31200.00,Pagada,
+PED-11044,2026-10-14 20:54,"Cabrera, Agustina",Tarjeta (Payway),131250.00,Pagada,733293
+PED-11045,2026-10-14 21:25,"Romero, Joaquín",Mercado Pago,105950.00,Pagada,
+PED-11046,2026-10-14 22:02,"Giménez, Micaela",Mercado Pago,72450.00,Pagada,
+PED-11047,2026-10-14 22:09,"Flores, Lucía",Mercado Pago,57750.00,Pagada,
+PED-11048,2026-10-14 22:14,"Silva, Santiago",Tarjeta (Payway),37900.00,Pagada,696877
+PED-11049,2026-10-14 22:29,"Cabrera, Lautaro",Tarjeta (Payway),35600.00,Pagada,517077
+PED-11050,2026-10-14 22:59,"Suárez, Ignacio",Tarjeta (Payway),77050.00,Pagada,676802
+PED-11051,2026-10-14 23:04,"Romero, Julieta",Transferencia,67750.00,Pagada,
+PED-11052,2026-10-14 23:12,"Herrera, Tomás",Mercado Pago,36650.00,Pagada,
+PED-11053,2026-10-14 23:17,"Giménez, Tomás",Mercado Pago,59150.00,Pagada,
+PED-11054,2026-10-14 23:20,"Acosta, Paula",Mercado Pago,128950.00,Pagada,
+PED-11055,2026-10-14 23:29,"González, Tomás",Mercado Pago,84050.00,Pagada,
+PED-11056,2026-10-14 23:42,"Luna, Camila",Tarjeta (Payway),87600.00,Pagada,180934
+PED-11057,2026-10-14 23:46,"González, Camila",Transferencia,61450.00,Pagada,
+PED-11058,2026-10-14 23:55,"Luna, Valentina",Mercado Pago,71950.00,Pagada,
+PED-11059,2026-10-14 23:57,"Aguirre, Julieta",Mercado Pago,41950.00,Pagada,
+PED-11060,2026-10-15 08:04,"Sosa, Florencia",Tarjeta (Payway),191150.00,Pagada,616663
+PED-11061,2026-10-15 08:05,"Herrera, Matías",Mercado Pago,86550.00,Pagada,
+PED-11062,2026-10-15 08:07,"Acosta, Facundo",Mercado Pago,47500.00,Pagada,
+PED-11063,2026-10-15 08:11,"Ramírez, Sofía",Mercado Pago,101500.00,Pagada,
+PED-11064,2026-10-15 08:26,"Ramírez, Sofía",Transferencia,45600.00,Pagada,
+PED-11065,2026-10-15 09:26,"Díaz, Franco",Tarjeta (Payway),146400.00,Pagada,749071
+PED-11066,2026-10-15 09:43,"Pérez, Valentina",Mercado Pago,46300.00,Pagada,
+PED-11067,2026-10-15 09:52,"Pérez, Lucía",Mercado Pago,50000.00,Pagada,
+PED-11068,2026-10-15 10:21,"Pérez, Lucía",Mercado Pago,57300.00,Pagada,
+PED-11069,2026-10-15 10:32,"Suárez, Martina",Mercado Pago,29600.00,Pagada,
+PED-11070,2026-10-15 11:06,"Romero, Paula",Mercado Pago,88000.00,Pagada,
+PED-11071,2026-10-15 11:15,"Romero, Facundo",Mercado Pago,35650.00,Pagada,
+PED-11072,2026-10-15 11:16,"Pérez, Agustina",Mercado Pago,25150.00,Pagada,
+PED-11073,2026-10-15 11:33,"Silva, Micaela",Tarjeta (Payway),164100.00,Pagada,821364
+PED-11074,2026-10-15 11:35,"Díaz, Paula",Transferencia,52050.00,Pagada,
+PED-11075,2026-10-15 11:43,"Acosta, Ignacio",Tarjeta (Payway),94650.00,Pagada,070058
+PED-11076,2026-10-15 11:49,"Suárez, Matías",Tarjeta (Payway),240000.00,Pagada,318420
+PED-11077,2026-10-15 11:53,"Rodríguez, Lucía",Tarjeta (Payway),64650.00,Pagada,508354
+PED-11078,2026-10-15 12:00,"Aguirre, Agustina",Tarjeta (Payway),140750.00,Pagada,255931
+PED-11079,2026-10-15 12:25,"Giménez, Martina",Tarjeta (Payway),21950.00,Pagada,481797
+PED-11080,2026-10-15 12:29,"Molina, Mateo",Tarjeta (Payway),180300.00,Pagada,840937
+PED-11081,2026-10-15 12:36,"Herrera, Mateo",Transferencia,114250.00,Pagada,
+PED-11082,2026-10-15 12:48,"López, Lautaro",Mercado Pago,74500.00,Pagada,
+PED-11083,2026-10-15 12:50,"Ortiz, Camila",Mercado Pago,97750.00,Pagada,
+PED-11084,2026-10-15 12:50,"Herrera, Paula",Mercado Pago,67700.00,Pagada,
+PED-11085,2026-10-15 12:52,"Cabrera, Facundo",Transferencia,19350.00,Pagada,
+PED-11086,2026-10-15 13:00,"Silva, Lautaro",Mercado Pago,79600.00,Pagada,
+PED-11087,2026-10-15 13:01,"Medina, Agustina",Mercado Pago,99100.00,Pagada,
+PED-11088,2026-10-15 13:03,"Aguirre, Valentina",Mercado Pago,91450.00,Pagada,
+PED-11089,2026-10-15 13:09,"Martínez, Tomás",Tarjeta (Payway),74250.00,Pagada,745414
+PED-11090,2026-10-15 13:10,"Torres, Tomás",Tarjeta (Payway),75600.00,Pagada,542161
+PED-11091,2026-10-15 13:28,"Benítez, Mateo",Mercado Pago,43900.00,Pagada,
+PED-11092,2026-10-15 14:25,"Ortiz, Paula",Mercado Pago,58500.00,Pagada,
+PED-11093,2026-10-15 14:30,"Juárez, Sofía",Tarjeta (Payway),28450.00,Pagada,541959
+PED-11094,2026-10-15 14:46,"Herrera, Lucía",Tarjeta (Payway),40000.00,Pagada,461099
+PED-11095,2026-10-15 14:46,"Pérez, Sofía",Tarjeta (Payway),72950.00,Pagada,027737
+PED-11096,2026-10-15 14:50,"Benítez, Camila",Mercado Pago,87900.00,Pagada,
+PED-11097,2026-10-15 14:51,"Pérez, Mateo",Mercado Pago,65700.00,Pagada,
+PED-11098,2026-10-15 15:17,"Álvarez, Lautaro",Tarjeta (Payway),38850.00,Pagada,840523
+PED-11099,2026-10-15 15:28,"Torres, Paula",Mercado Pago,55850.00,Pagada,
+PED-11100,2026-10-15 15:42,"Martínez, Santiago",Tarjeta (Payway),49850.00,Pagada,133702
+PED-11101,2026-10-15 16:08,"Castro, Franco",Tarjeta (Payway),55100.00,Pagada,076036
+PED-11102,2026-10-15 16:12,"Herrera, Camila",Tarjeta (Payway),18000.00,Pagada,711741
+PED-11103,2026-10-15 16:20,"López, Tomás",Tarjeta (Payway),43950.00,Pagada,208546
+PED-11104,2026-10-15 16:25,"Romero, Joaquín",Mercado Pago,118500.00,Pagada,
+PED-11105,2026-10-15 16:31,"Aguirre, Paula",Mercado Pago,77850.00,Pagada,
+PED-11106,2026-10-15 16:37,"González, Camila",Mercado Pago,43350.00,Pagada,
+PED-11107,2026-10-15 16:48,"Castro, Martina",Transferencia,61300.00,Pagada,
+PED-11108,2026-10-15 16:53,"Gómez, Lucía",Tarjeta (Payway),87250.00,Pagada,420071
+PED-11109,2026-10-15 17:07,"Núñez, Agustina",Tarjeta (Payway),55850.00,Pagada,204646
+PED-11110,2026-10-15 17:07,"Álvarez, Lucía",Tarjeta (Payway),38700.00,Cancelada,970904
+PED-11111,2026-10-15 17:12,"Gómez, Tomás",Tarjeta (Payway),100000.00,Pagada,638850
+PED-11112,2026-10-15 17:16,"Giménez, Florencia",Tarjeta (Payway),35950.00,Pagada,368271
+PED-11113,2026-10-15 17:17,"Rodríguez, Valentina",Tarjeta (Payway),46750.00,Pagada,
+PED-11114,2026-10-15 17:46,"Luna, Martina",Mercado Pago,60700.00,Pagada,
+PED-11115,2026-10-15 18:13,"Díaz, Facundo",Mercado Pago,58450.00,Pagada,
+PED-11116,2026-10-15 18:20,"Molina, Tomás",Mercado Pago,47850.00,Pagada,
+PED-11117,2026-10-15 18:31,"Juárez, Joaquín",Mercado Pago,29550.00,Pagada,
+PED-11118,2026-10-15 18:43,"Cabrera, Martina",Mercado Pago,87300.00,Pagada,
+PED-11119,2026-10-15 18:54,"Ramírez, Nicolás",Transferencia,31950.00,Pagada,
+PED-11120,2026-10-15 18:58,"Cabrera, Paula",Mercado Pago,162050.00,Pagada,
+PED-11121,2026-10-15 19:23,"Díaz, Julieta",Mercado Pago,31500.00,Pagada,
+PED-11122,2026-10-15 19:26,"Herrera, Nicolás",Tarjeta (Payway),79750.00,Pagada,228989
+PED-11123,2026-10-15 19:29,"Suárez, Agustina",Tarjeta (Payway),51850.00,Pagada,223760
+PED-11124,2026-10-15 19:34,"Gómez, Ignacio",Mercado Pago,83300.00,Pagada,
+PED-11125,2026-10-15 19:38,"Ramírez, Mateo",Mercado Pago,108050.00,Cancelada,
+PED-11126,2026-10-15 19:40,"Torres, Tomás",Mercado Pago,103300.00,Pagada,
+PED-11127,2026-10-15 20:25,"Molina, Mateo",Mercado Pago,76700.00,Pagada,
+PED-11128,2026-10-15 20:44,"Acosta, Lucía",Mercado Pago,54000.00,Pagada,
+PED-11129,2026-10-15 20:49,"Cabrera, Micaela",Mercado Pago,60300.00,Pagada,
+PED-11130,2026-10-15 20:53,"Silva, Florencia",Mercado Pago,34050.00,Pagada,
+PED-11131,2026-10-15 20:57,"Gómez, Joaquín",Transferencia,80500.00,Pagada,
+PED-11132,2026-10-15 21:07,"Giménez, Florencia",Tarjeta (Payway),83550.00,Pagada,384861
+PED-11133,2026-10-15 21:14,"Ramírez, Sofía",Mercado Pago,98900.00,Pagada,
+PED-11134,2026-10-15 21:21,"Giménez, Franco",Transferencia,35650.00,Pagada,
+PED-11135,2026-10-15 21:23,"Ruiz, Micaela",Tarjeta (Payway),51900.00,Pagada,731949
+PED-11136,2026-10-15 21:25,"Castro, Matías",Tarjeta (Payway),85000.00,Pagada,007689
+PED-11137,2026-10-15 21:26,"Herrera, Camila",Transferencia,43050.00,Pagada,
+PED-11138,2026-10-15 21:26,"López, Tomás",Mercado Pago,44450.00,Pagada,
+PED-11139,2026-10-15 21:27,"Molina, Joaquín",Mercado Pago,102550.00,Pagada,
+PED-11140,2026-10-15 21:29,"Aguirre, Ignacio",Tarjeta (Payway),78600.00,Pagada,445188
+PED-11141,2026-10-15 21:54,"Gómez, Agustina",Tarjeta (Payway),111100.00,Pagada,101301
+PED-11142,2026-10-15 22:05,"López, Tomás",Transferencia,46650.00,Pagada,
+PED-11143,2026-10-15 22:12,"Ruiz, Paula",Mercado Pago,146400.00,Pagada,
+PED-11144,2026-10-15 22:46,"Álvarez, Valentina",Mercado Pago,87700.00,Pagada,
+PED-11145,2026-10-15 23:01,"Silva, Facundo",Tarjeta (Payway),67400.00,Pagada,177789
+PED-11146,2026-10-15 23:02,"Sosa, Facundo",Mercado Pago,53150.00,Pagada,
+PED-11147,2026-10-15 23:03,"Ortiz, Martina",Mercado Pago,84400.00,Pagada,
+PED-11148,2026-10-15 23:14,"Núñez, Florencia",Mercado Pago,108850.00,Pagada,
+PED-11149,2026-10-15 23:36,"Rodríguez, Lautaro",Mercado Pago,41650.00,Pagada,
+PED-11150,2026-10-15 23:45,"Ramírez, Facundo",Tarjeta (Payway),23600.00,Pagada,897632
+PED-11151,2026-10-15 23:47,"López, Matías",Mercado Pago,60600.00,Pagada,
+PED-11152,2026-10-15 23:51,"Giménez, Martina",Mercado Pago,94600.00,Pagada,
+PED-11153,2026-10-16 08:03,"López, Mateo",Mercado Pago,53250.00,Pagada,
+PED-11154,2026-10-16 08:04,"López, Mateo",Tarjeta (Payway),51600.00,Pagada,671381
+PED-11155,2026-10-16 08:21,"Núñez, Joaquín",Mercado Pago,77600.00,Pagada,
+PED-11156,2026-10-16 08:56,"Romero, Florencia",Tarjeta (Payway),68950.00,Pagada,669413
+PED-11157,2026-10-16 09:12,"Gómez, Agustina",Transferencia,90350.00,Pagada,
+PED-11158,2026-10-16 09:15,"Martínez, Tomás",Tarjeta (Payway),88850.00,Pagada,237599
+PED-11159,2026-10-16 09:19,"Torres, Joaquín",Mercado Pago,60100.00,Pagada,
+PED-11160,2026-10-16 09:45,"Núñez, Nicolás",Tarjeta (Payway),65950.00,Pagada,376395
+PED-11161,2026-10-16 09:49,"Fernández, Lautaro",Mercado Pago,82050.00,Pagada,
+PED-11162,2026-10-16 09:52,"López, Lautaro",Mercado Pago,240000.00,Pagada,
+PED-11163,2026-10-16 10:50,"Cabrera, Facundo",Transferencia,61750.00,Pagada,
+PED-11164,2026-10-16 11:04,"Núñez, Julieta",Mercado Pago,51450.00,Pagada,
+PED-11165,2026-10-16 11:06,"Torres, Tomás",Mercado Pago,40800.00,Pagada,
+PED-11166,2026-10-16 11:11,"Molina, Julieta",Mercado Pago,62850.00,Pagada,
+PED-11167,2026-10-16 11:13,"Pérez, Joaquín",Mercado Pago,57150.00,Pagada,
+PED-11168,2026-10-16 11:24,"Cabrera, Julieta",Mercado Pago,52500.00,Pagada,
+PED-11169,2026-10-16 11:27,"Ortiz, Ignacio",Mercado Pago,107850.00,Pagada,
+PED-11170,2026-10-16 11:38,"López, Paula",Tarjeta (Payway),61750.00,Pagada,504150
+PED-11171,2026-10-16 11:39,"Fernández, Tomás",Mercado Pago,63350.00,Pagada,
+PED-11172,2026-10-16 11:59,"Acosta, Lautaro",Mercado Pago,22050.00,Pagada,
+PED-11173,2026-10-16 12:03,"Castro, Lucía",Tarjeta (Payway),44900.00,Pagada,489689
+PED-11174,2026-10-16 12:06,"Medina, Agustina",Tarjeta (Payway),135200.00,Pagada,621845
+PED-11175,2026-10-16 12:28,"Aguirre, Facundo",Mercado Pago,43500.00,Pagada,
+PED-11176,2026-10-16 12:32,"Romero, Facundo",Mercado Pago,43800.00,Pagada,
+PED-11177,2026-10-16 12:52,"Benítez, Agustina",Mercado Pago,159600.00,Pagada,
+PED-11178,2026-10-16 13:00,"Fernández, Sofía",Transferencia,18000.00,Pagada,
+PED-11179,2026-10-16 13:00,"Romero, Joaquín",Mercado Pago,58500.00,Pagada,
+PED-11180,2026-10-16 13:03,"Herrera, Santiago",Tarjeta (Payway),38200.00,Pagada,965856
+PED-11181,2026-10-16 13:29,"Molina, Joaquín",Mercado Pago,84850.00,Pagada,
+PED-11182,2026-10-16 13:38,"Sosa, Camila",Transferencia,34700.00,Pagada,
+PED-11183,2026-10-16 14:04,"Medina, Florencia",Mercado Pago,26550.00,Pagada,
+PED-11184,2026-10-16 14:09,"Molina, Lucía",Tarjeta (Payway),39000.00,Pagada,573021
+PED-11185,2026-10-16 14:13,"Flores, Paula",Tarjeta (Payway),166650.00,Pagada,701465
+PED-11186,2026-10-16 14:21,"Cabrera, Lucía",Transferencia,18000.00,Pagada,
+PED-11187,2026-10-16 14:23,"Silva, Micaela",Transferencia,61600.00,Pagada,
+PED-11188,2026-10-16 14:33,"Ruiz, Valentina",Mercado Pago,78750.00,Pagada,
+PED-11189,2026-10-16 14:38,"Herrera, Facundo",Mercado Pago,99850.00,Pagada,
+PED-11190,2026-10-16 14:48,"Luna, Florencia",Tarjeta (Payway),18000.00,Pagada,767057
+PED-11191,2026-10-16 15:01,"Fernández, Lucía",Mercado Pago,56800.00,Pagada,
+PED-11192,2026-10-16 15:04,"Rodríguez, Valentina",Transferencia,51700.00,Pagada,
+PED-11193,2026-10-16 15:05,"González, Facundo",Mercado Pago,20000.00,Pagada,
+PED-11194,2026-10-16 15:18,"Ramírez, Franco",Transferencia,67150.00,Pagada,
+PED-11195,2026-10-16 15:31,"Torres, Camila",Tarjeta (Payway),78650.00,Pagada,842478
+PED-11196,2026-10-16 15:37,"Castro, Lautaro",Tarjeta (Payway),93250.00,Pagada,350882
+PED-11197,2026-10-16 15:39,"Romero, Joaquín",Mercado Pago,60000.00,Cancelada,
+PED-11198,2026-10-16 15:46,"Juárez, Sofía",Tarjeta (Payway),38150.00,Pagada,002335
+PED-11199,2026-10-16 16:03,"Castro, Paula",Transferencia,144600.00,Cancelada,
+PED-11200,2026-10-16 16:06,"Herrera, Facundo",Mercado Pago,59800.00,Pagada,
+PED-11201,2026-10-16 16:16,"Torres, Camila",Mercado Pago,40850.00,Pagada,
+PED-11202,2026-10-16 16:30,"Benítez, Lucía",Mercado Pago,61000.00,Pagada,
+PED-11203,2026-10-16 16:39,"Álvarez, Julieta",Tarjeta (Payway),34650.00,Pagada,012586
+PED-11204,2026-10-16 16:43,"Pérez, Lautaro",Mercado Pago,63900.00,Pagada,
+PED-11205,2026-10-16 16:53,"Juárez, Martina",Tarjeta (Payway),66000.00,Pagada,968668
+PED-11206,2026-10-16 17:21,"Benítez, Facundo",Tarjeta (Payway),101900.00,Pagada,700316
+PED-11207,2026-10-16 17:40,"Fernández, Tomás",Tarjeta (Payway),30350.00,Pagada,243662
+PED-11208,2026-10-16 17:51,"Benítez, Facundo",Tarjeta (Payway),184150.00,Pagada,790747
+PED-11209,2026-10-16 17:56,"Luna, Sofía",Mercado Pago,240000.00,Pagada,
+PED-11210,2026-10-16 17:58,"Rodríguez, Mateo",Mercado Pago,25600.00,Pagada,
+PED-11211,2026-10-16 18:07,"Flores, Nicolás",Mercado Pago,40050.00,Pagada,
+PED-11212,2026-10-16 18:20,"Medina, Valentina",Mercado Pago,59250.00,Pagada,
+PED-11213,2026-10-16 18:42,"Giménez, Florencia",Tarjeta (Payway),40100.00,Pagada,576123
+PED-11214,2026-10-16 18:44,"Pérez, Camila",Tarjeta (Payway),56600.00,Pagada,969599
+PED-11215,2026-10-16 18:46,"Pérez, Camila",Transferencia,34400.00,Pagada,
+PED-11216,2026-10-16 19:00,"Aguirre, Camila",Mercado Pago,39450.00,Pagada,
+PED-11217,2026-10-16 19:03,"Díaz, Valentina",Tarjeta (Payway),34700.00,Pagada,899327
+PED-11218,2026-10-16 19:08,"Sosa, Valentina",Mercado Pago,50250.00,Pagada,
+PED-11219,2026-10-16 19:37,"Benítez, Nicolás",Mercado Pago,58350.00,Pagada,
+PED-11220,2026-10-16 20:19,"Cabrera, Lautaro",Transferencia,240000.00,Pagada,
+PED-11221,2026-10-16 20:26,"Romero, Joaquín",Tarjeta (Payway),96400.00,Pagada,255076
+PED-11222,2026-10-16 20:30,"Benítez, Florencia",Mercado Pago,53500.00,Pagada,
+PED-11223,2026-10-16 20:40,"Herrera, Paula",Mercado Pago,44100.00,Pagada,
+PED-11224,2026-10-16 20:47,"Fernández, Facundo",Transferencia,72300.00,Pagada,
+PED-11225,2026-10-16 20:47,"Herrera, Matías",Mercado Pago,53650.00,Pagada,
+PED-11226,2026-10-16 20:55,"Aguirre, Facundo",Transferencia,24750.00,Pagada,
+PED-11227,2026-10-16 20:59,"Suárez, Julieta",Tarjeta (Payway),33450.00,Pagada,477870
+PED-11228,2026-10-16 21:13,"Rodríguez, Florencia",Mercado Pago,37400.00,Pagada,
+PED-11229,2026-10-16 21:14,"Giménez, Valentina",Tarjeta (Payway),166600.00,Pagada,124835
+PED-11230,2026-10-16 21:24,"Núñez, Facundo",Tarjeta (Payway),79050.00,Pagada,269402
+PED-11231,2026-10-16 21:24,"Rodríguez, Franco",Tarjeta (Payway),44500.00,Pagada,686080
+PED-11232,2026-10-16 21:31,"Giménez, Lucía",Mercado Pago,18000.00,Pagada,
+PED-11233,2026-10-16 21:42,"Acosta, Santiago",Tarjeta (Payway),168050.00,Pagada,593947
+PED-11234,2026-10-16 21:45,"Sosa, Santiago",Mercado Pago,50450.00,Pagada,
+PED-11235,2026-10-16 21:46,"Martínez, Tomás",Tarjeta (Payway),51400.00,Pagada,423201
+PED-11236,2026-10-16 22:09,"Ramírez, Facundo",Mercado Pago,74850.00,Pagada,
+PED-11237,2026-10-16 22:19,"Juárez, Valentina",Tarjeta (Payway),41150.00,Pagada,261081
+PED-11238,2026-10-16 22:28,"Herrera, Micaela",Mercado Pago,61000.00,Pagada,
+PED-11239,2026-10-16 22:37,"Álvarez, Joaquín",Mercado Pago,103450.00,Pagada,
+PED-11240,2026-10-16 22:46,"Fernández, Valentina",Mercado Pago,72350.00,Pagada,
+PED-11241,2026-10-16 22:49,"Benítez, Mateo",Mercado Pago,37750.00,Pagada,
+PED-11242,2026-10-16 23:00,"Herrera, Camila",Mercado Pago,52850.00,Pagada,
+PED-11243,2026-10-16 23:02,"Medina, Camila",Tarjeta (Payway),34850.00,Pagada,402903
+PED-11244,2026-10-16 23:18,"Fernández, Ignacio",Mercado Pago,37500.00,Pagada,
+PED-11245,2026-10-17 08:01,"Ortiz, Florencia",Tarjeta (Payway),80700.00,Pagada,655313
+PED-11246,2026-10-17 08:08,"Ruiz, Franco",Mercado Pago,93600.00,Pagada,
+PED-11247,2026-10-17 08:11,"Medina, Micaela",Transferencia,90750.00,Pagada,
+PED-11248,2026-10-17 08:20,"González, Tomás",Mercado Pago,76350.00,Pagada,
+PED-11249,2026-10-17 08:53,"Torres, Paula",Mercado Pago,43600.00,Pagada,
+PED-11250,2026-10-17 09:02,"Ramírez, Tomás",Mercado Pago,95700.00,Pagada,
+PED-11251,2026-10-17 09:30,"Fernández, Santiago",Mercado Pago,78800.00,Pagada,
+PED-11252,2026-10-17 09:54,"Medina, Camila",Mercado Pago,32250.00,Pagada,
+PED-11253,2026-10-17 09:58,"Martínez, Franco",Tarjeta (Payway),63050.00,Pagada,266778
+PED-11254,2026-10-17 10:01,"Romero, Micaela",Tarjeta (Payway),38550.00,Pagada,501476
+PED-11255,2026-10-17 10:46,"Luna, Santiago",Mercado Pago,153050.00,Pagada,
+PED-11256,2026-10-17 10:55,"Sosa, Facundo",Mercado Pago,57650.00,Pagada,
+PED-11257,2026-10-17 11:25,"Álvarez, Santiago",Mercado Pago,38350.00,Pagada,
+PED-11258,2026-10-17 11:52,"Rodríguez, Valentina",Mercado Pago,65600.00,Pagada,
+PED-11259,2026-10-17 12:13,"Romero, Julieta",Mercado Pago,41600.00,Pagada,
+PED-11260,2026-10-17 12:15,"Silva, Franco",Transferencia,30400.00,Pagada,
+PED-11261,2026-10-17 12:18,"Romero, Lucía",Mercado Pago,48350.00,Pagada,
+PED-11262,2026-10-17 12:27,"Ramírez, Florencia",Tarjeta (Payway),59550.00,Pagada,885468
+PED-11263,2026-10-17 12:44,"Medina, Tomás",Mercado Pago,111850.00,Pagada,
+PED-11264,2026-10-17 12:55,"Álvarez, Lautaro",Tarjeta (Payway),26500.00,Pagada,086559
+PED-11265,2026-10-17 12:57,"Herrera, Lautaro",Tarjeta (Payway),31700.00,Pagada,279162
+PED-11266,2026-10-17 13:02,"Benítez, Paula",Tarjeta (Payway),165800.00,Pagada,285612
+PED-11267,2026-10-17 13:29,"Ramírez, Agustina",Mercado Pago,60600.00,Pagada,
+PED-11268,2026-10-17 13:34,"Ruiz, Julieta",Mercado Pago,79450.00,Pagada,
+PED-11269,2026-10-17 13:53,"Molina, Lautaro",Mercado Pago,65100.00,Pagada,
+PED-11270,2026-10-17 14:18,"Castro, Ignacio",Tarjeta (Payway),38550.00,Pagada,285153
+PED-11271,2026-10-17 14:24,"Álvarez, Sofía",Mercado Pago,43150.00,Pagada,
+PED-11272,2026-10-17 14:42,"Fernández, Ignacio",Mercado Pago,30200.00,Pagada,
+PED-11273,2026-10-17 14:45,"Romero, Lucía",Mercado Pago,74250.00,Pagada,
+PED-11274,2026-10-17 14:49,"Giménez, Matías",Tarjeta (Payway),98700.00,Pagada,572024
+PED-11275,2026-10-17 15:03,"Luna, Martina",Mercado Pago,56150.00,Pagada,
+PED-11276,2026-10-17 15:06,"Díaz, Valentina",Tarjeta (Payway),36500.00,Pagada,968555
+PED-11277,2026-10-17 15:14,"Rodríguez, Mateo",Mercado Pago,96100.00,Pagada,
+PED-11278,2026-10-17 15:16,"Benítez, Matías",Mercado Pago,55700.00,Pagada,
+PED-11279,2026-10-17 15:25,"Torres, Santiago",Mercado Pago,44150.00,Pagada,
+PED-11280,2026-10-17 15:40,"Juárez, Lautaro",Mercado Pago,85150.00,Pagada,
+PED-11281,2026-10-17 16:00,"Álvarez, Matías",Tarjeta (Payway),37500.00,Pagada,235518
+PED-11282,2026-10-17 16:23,"Suárez, Camila",Mercado Pago,70000.00,Pagada,
+PED-11283,2026-10-17 16:25,"Núñez, Ignacio",Tarjeta (Payway),108150.00,Pagada,214410
+PED-11284,2026-10-17 16:33,"López, Lautaro",Mercado Pago,41000.00,Pagada,
+PED-11285,2026-10-17 16:41,"Núñez, Ignacio",Mercado Pago,108150.00,Pagada,
+PED-11286,2026-10-17 16:52,"Álvarez, Facundo",Tarjeta (Payway),63500.00,Pagada,320997
+PED-11287,2026-10-17 16:52,"Gómez, Camila",Tarjeta (Payway),47850.00,Pagada,628668
+PED-11288,2026-10-17 16:54,"Suárez, Facundo",Mercado Pago,67950.00,Pagada,
+PED-11289,2026-10-17 17:07,"Sosa, Lucía",Mercado Pago,114800.00,Pagada,
+PED-11290,2026-10-17 17:08,"Flores, Facundo",Mercado Pago,25800.00,Pagada,
+PED-11291,2026-10-17 17:09,"Romero, Sofía",Mercado Pago,55550.00,Pagada,
+PED-11292,2026-10-17 17:15,"Fernández, Julieta",Mercado Pago,43800.00,Pagada,
+PED-11293,2026-10-17 17:37,"Núñez, Valentina",Mercado Pago,82800.00,Pagada,
+PED-11294,2026-10-17 17:44,"Gómez, Valentina",Transferencia,28950.00,Pagada,
+PED-11295,2026-10-17 17:45,"Molina, Matías",Tarjeta (Payway),50250.00,Pagada,277241
+PED-11296,2026-10-17 18:03,"Sosa, Facundo",Mercado Pago,148150.00,Pagada,
+PED-11297,2026-10-17 18:08,"Ramírez, Matías",Mercado Pago,85050.00,Pagada,
+PED-11298,2026-10-17 19:25,"Rodríguez, Sofía",Mercado Pago,40150.00,Pagada,
+PED-11299,2026-10-17 19:32,"Martínez, Nicolás",Transferencia,24300.00,Pagada,
+PED-11300,2026-10-17 19:57,"Luna, Tomás",Mercado Pago,112050.00,Pagada,
+PED-11301,2026-10-17 19:58,"Acosta, Camila",Mercado Pago,36600.00,Pagada,
+PED-11302,2026-10-17 20:15,"Ortiz, Agustina",Tarjeta (Payway),72500.00,Pagada,989709
+PED-11303,2026-10-17 20:19,"Cabrera, Facundo",Mercado Pago,97850.00,Pagada,
+PED-11304,2026-10-17 20:32,"Álvarez, Sofía",Mercado Pago,38550.00,Pagada,
+PED-11305,2026-10-17 20:33,"Giménez, Lautaro",Mercado Pago,153350.00,Pagada,
+PED-11306,2026-10-17 20:33,"Castro, Tomás",Tarjeta (Payway),33150.00,Pagada,969210
+PED-11307,2026-10-17 20:41,"Medina, Sofía",Tarjeta (Payway),24700.00,Pagada,078694
+PED-11308,2026-10-17 20:45,"Giménez, Paula",Transferencia,80400.00,Pagada,
+PED-11309,2026-10-17 20:47,"Fernández, Valentina",Mercado Pago,49200.00,Pagada,
+PED-11310,2026-10-17 21:07,"Flores, Joaquín",Mercado Pago,46000.00,Pagada,
+PED-11311,2026-10-17 21:12,"Sosa, Lucía",Mercado Pago,69650.00,Pagada,
+PED-11312,2026-10-17 21:14,"Álvarez, Camila",Mercado Pago,43000.00,Pagada,
+PED-11313,2026-10-17 21:16,"Ortiz, Nicolás",Tarjeta (Payway),52250.00,Pagada,299240
+PED-11314,2026-10-17 21:36,"Herrera, Franco",Tarjeta (Payway),22000.00,Pagada,
+PED-11315,2026-10-17 21:43,"Castro, Ignacio",Mercado Pago,39600.00,Pagada,
+PED-11316,2026-10-17 21:52,"Núñez, Agustina",Mercado Pago,90150.00,Pagada,
+PED-11317,2026-10-17 21:55,"Álvarez, Martina",Mercado Pago,37100.00,Pagada,
+PED-11318,2026-10-17 22:00,"Benítez, Agustina",Tarjeta (Payway),84400.00,Pagada,902471
+PED-11319,2026-10-17 22:43,"López, Camila",Transferencia,19900.00,Pagada,
+PED-11320,2026-10-17 23:26,"González, Julieta",Tarjeta (Payway),217950.00,Pagada,013066
+PED-11321,2026-10-17 23:28,"Molina, Camila",Tarjeta (Payway),54050.00,Pagada,420172
+PED-11322,2026-10-17 23:37,"Medina, Facundo",Tarjeta (Payway),39550.00,Pagada,126240
+PED-11323,2026-10-17 23:38,"Martínez, Matías",Mercado Pago,27400.00,Pagada,
+PED-11324,2026-10-17 23:39,"Benítez, Tomás",Tarjeta (Payway),171950.00,Pagada,566316
+PED-11325,2026-10-17 23:48,"Medina, Florencia",Mercado Pago,48950.00,Pagada,
+PED-11326,2026-10-18 08:01,"Martínez, Sofía",Transferencia,71300.00,Pagada,
+PED-11327,2026-10-18 08:41,"Martínez, Micaela",Mercado Pago,30600.00,Pagada,
+PED-11328,2026-10-18 08:44,"Aguirre, Sofía",Tarjeta (Payway),72400.00,Pagada,610699
+PED-11329,2026-10-18 08:51,"Torres, Lautaro",Mercado Pago,212400.00,Pagada,
+PED-11330,2026-10-18 08:59,"Álvarez, Julieta",Mercado Pago,23550.00,Cancelada,
+PED-11331,2026-10-18 09:22,"Molina, Lautaro",Transferencia,116300.00,Pagada,
+PED-11332,2026-10-18 09:35,"Medina, Martina",Tarjeta (Payway),59200.00,Pagada,535201
+PED-11333,2026-10-18 10:08,"Ramírez, Micaela",Mercado Pago,27750.00,Pagada,
+PED-11334,2026-10-18 10:31,"Cabrera, Facundo",Transferencia,21150.00,Pagada,
+PED-11335,2026-10-18 10:46,"Herrera, Valentina",Tarjeta (Payway),68350.00,Pagada,623099
+PED-11336,2026-10-18 10:54,"Romero, Julieta",Mercado Pago,37000.00,Pagada,
+PED-11337,2026-10-18 11:03,"Ramírez, Julieta",Mercado Pago,48800.00,Pagada,
+PED-11338,2026-10-18 11:16,"Núñez, Ignacio",Transferencia,129600.00,Pagada,
+PED-11339,2026-10-18 11:20,"Herrera, Facundo",Mercado Pago,74050.00,Pagada,
+PED-11340,2026-10-18 11:27,"Aguirre, Joaquín",Tarjeta (Payway),61000.00,Pagada,637677
+PED-11341,2026-10-18 11:27,"Martínez, Franco",Transferencia,85200.00,Pagada,
+PED-11342,2026-10-18 11:28,"Herrera, Santiago",Mercado Pago,97100.00,Pagada,
+PED-11343,2026-10-18 11:52,"Molina, Agustina",Mercado Pago,56850.00,Pagada,
+PED-11344,2026-10-18 12:07,"Juárez, Micaela",Mercado Pago,99350.00,Pagada,
+PED-11345,2026-10-18 12:12,"Ramírez, Nicolás",Mercado Pago,42150.00,Pagada,
+PED-11346,2026-10-18 12:21,"González, Facundo",Transferencia,127950.00,Pagada,
+PED-11347,2026-10-18 12:33,"Torres, Matías",Tarjeta (Payway),29700.00,Pagada,858244
+PED-11348,2026-10-18 12:54,"Núñez, Nicolás",Mercado Pago,48750.00,Pagada,
+PED-11349,2026-10-18 13:02,"Luna, Micaela",Tarjeta (Payway),91600.00,Pagada,719242
+PED-11350,2026-10-18 13:02,"González, Tomás",Tarjeta (Payway),60800.00,Pagada,937069
+PED-11351,2026-10-18 13:38,"Rodríguez, Valentina",Mercado Pago,54000.00,Pagada,
+PED-11352,2026-10-18 13:46,"Díaz, Mateo",Mercado Pago,62600.00,Pagada,
+PED-11353,2026-10-18 13:50,"Silva, Sofía",Mercado Pago,38050.00,Pagada,
+PED-11354,2026-10-18 13:51,"Álvarez, Agustina",Mercado Pago,51100.00,Pagada,
+PED-11355,2026-10-18 13:56,"Romero, Joaquín",Tarjeta (Payway),82250.00,Cancelada,170753
+PED-11356,2026-10-18 14:07,"Cabrera, Julieta",Mercado Pago,23650.00,Pagada,
+PED-11357,2026-10-18 14:16,"Díaz, Valentina",Transferencia,30400.00,Pagada,
+PED-11358,2026-10-18 14:34,"Fernández, Lucía",Tarjeta (Payway),48750.00,Pagada,635523
+PED-11359,2026-10-18 14:54,"Herrera, Paula",Tarjeta (Payway),240000.00,Pagada,541690
+PED-11360,2026-10-18 14:58,"Ortiz, Ignacio",Tarjeta (Payway),32950.00,Pagada,
+PED-11361,2026-10-18 15:05,"Juárez, Matías",Mercado Pago,29500.00,Pagada,
+PED-11362,2026-10-18 15:11,"Benítez, Florencia",Mercado Pago,122550.00,Pagada,
+PED-11363,2026-10-18 15:22,"Sosa, Facundo",Mercado Pago,82650.00,Pagada,
+PED-11364,2026-10-18 15:38,"Flores, Florencia",Mercado Pago,65000.00,Pagada,
+PED-11365,2026-10-18 15:50,"Benítez, Micaela",Mercado Pago,45300.00,Pagada,
+PED-11366,2026-10-18 15:58,"Ramírez, Martina",Mercado Pago,49800.00,Pagada,
+PED-11367,2026-10-18 16:00,"Díaz, Paula",Transferencia,67750.00,Pagada,
+PED-11368,2026-10-18 16:13,"Acosta, Mateo",Mercado Pago,62050.00,Pagada,
+PED-11369,2026-10-18 16:32,"Gómez, Mateo",Mercado Pago,45300.00,Pagada,
+PED-11370,2026-10-18 16:35,"Sosa, Matías",Mercado Pago,105650.00,Pagada,
+PED-11371,2026-10-18 16:39,"Martínez, Martina",Mercado Pago,113450.00,Pagada,
+PED-11372,2026-10-18 16:45,"Acosta, Sofía",Tarjeta (Payway),55950.00,Pagada,168371
+PED-11373,2026-10-18 16:45,"Silva, Ignacio",Mercado Pago,82800.00,Pagada,
+PED-11374,2026-10-18 17:07,"Silva, Lautaro",Mercado Pago,92400.00,Pagada,
+PED-11375,2026-10-18 17:15,"Núñez, Joaquín",Transferencia,80150.00,Pagada,
+PED-11376,2026-10-18 17:20,"Suárez, Ignacio",Mercado Pago,65550.00,Pagada,
+PED-11377,2026-10-18 17:20,"Flores, Tomás",Transferencia,64000.00,Pagada,
+PED-11378,2026-10-18 17:37,"Núñez, Camila",Tarjeta (Payway),45850.00,Pagada,009148
+PED-11379,2026-10-18 17:48,"Torres, Micaela",Mercado Pago,73700.00,Pagada,
+PED-11380,2026-10-18 18:03,"Silva, Valentina",Mercado Pago,40150.00,Pagada,
+PED-11381,2026-10-18 18:07,"Álvarez, Florencia",Transferencia,36200.00,Pagada,
+PED-11382,2026-10-18 18:14,"Pérez, Florencia",Mercado Pago,39850.00,Pagada,
+PED-11383,2026-10-18 18:15,"Pérez, Valentina",Tarjeta (Payway),34100.00,Pagada,322129
+PED-11384,2026-10-18 18:16,"Molina, Mateo",Mercado Pago,119350.00,Pagada,
+PED-11385,2026-10-18 18:20,"Álvarez, Matías",Mercado Pago,30400.00,Pagada,
+PED-11386,2026-10-18 18:29,"Silva, Matías",Mercado Pago,29350.00,Pagada,
+PED-11387,2026-10-18 18:33,"Suárez, Santiago",Mercado Pago,81600.00,Pagada,
+PED-11388,2026-10-18 18:46,"Acosta, Facundo",Tarjeta (Payway),127550.00,Pagada,465649
+PED-11389,2026-10-18 19:19,"Medina, Martina",Transferencia,57400.00,Pagada,
+PED-11390,2026-10-18 19:38,"Álvarez, Matías",Tarjeta (Payway),54000.00,Pagada,755202
+PED-11391,2026-10-18 20:03,"Acosta, Nicolás",Mercado Pago,57050.00,Pagada,
+PED-11392,2026-10-18 20:24,"Acosta, Lautaro",Mercado Pago,45200.00,Pagada,
+PED-11393,2026-10-18 20:30,"Ruiz, Camila",Transferencia,35850.00,Pagada,
+PED-11394,2026-10-18 20:44,"Molina, Santiago",Mercado Pago,86800.00,Pagada,
+PED-11395,2026-10-18 22:13,"Pérez, Lautaro",Mercado Pago,23850.00,Pagada,
+PED-11396,2026-10-18 22:29,"Torres, Florencia",Mercado Pago,33350.00,Cancelada,
+PED-11397,2026-10-18 22:31,"Ruiz, Mateo",Mercado Pago,154950.00,Pagada,
+PED-11398,2026-10-18 22:38,"Fernández, Micaela",Mercado Pago,64200.00,Pagada,
+PED-11399,2026-10-18 22:46,"Fernández, Julieta",Tarjeta (Payway),112500.00,Pagada,066652
+PED-11400,2026-10-18 22:46,"Juárez, Camila",Tarjeta (Payway),42300.00,Pagada,218666
+PED-11401,2026-10-18 22:55,"Fernández, Julieta",Mercado Pago,69300.00,Pagada,
+PED-11402,2026-10-18 23:03,"Castro, Lautaro",Tarjeta (Payway),118650.00,Pagada,213791
+PED-11403,2026-10-18 23:13,"Fernández, Ignacio",Tarjeta (Payway),56100.00,Pagada,369954
+PED-11404,2026-10-18 23:16,"Molina, Agustina",Tarjeta (Payway),186050.00,Pagada,346757
+PED-11405,2026-10-19 08:04,"Martínez, Tomás",Mercado Pago,44400.00,Pagada,
+PED-11406,2026-10-19 09:13,"Juárez, Facundo",Mercado Pago,18000.00,Pagada,
+PED-11407,2026-10-19 09:13,"Ruiz, Ignacio",Mercado Pago,126250.00,Pagada,
+PED-11408,2026-10-19 09:22,"Herrera, Florencia",Mercado Pago,115100.00,Pagada,
+PED-11409,2026-10-19 09:36,"González, Julieta",Tarjeta (Payway),47850.00,Pagada,580841
+PED-11410,2026-10-19 09:51,"Rodríguez, Micaela",Tarjeta (Payway),39600.00,Pagada,
+PED-11411,2026-10-19 09:59,"Medina, Mateo",Mercado Pago,64750.00,Pagada,
+PED-11412,2026-10-19 10:05,"Giménez, Franco",Mercado Pago,27800.00,Pagada,
+PED-11413,2026-10-19 10:07,"Gómez, Valentina",Mercado Pago,90550.00,Pagada,
+PED-11414,2026-10-19 10:11,"Acosta, Lucía",Tarjeta (Payway),53300.00,Pagada,029289
+PED-11415,2026-10-19 10:21,"Núñez, Nicolás",Tarjeta (Payway),113600.00,Pagada,
+PED-11416,2026-10-19 10:30,"López, Florencia",Tarjeta (Payway),23150.00,Pagada,323053
+PED-11417,2026-10-19 10:40,"Silva, Micaela",Mercado Pago,125250.00,Pagada,
+PED-11418,2026-10-19 10:58,"Ramírez, Nicolás",Mercado Pago,115750.00,Pagada,
+PED-11419,2026-10-19 11:06,"Silva, Matías",Tarjeta (Payway),122100.00,Pagada,785900
+PED-11420,2026-10-19 11:13,"Juárez, Joaquín",Mercado Pago,23600.00,Pagada,
+PED-11421,2026-10-19 11:24,"Silva, Franco",Tarjeta (Payway),62650.00,Pagada,027874
+PED-11422,2026-10-19 11:30,"Luna, Sofía",Tarjeta (Payway),49100.00,Pagada,850959
+PED-11423,2026-10-19 11:42,"Álvarez, Facundo",Mercado Pago,80350.00,Pagada,
+PED-11424,2026-10-19 11:46,"Ramírez, Micaela",Tarjeta (Payway),77300.00,Pagada,649472
+PED-11425,2026-10-19 11:48,"Martínez, Sofía",Tarjeta (Payway),60550.00,Pagada,351899
+PED-11426,2026-10-19 12:15,"Aguirre, Agustina",Tarjeta (Payway),142700.00,Pagada,890408
+PED-11427,2026-10-19 12:23,"Luna, Lucía",Mercado Pago,66100.00,Pagada,
+PED-11428,2026-10-19 12:44,"Sosa, Santiago",Mercado Pago,59400.00,Pagada,
+PED-11429,2026-10-19 13:01,"Romero, Lucía",Transferencia,143000.00,Pagada,
+PED-11430,2026-10-19 13:05,"Herrera, Mateo",Mercado Pago,70450.00,Pagada,
+PED-11431,2026-10-19 13:16,"Torres, Lautaro",Mercado Pago,65950.00,Pagada,
+PED-11432,2026-10-19 13:37,"Castro, Paula",Mercado Pago,79800.00,Pagada,
+PED-11433,2026-10-19 14:05,"Pérez, Camila",Tarjeta (Payway),82950.00,Pagada,490008
+PED-11434,2026-10-19 14:10,"Sosa, Matías",Transferencia,47400.00,Pagada,
+PED-11435,2026-10-19 14:30,"Juárez, Julieta",Mercado Pago,80200.00,Pagada,
+PED-11436,2026-10-19 14:42,"Sosa, Julieta",Mercado Pago,219100.00,Pagada,
+PED-11437,2026-10-19 14:48,"Benítez, Martina",Transferencia,151650.00,Pagada,
+PED-11438,2026-10-19 14:52,"Giménez, Paula",Mercado Pago,90500.00,Pagada,
+PED-11439,2026-10-19 14:59,"López, Joaquín",Tarjeta (Payway),69450.00,Pagada,357126
+PED-11440,2026-10-19 15:09,"Castro, Tomás",Mercado Pago,69150.00,Pagada,
+PED-11441,2026-10-19 15:15,"Juárez, Agustina",Mercado Pago,61850.00,Pagada,
+PED-11442,2026-10-19 15:41,"Martínez, Valentina",Mercado Pago,38400.00,Pagada,
+PED-11443,2026-10-19 15:47,"Pérez, Tomás",Mercado Pago,137150.00,Pagada,
+PED-11444,2026-10-19 15:54,"González, Lucía",Mercado Pago,34750.00,Pagada,
+PED-11445,2026-10-19 16:11,"Gómez, Martina",Transferencia,36500.00,Pagada,
+PED-11446,2026-10-19 16:45,"Acosta, Camila",Tarjeta (Payway),30200.00,Pagada,568192
+PED-11447,2026-10-19 16:50,"López, Camila",Tarjeta (Payway),95400.00,Pagada,204363
+PED-11448,2026-10-19 16:59,"Rodríguez, Nicolás",Mercado Pago,110900.00,Cancelada,
+PED-11449,2026-10-19 17:07,"Aguirre, Florencia",Mercado Pago,59900.00,Pagada,
+PED-11450,2026-10-19 17:08,"Rodríguez, Paula",Mercado Pago,34700.00,Pagada,
+PED-11451,2026-10-19 17:18,"Flores, Mateo",Tarjeta (Payway),42500.00,Pagada,140846
+PED-11452,2026-10-19 17:40,"Silva, Franco",Mercado Pago,97000.00,Pagada,
+PED-11453,2026-10-19 17:50,"Fernández, Micaela",Tarjeta (Payway),60500.00,Pagada,205134
+PED-11454,2026-10-19 18:10,"Herrera, Nicolás",Mercado Pago,49700.00,Pagada,
+PED-11455,2026-10-19 18:28,"Suárez, Valentina",Transferencia,48700.00,Pagada,
+PED-11456,2026-10-19 19:00,"Romero, Franco",Transferencia,20900.00,Pagada,
+PED-11457,2026-10-19 19:11,"Álvarez, Sofía",Mercado Pago,36850.00,Pagada,
+PED-11458,2026-10-19 19:38,"Ortiz, Martina",Transferencia,39200.00,Pagada,
+PED-11459,2026-10-19 19:56,"Aguirre, Paula",Mercado Pago,73550.00,Pagada,
+PED-11460,2026-10-19 20:02,"González, Camila",Mercado Pago,64950.00,Pagada,
+PED-11461,2026-10-19 20:07,"Silva, Ignacio",Mercado Pago,115100.00,Pagada,
+PED-11462,2026-10-19 20:17,"Núñez, Nicolás",Mercado Pago,79750.00,Pagada,
+PED-11463,2026-10-19 20:22,"Núñez, Facundo",Mercado Pago,76250.00,Pagada,
+PED-11464,2026-10-19 21:02,"Martínez, Florencia",Mercado Pago,76550.00,Pagada,
+PED-11465,2026-10-19 21:05,"Pérez, Matías",Mercado Pago,34250.00,Pagada,
+PED-11466,2026-10-19 21:19,"López, Joaquín",Mercado Pago,118650.00,Pagada,
+PED-11467,2026-10-19 21:45,"Cabrera, Ignacio",Tarjeta (Payway),55300.00,Pagada,806993
+PED-11468,2026-10-19 21:47,"López, Santiago",Tarjeta (Payway),64250.00,Pagada,375402
+PED-11469,2026-10-19 21:49,"Fernández, Julieta",Mercado Pago,33450.00,Pagada,
+PED-11470,2026-10-19 21:50,"Pérez, Florencia",Transferencia,55900.00,Pagada,
+PED-11471,2026-10-19 21:53,"Suárez, Mateo",Tarjeta (Payway),118600.00,Pagada,767712
+PED-11472,2026-10-19 22:26,"Pérez, Ignacio",Tarjeta (Payway),59750.00,Pagada,596356
+PED-11473,2026-10-19 22:26,"Silva, Tomás",Tarjeta (Payway),78150.00,Pagada,558050
+PED-11474,2026-10-19 23:13,"Ortiz, Tomás",Mercado Pago,240000.00,Pagada,
+PED-11475,2026-10-19 23:15,"Herrera, Paula",Transferencia,50550.00,Pagada,
+PED-11476,2026-10-19 23:40,"Acosta, Sofía",Transferencia,51000.00,Pagada,
+PED-11477,2026-10-19 23:44,"Díaz, Facundo",Mercado Pago,56550.00,Pagada,
+PED-11478,2026-10-20 08:14,"Flores, Lucía",Tarjeta (Payway),22850.00,Pagada,786501
+PED-11479,2026-10-20 08:29,"Romero, Martina",Mercado Pago,60800.00,Pagada,
+PED-11480,2026-10-20 08:29,"Romero, Tomás",Mercado Pago,62900.00,Pagada,
+PED-11481,2026-10-20 08:49,"Castro, Valentina",Mercado Pago,67050.00,Pagada,
+PED-11482,2026-10-20 09:01,"Giménez, Nicolás",Tarjeta (Payway),46950.00,Pagada,537641
+PED-11483,2026-10-20 09:12,"Álvarez, Tomás",Transferencia,89350.00,Pagada,
+PED-11484,2026-10-20 09:30,"Silva, Joaquín",Tarjeta (Payway),46300.00,Pagada,157624
+PED-11485,2026-10-20 09:31,"Sosa, Mateo",Transferencia,87750.00,Pagada,
+PED-11486,2026-10-20 09:38,"Suárez, Paula",Mercado Pago,76500.00,Pagada,
+PED-11487,2026-10-20 09:38,"González, Paula",Mercado Pago,72300.00,Pagada,
+PED-11488,2026-10-20 09:40,"Suárez, Agustina",Tarjeta (Payway),28450.00,Pagada,087906
+PED-11489,2026-10-20 09:54,"Benítez, Micaela",Tarjeta (Payway),111450.00,Pagada,442033
+PED-11490,2026-10-20 09:59,"Aguirre, Florencia",Mercado Pago,69900.00,Pagada,
+PED-11491,2026-10-20 10:09,"Torres, Sofía",Mercado Pago,76300.00,Pagada,
+PED-11492,2026-10-20 10:14,"Castro, Franco",Tarjeta (Payway),91750.00,Pagada,351273
+PED-11493,2026-10-20 10:21,"Pérez, Joaquín",Tarjeta (Payway),74400.00,Pagada,245022
+PED-11494,2026-10-20 10:23,"Medina, Mateo",Tarjeta (Payway),52950.00,Pagada,075363
+PED-11495,2026-10-20 10:24,"Flores, Martina",Tarjeta (Payway),28700.00,Pagada,650277
+PED-11496,2026-10-20 10:33,"González, Lucía",Mercado Pago,64950.00,Pagada,
+PED-11497,2026-10-20 10:38,"Benítez, Franco",Tarjeta (Payway),151100.00,Pagada,607122
+PED-11498,2026-10-20 10:54,"Acosta, Ignacio",Mercado Pago,47000.00,Pagada,
+PED-11499,2026-10-20 10:54,"Pérez, Tomás",Tarjeta (Payway),56000.00,Pagada,499162
+PED-11500,2026-10-20 11:01,"Romero, Florencia",Mercado Pago,84350.00,Pagada,
+PED-11501,2026-10-20 11:08,"Núñez, Martina",Mercado Pago,171700.00,Pagada,
+PED-11502,2026-10-20 11:17,"Silva, Lucía",Transferencia,100450.00,Pagada,
+PED-11503,2026-10-20 11:21,"Herrera, Agustina",Mercado Pago,195500.00,Pagada,
+PED-11504,2026-10-20 11:23,"Díaz, Micaela",Tarjeta (Payway),44950.00,Pagada,639338
+PED-11505,2026-10-20 11:26,"Luna, Agustina",Mercado Pago,126900.00,Pagada,
+PED-11506,2026-10-20 12:12,"Díaz, Matías",Transferencia,240000.00,Pagada,
+PED-11507,2026-10-20 12:36,"Núñez, Joaquín",Mercado Pago,50750.00,Pagada,
+PED-11508,2026-10-20 12:45,"Ortiz, Joaquín",Mercado Pago,30450.00,Cancelada,
+PED-11509,2026-10-20 13:03,"Díaz, Mateo",Mercado Pago,51050.00,Pagada,
+PED-11510,2026-10-20 13:12,"Suárez, Camila",Mercado Pago,29550.00,Pagada,
+PED-11511,2026-10-20 13:34,"Sosa, Matías",Mercado Pago,105650.00,Pagada,
+PED-11512,2026-10-20 14:01,"Martínez, Tomás",Mercado Pago,60850.00,Pagada,
+PED-11513,2026-10-20 14:35,"Luna, Franco",Tarjeta (Payway),44300.00,Pagada,628144
+PED-11514,2026-10-20 14:47,"Acosta, Florencia",Tarjeta (Payway),49200.00,Pagada,129974
+PED-11515,2026-10-20 14:50,"Acosta, Camila",Tarjeta (Payway),28600.00,Pagada,543184
+PED-11516,2026-10-20 14:58,"Ruiz, Paula",Tarjeta (Payway),43450.00,Pagada,424920
+PED-11517,2026-10-20 15:03,"Núñez, Nicolás",Transferencia,151450.00,Pagada,
+PED-11518,2026-10-20 15:06,"Ortiz, Joaquín",Mercado Pago,28100.00,Pagada,
+PED-11519,2026-10-20 15:21,"Luna, Florencia",Mercado Pago,73650.00,Pagada,
+PED-11520,2026-10-20 16:10,"Martínez, Facundo",Mercado Pago,92550.00,Pagada,
+PED-11521,2026-10-20 16:20,"Aguirre, Franco",Mercado Pago,30000.00,Pagada,
+PED-11522,2026-10-20 17:14,"González, Franco",Mercado Pago,29850.00,Pagada,
+PED-11523,2026-10-20 17:26,"Aguirre, Franco",Mercado Pago,31000.00,Pagada,
+PED-11524,2026-10-20 17:35,"Pérez, Valentina",Mercado Pago,23300.00,Pagada,
+PED-11525,2026-10-20 18:01,"Sosa, Agustina",Mercado Pago,94950.00,Pagada,
+PED-11526,2026-10-20 18:20,"Rodríguez, Joaquín",Tarjeta (Payway),27400.00,Pagada,075221
+PED-11527,2026-10-20 18:20,"Torres, Agustina",Transferencia,109850.00,Pagada,
+PED-11528,2026-10-20 18:21,"Rodríguez, Mateo",Mercado Pago,132750.00,Pagada,
+PED-11529,2026-10-20 18:24,"Juárez, Camila",Mercado Pago,90750.00,Pagada,
+PED-11530,2026-10-20 18:42,"Ruiz, Tomás",Mercado Pago,136650.00,Pagada,
+PED-11531,2026-10-20 18:43,"Castro, Florencia",Tarjeta (Payway),82300.00,Pagada,347220
+PED-11532,2026-10-20 18:53,"Molina, Ignacio",Tarjeta (Payway),23850.00,Pagada,065294
+PED-11533,2026-10-20 20:05,"Silva, Nicolás",Mercado Pago,58750.00,Pagada,
+PED-11534,2026-10-20 20:09,"Benítez, Mateo",Tarjeta (Payway),31400.00,Pagada,314811
+PED-11535,2026-10-20 20:18,"Acosta, Ignacio",Transferencia,18000.00,Pagada,
+PED-11536,2026-10-20 20:29,"Castro, Agustina",Tarjeta (Payway),89350.00,Pagada,162785
+PED-11537,2026-10-20 20:33,"López, Lucía",Mercado Pago,29750.00,Pagada,
+PED-11538,2026-10-20 20:38,"Molina, Matías",Mercado Pago,54550.00,Pagada,
+PED-11539,2026-10-20 20:41,"Herrera, Tomás",Mercado Pago,65700.00,Pagada,
+PED-11540,2026-10-20 20:54,"Pérez, Camila",Tarjeta (Payway),58500.00,Pagada,941798
+PED-11541,2026-10-20 20:56,"Sosa, Santiago",Mercado Pago,107850.00,Pagada,
+PED-11542,2026-10-20 21:17,"Aguirre, Ignacio",Mercado Pago,48750.00,Pagada,
+PED-11543,2026-10-20 21:21,"Silva, Paula",Transferencia,127300.00,Pagada,
+PED-11544,2026-10-20 21:53,"Benítez, Facundo",Tarjeta (Payway),51100.00,Pagada,126710
+PED-11545,2026-10-20 21:55,"Pérez, Mateo",Tarjeta (Payway),47900.00,Pagada,851914
+PED-11546,2026-10-20 22:07,"Martínez, Paula",Transferencia,62200.00,Cancelada,
+PED-11547,2026-10-20 22:19,"Fernández, Camila",Mercado Pago,65500.00,Pagada,
+PED-11548,2026-10-20 22:26,"Sosa, Micaela",Mercado Pago,23400.00,Pagada,
+PED-11549,2026-10-20 22:33,"Acosta, Agustina",Mercado Pago,36100.00,Pagada,
+PED-11550,2026-10-20 22:35,"Herrera, Paula",Mercado Pago,58300.00,Pagada,
+PED-11551,2026-10-20 22:54,"Romero, Mateo",Tarjeta (Payway),113450.00,Pagada,221511
+PED-11552,2026-10-20 23:23,"Castro, Sofía",Mercado Pago,71700.00,Pagada,
+PED-11553,2026-10-20 23:32,"Castro, Paula",Mercado Pago,22750.00,Pagada,
+PED-11554,2026-10-20 23:35,"Silva, Nicolás",Tarjeta (Payway),61450.00,Pagada,059049
+PED-11555,2026-10-21 08:21,"Romero, Valentina",Mercado Pago,55600.00,Pagada,
+PED-11556,2026-10-21 08:22,"Luna, Mateo",Mercado Pago,74900.00,Pagada,
+PED-11557,2026-10-21 08:28,"Fernández, Agustina",Tarjeta (Payway),105150.00,Pagada,403917
+PED-11558,2026-10-21 08:50,"Ramírez, Franco",Mercado Pago,43800.00,Pagada,
+PED-11559,2026-10-21 08:51,"Cabrera, Franco",Tarjeta (Payway),91150.00,Pagada,733165
+PED-11560,2026-10-21 09:24,"Pérez, Valentina",Transferencia,45600.00,Pagada,
+PED-11561,2026-10-21 10:13,"Medina, Paula",Mercado Pago,38050.00,Pagada,
+PED-11562,2026-10-21 10:14,"Aguirre, Matías",Transferencia,36450.00,Pagada,
+PED-11563,2026-10-21 10:30,"Álvarez, Sofía",Tarjeta (Payway),74900.00,Pagada,840982
+PED-11564,2026-10-21 10:35,"Aguirre, Martina",Tarjeta (Payway),35750.00,Pagada,079375
+PED-11565,2026-10-21 10:46,"Medina, Matías",Mercado Pago,41700.00,Pagada,
+PED-11566,2026-10-21 10:53,"Rodríguez, Nicolás",Mercado Pago,94650.00,Pagada,
+PED-11567,2026-10-21 10:57,"Pérez, Lucía",Tarjeta (Payway),28850.00,Pagada,925069
+PED-11568,2026-10-21 11:13,"Suárez, Sofía",Mercado Pago,40200.00,Pagada,
+PED-11569,2026-10-21 11:14,"Ruiz, Micaela",Mercado Pago,44400.00,Pagada,
+PED-11570,2026-10-21 11:28,"Ramírez, Julieta",Mercado Pago,52100.00,Pagada,
+PED-11571,2026-10-21 11:33,"Álvarez, Florencia",Mercado Pago,19650.00,Pagada,
+PED-11572,2026-10-21 11:37,"González, Franco",Mercado Pago,29150.00,Pagada,
+PED-11573,2026-10-21 11:52,"Romero, Nicolás",Transferencia,54600.00,Pagada,
+PED-11574,2026-10-21 11:55,"Flores, Facundo",Tarjeta (Payway),81700.00,Pagada,
+PED-11575,2026-10-21 12:52,"Aguirre, Paula",Mercado Pago,18000.00,Pagada,
+PED-11576,2026-10-21 12:52,"Herrera, Julieta",Tarjeta (Payway),27700.00,Pagada,479114
+PED-11577,2026-10-21 13:12,"Molina, Micaela",Mercado Pago,44250.00,Cancelada,
+PED-11578,2026-10-21 13:39,"Luna, Facundo",Tarjeta (Payway),30700.00,Pagada,
+PED-11579,2026-10-21 13:42,"Fernández, Agustina",Tarjeta (Payway),68000.00,Pagada,769523
+PED-11580,2026-10-21 13:50,"Suárez, Lautaro",Mercado Pago,37750.00,Pagada,
+PED-11581,2026-10-21 13:51,"Silva, Lucía",Tarjeta (Payway),87950.00,Pagada,348886
+PED-11582,2026-10-21 13:58,"López, Matías",Mercado Pago,43450.00,Cancelada,
+PED-11583,2026-10-21 14:00,"Rodríguez, Florencia",Tarjeta (Payway),77600.00,Pagada,890259
+PED-11584,2026-10-21 14:08,"Romero, Nicolás",Tarjeta (Payway),46650.00,Pagada,139194
+PED-11585,2026-10-21 14:12,"Medina, Camila",Tarjeta (Payway),62400.00,Pagada,481354
+PED-11586,2026-10-21 14:14,"Álvarez, Sofía",Tarjeta (Payway),138150.00,Pagada,997297
+PED-11587,2026-10-21 14:50,"Núñez, Paula",Mercado Pago,134600.00,Pagada,
+PED-11588,2026-10-21 14:51,"Fernández, Paula",Tarjeta (Payway),75350.00,Pagada,308604
+PED-11589,2026-10-21 15:01,"Álvarez, Sofía",Tarjeta (Payway),112700.00,Pagada,141095
+PED-11590,2026-10-21 15:04,"Luna, Tomás",Tarjeta (Payway),72300.00,Pagada,059692
+PED-11591,2026-10-21 15:07,"López, Santiago",Mercado Pago,49700.00,Pagada,
+PED-11592,2026-10-21 15:11,"Luna, Valentina",Tarjeta (Payway),54300.00,Pagada,307544
+PED-11593,2026-10-21 15:14,"González, Paula",Tarjeta (Payway),30600.00,Pagada,210939
+PED-11594,2026-10-21 15:45,"Fernández, Julieta",Tarjeta (Payway),22150.00,Pagada,751177
+PED-11595,2026-10-21 16:18,"Ruiz, Sofía",Tarjeta (Payway),57450.00,Pagada,371387
+PED-11596,2026-10-21 16:19,"Romero, Micaela",Tarjeta (Payway),47100.00,Pagada,987024
+PED-11597,2026-10-21 16:22,"Cabrera, Tomás",Mercado Pago,188850.00,Pagada,
+PED-11598,2026-10-21 16:22,"Gómez, Agustina",Mercado Pago,37100.00,Pagada,
+PED-11599,2026-10-21 16:36,"Álvarez, Nicolás",Mercado Pago,109800.00,Pagada,
+PED-11600,2026-10-21 16:42,"Herrera, Martina",Tarjeta (Payway),52000.00,Pagada,397961
+PED-11601,2026-10-21 16:45,"Fernández, Paula",Mercado Pago,240000.00,Pagada,
+PED-11602,2026-10-21 16:52,"Acosta, Florencia",Mercado Pago,37800.00,Pagada,
+PED-11603,2026-10-21 17:09,"González, Matías",Mercado Pago,40950.00,Pagada,
+PED-11604,2026-10-21 17:13,"Martínez, Agustina",Mercado Pago,94000.00,Pagada,
+PED-11605,2026-10-21 17:36,"Rodríguez, Tomás",Tarjeta (Payway),87050.00,Pagada,
+PED-11606,2026-10-21 17:49,"Medina, Micaela",Tarjeta (Payway),70600.00,Pagada,477145
+PED-11607,2026-10-21 17:51,"Castro, Nicolás",Tarjeta (Payway),155600.00,Pagada,627974
+PED-11608,2026-10-21 18:11,"Núñez, Joaquín",Mercado Pago,67800.00,Pagada,
+PED-11609,2026-10-21 18:20,"Gómez, Joaquín",Mercado Pago,140450.00,Pagada,
+PED-11610,2026-10-21 18:24,"Ramírez, Camila",Mercado Pago,32050.00,Pagada,
+PED-11611,2026-10-21 18:27,"Silva, Micaela",Mercado Pago,42000.00,Pagada,
+PED-11612,2026-10-21 18:52,"Herrera, Paula",Mercado Pago,149850.00,Pagada,
+PED-11613,2026-10-21 19:19,"Flores, Camila",Transferencia,74850.00,Pagada,
+PED-11614,2026-10-21 19:36,"Pérez, Mateo",Tarjeta (Payway),18800.00,Pagada,003977
+PED-11615,2026-10-21 19:51,"Luna, Valentina",Mercado Pago,187000.00,Pagada,
+PED-11616,2026-10-21 20:02,"Pérez, Florencia",Mercado Pago,80650.00,Pagada,
+PED-11617,2026-10-21 20:13,"Sosa, Matías",Tarjeta (Payway),63450.00,Pagada,907687
+PED-11618,2026-10-21 20:23,"Fernández, Lucía",Tarjeta (Payway),129100.00,Pagada,250726
+PED-11619,2026-10-21 20:29,"Ruiz, Franco",Tarjeta (Payway),51300.00,Pagada,976096
+PED-11620,2026-10-21 21:03,"Sosa, Sofía",Mercado Pago,142450.00,Pagada,
+PED-11621,2026-10-21 21:04,"Giménez, Micaela",Transferencia,230650.00,Pagada,
+PED-11622,2026-10-21 21:08,"Luna, Valentina",Mercado Pago,81500.00,Pagada,
+PED-11623,2026-10-21 21:09,"González, Santiago",Mercado Pago,152200.00,Pagada,
+PED-11624,2026-10-21 21:30,"Suárez, Joaquín",Mercado Pago,26800.00,Pagada,
+PED-11625,2026-10-21 21:57,"Silva, Martina",Transferencia,43400.00,Pagada,
+PED-11626,2026-10-21 22:16,"Medina, Agustina",Mercado Pago,33000.00,Cancelada,
+PED-11627,2026-10-21 22:27,"Rodríguez, Mateo",Mercado Pago,76200.00,Pagada,
+PED-11628,2026-10-21 22:52,"Ruiz, Nicolás",Transferencia,50550.00,Pagada,
+PED-11629,2026-10-21 23:08,"López, Joaquín",Tarjeta (Payway),50450.00,Pagada,802774
+PED-11630,2026-10-21 23:11,"López, Martina",Tarjeta (Payway),63200.00,Pagada,645975
+PED-11631,2026-10-21 23:35,"Sosa, Matías",Tarjeta (Payway),57150.00,Pagada,884934
+PED-11632,2026-10-21 23:37,"Silva, Camila",Mercado Pago,51600.00,Pagada,
+PED-11633,2026-10-21 23:55,"Cabrera, Lucía",Mercado Pago,92100.00,Pagada,
+PED-11634,2026-10-22 08:16,"Álvarez, Lucía",Mercado Pago,81950.00,Cancelada,
+PED-11635,2026-10-22 09:02,"Medina, Joaquín",Transferencia,96450.00,Pagada,
+PED-11636,2026-10-22 09:02,"Romero, Paula",Mercado Pago,63500.00,Pagada,
+PED-11637,2026-10-22 09:37,"Ortiz, Joaquín",Mercado Pago,84700.00,Pagada,
+PED-11638,2026-10-22 09:44,"Pérez, Florencia",Tarjeta (Payway),76650.00,Pagada,062658
+PED-11639,2026-10-22 09:56,"Giménez, Camila",Tarjeta (Payway),240000.00,Pagada,085735
+PED-11640,2026-10-22 10:04,"Álvarez, Paula",Mercado Pago,35650.00,Pagada,
+PED-11641,2026-10-22 10:57,"Gómez, Nicolás",Mercado Pago,29300.00,Pagada,
+PED-11642,2026-10-22 11:28,"Ruiz, Sofía",Transferencia,92200.00,Pagada,
+PED-11643,2026-10-22 11:31,"Fernández, Nicolás",Mercado Pago,89150.00,Pagada,
+PED-11644,2026-10-22 11:34,"Gómez, Florencia",Transferencia,52350.00,Pagada,
+PED-11645,2026-10-22 11:34,"Herrera, Facundo",Mercado Pago,24750.00,Pagada,
+PED-11646,2026-10-22 11:42,"Luna, Martina",Tarjeta (Payway),186750.00,Pagada,829500
+PED-11647,2026-10-22 11:51,"Benítez, Santiago",Mercado Pago,18250.00,Pagada,
+PED-11648,2026-10-22 11:55,"Silva, Matías",Mercado Pago,25800.00,Pagada,
+PED-11649,2026-10-22 12:07,"Castro, Facundo",Mercado Pago,49600.00,Pagada,
+PED-11650,2026-10-22 12:09,"Acosta, Nicolás",Transferencia,128550.00,Pagada,
+PED-11651,2026-10-22 12:10,"Fernández, Mateo",Mercado Pago,120700.00,Pagada,
+PED-11652,2026-10-22 12:26,"Fernández, Tomás",Mercado Pago,37200.00,Pagada,
+PED-11653,2026-10-22 12:43,"González, Lucía",Mercado Pago,35200.00,Pagada,
+PED-11654,2026-10-22 13:10,"Ortiz, Lucía",Tarjeta (Payway),90950.00,Pagada,
+PED-11655,2026-10-22 13:24,"Benítez, Lautaro",Mercado Pago,22450.00,Pagada,
+PED-11656,2026-10-22 13:26,"Herrera, Matías",Mercado Pago,35450.00,Pagada,
+PED-11657,2026-10-22 13:33,"Ortiz, Valentina",Mercado Pago,27750.00,Pagada,
+PED-11658,2026-10-22 13:33,"Aguirre, Ignacio",Tarjeta (Payway),105650.00,Pagada,743338
+PED-11659,2026-10-22 13:45,"Herrera, Tomás",Mercado Pago,112050.00,Pagada,
+PED-11660,2026-10-22 13:51,"Ramírez, Joaquín",Mercado Pago,106700.00,Pagada,
+PED-11661,2026-10-22 13:57,"Martínez, Julieta",Mercado Pago,49800.00,Pagada,
+PED-11662,2026-10-22 14:24,"Flores, Franco",Mercado Pago,24300.00,Pagada,
+PED-11663,2026-10-22 15:16,"Luna, Lucía",Mercado Pago,110850.00,Pagada,
+PED-11664,2026-10-22 15:31,"Díaz, Martina",Mercado Pago,52750.00,Pagada,
+PED-11665,2026-10-22 15:49,"Medina, Sofía",Mercado Pago,79800.00,Pagada,
+PED-11666,2026-10-22 15:59,"Romero, Lautaro",Mercado Pago,43800.00,Pagada,
+PED-11667,2026-10-22 16:00,"Martínez, Camila",Mercado Pago,39300.00,Pagada,
+PED-11668,2026-10-22 16:20,"Martínez, Lautaro",Mercado Pago,62150.00,Pagada,
+PED-11669,2026-10-22 16:28,"Silva, Ignacio",Mercado Pago,70000.00,Pagada,
+PED-11670,2026-10-22 16:32,"Romero, Martina",Mercado Pago,36000.00,Pagada,
+PED-11671,2026-10-22 16:32,"Núñez, Lautaro",Mercado Pago,69800.00,Pagada,
+PED-11672,2026-10-22 16:47,"Molina, Martina",Mercado Pago,37750.00,Pagada,
+PED-11673,2026-10-22 16:51,"Suárez, Franco",Tarjeta (Payway),30500.00,Pagada,262753
+PED-11674,2026-10-22 17:32,"Ramírez, Franco",Mercado Pago,96350.00,Pagada,
+PED-11675,2026-10-22 17:34,"Álvarez, Camila",Tarjeta (Payway),59850.00,Pagada,487232
+PED-11676,2026-10-22 17:36,"Herrera, Sofía",Mercado Pago,63300.00,Pagada,
+PED-11677,2026-10-22 17:49,"Benítez, Valentina",Transferencia,30450.00,Pagada,
+PED-11678,2026-10-22 18:07,"Ruiz, Sofía",Mercado Pago,90300.00,Pagada,
+PED-11679,2026-10-22 18:14,"Molina, Florencia",Mercado Pago,74700.00,Pagada,
+PED-11680,2026-10-22 18:20,"Molina, Tomás",Mercado Pago,185600.00,Pagada,
+PED-11681,2026-10-22 18:22,"González, Paula",Mercado Pago,67000.00,Pagada,
+PED-11682,2026-10-22 18:40,"Ruiz, Joaquín",Transferencia,39800.00,Pagada,
+PED-11683,2026-10-22 18:44,"Ramírez, Sofía",Transferencia,58050.00,Pagada,
+PED-11684,2026-10-22 18:57,"Silva, Facundo",Mercado Pago,81800.00,Pagada,
+PED-11685,2026-10-22 19:46,"Gómez, Sofía",Mercado Pago,59450.00,Pagada,
+PED-11686,2026-10-22 19:53,"Gómez, Joaquín",Mercado Pago,62900.00,Pagada,
+PED-11687,2026-10-22 20:06,"Cabrera, Julieta",Tarjeta (Payway),32000.00,Pagada,552254
+PED-11688,2026-10-22 20:28,"Torres, Julieta",Mercado Pago,85150.00,Pagada,
+PED-11689,2026-10-22 20:52,"Silva, Nicolás",Tarjeta (Payway),112050.00,Pagada,437568
+PED-11690,2026-10-22 21:04,"Castro, Facundo",Mercado Pago,46000.00,Pagada,
+PED-11691,2026-10-22 21:05,"Benítez, Matías",Mercado Pago,74450.00,Pagada,
+PED-11692,2026-10-22 21:25,"Aguirre, Facundo",Transferencia,31300.00,Pagada,
+PED-11693,2026-10-22 21:35,"Romero, Franco",Mercado Pago,79650.00,Pagada,
+PED-11694,2026-10-22 21:35,"Martínez, Sofía",Tarjeta (Payway),90700.00,Pagada,671324
+PED-11695,2026-10-22 22:12,"Torres, Matías",Mercado Pago,65950.00,Pagada,
+PED-11696,2026-10-22 22:36,"López, Franco",Mercado Pago,21050.00,Pagada,
+PED-11697,2026-10-22 22:42,"Sosa, Nicolás",Transferencia,47300.00,Pagada,
+PED-11698,2026-10-22 22:42,"Giménez, Micaela",Mercado Pago,69550.00,Pagada,
+PED-11699,2026-10-22 23:10,"Flores, Facundo",Tarjeta (Payway),50600.00,Pagada,201684
+PED-11700,2026-10-22 23:17,"Rodríguez, Micaela",Mercado Pago,49900.00,Pagada,
+PED-11701,2026-10-22 23:43,"Ruiz, Micaela",Mercado Pago,48200.00,Pagada,
+PED-11702,2026-10-23 08:10,"Flores, Tomás",Mercado Pago,31300.00,Pagada,
+PED-11703,2026-10-23 08:33,"Medina, Matías",Transferencia,82450.00,Pagada,
+PED-11704,2026-10-23 08:44,"Fernández, Lucía",Transferencia,64450.00,Pagada,
+PED-11705,2026-10-23 08:50,"Martínez, Florencia",Tarjeta (Payway),78950.00,Pagada,154423
+PED-11706,2026-10-23 08:51,"Aguirre, Lautaro",Mercado Pago,118350.00,Pagada,
+PED-11707,2026-10-23 08:52,"Torres, Micaela",Tarjeta (Payway),38950.00,Pagada,593798
+PED-11708,2026-10-23 09:11,"Ramírez, Valentina",Mercado Pago,34500.00,Pagada,
+PED-11709,2026-10-23 09:18,"Silva, Lautaro",Tarjeta (Payway),44350.00,Pagada,334977
+PED-11710,2026-10-23 09:37,"Sosa, Nicolás",Tarjeta (Payway),34900.00,Cancelada,688149
+PED-11711,2026-10-23 09:53,"Herrera, Matías",Mercado Pago,164350.00,Pagada,
+PED-11712,2026-10-23 10:00,"Rodríguez, Lucía",Mercado Pago,87700.00,Pagada,
+PED-11713,2026-10-23 10:13,"Cabrera, Franco",Mercado Pago,61000.00,Pagada,
+PED-11714,2026-10-23 10:17,"Giménez, Martina",Mercado Pago,78300.00,Pagada,
+PED-11715,2026-10-23 10:24,"Rodríguez, Franco",Tarjeta (Payway),83500.00,Pagada,004083
+PED-11716,2026-10-23 10:36,"Medina, Santiago",Tarjeta (Payway),20600.00,Pagada,508241
+PED-11717,2026-10-23 10:50,"Medina, Agustina",Mercado Pago,187850.00,Pagada,
+PED-11718,2026-10-23 11:06,"Juárez, Nicolás",Mercado Pago,126550.00,Pagada,
+PED-11719,2026-10-23 11:07,"Herrera, Lucía",Mercado Pago,79250.00,Pagada,
+PED-11720,2026-10-23 11:09,"Medina, Paula",Tarjeta (Payway),89200.00,Pagada,176995
+PED-11721,2026-10-23 11:13,"Romero, Tomás",Mercado Pago,33150.00,Pagada,
+PED-11722,2026-10-23 11:23,"Ruiz, Martina",Mercado Pago,18000.00,Pagada,
+PED-11723,2026-10-23 11:40,"Díaz, Sofía",Tarjeta (Payway),22050.00,Pagada,670778
+PED-11724,2026-10-23 11:42,"Herrera, Joaquín",Mercado Pago,67900.00,Pagada,
+PED-11725,2026-10-23 12:05,"Torres, Julieta",Mercado Pago,42800.00,Pagada,
+PED-11726,2026-10-23 12:54,"Aguirre, Valentina",Mercado Pago,82800.00,Pagada,
+PED-11727,2026-10-23 13:00,"Aguirre, Franco",Mercado Pago,32150.00,Pagada,
+PED-11728,2026-10-23 13:37,"Luna, Camila",Mercado Pago,107750.00,Pagada,
+PED-11729,2026-10-23 14:00,"Suárez, Tomás",Mercado Pago,94400.00,Pagada,
+PED-11730,2026-10-23 14:03,"Rodríguez, Agustina",Mercado Pago,62050.00,Pagada,
+PED-11731,2026-10-23 14:19,"Flores, Matías",Tarjeta (Payway),66900.00,Pagada,774952
+PED-11732,2026-10-23 15:05,"Ruiz, Ignacio",Tarjeta (Payway),73650.00,Pagada,924941
+PED-11733,2026-10-23 15:52,"Rodríguez, Camila",Mercado Pago,54900.00,Pagada,
+PED-11734,2026-10-23 15:58,"López, Joaquín",Mercado Pago,51650.00,Pagada,
+PED-11735,2026-10-23 16:11,"Sosa, Paula",Mercado Pago,103550.00,Pagada,
+PED-11736,2026-10-23 16:20,"Cabrera, Florencia",Mercado Pago,41750.00,Pagada,
+PED-11737,2026-10-23 17:01,"Torres, Santiago",Tarjeta (Payway),57500.00,Pagada,
+PED-11738,2026-10-23 17:07,"Luna, Facundo",Mercado Pago,65300.00,Pagada,
+PED-11739,2026-10-23 17:22,"Gómez, Sofía",Mercado Pago,21600.00,Pagada,
+PED-11740,2026-10-23 17:25,"Fernández, Franco",Mercado Pago,30650.00,Pagada,
+PED-11741,2026-10-23 17:37,"Medina, Matías",Mercado Pago,108500.00,Pagada,
+PED-11742,2026-10-23 17:42,"Fernández, Sofía",Tarjeta (Payway),40650.00,Pagada,597910
+PED-11743,2026-10-23 17:42,"Benítez, Julieta",Tarjeta (Payway),72350.00,Pagada,897646
+PED-11744,2026-10-23 17:59,"Díaz, Valentina",Mercado Pago,149550.00,Pagada,
+PED-11745,2026-10-23 18:52,"Silva, Santiago",Mercado Pago,62850.00,Pagada,
+PED-11746,2026-10-23 19:21,"Aguirre, Martina",Tarjeta (Payway),42150.00,Pagada,
+PED-11747,2026-10-23 19:55,"Benítez, Agustina",Tarjeta (Payway),39050.00,Pagada,716117
+PED-11748,2026-10-23 20:03,"Cabrera, Micaela",Transferencia,49750.00,Pagada,
+PED-11749,2026-10-23 20:11,"Suárez, Paula",Mercado Pago,69200.00,Pagada,
+PED-11750,2026-10-23 20:21,"Ortiz, Tomás",Transferencia,18000.00,Pagada,
+PED-11751,2026-10-23 20:22,"Romero, Nicolás",Tarjeta (Payway),56600.00,Pagada,562865
+PED-11752,2026-10-23 20:30,"Cabrera, Matías",Transferencia,60900.00,Pagada,
+PED-11753,2026-10-23 20:35,"Molina, Martina",Tarjeta (Payway),48250.00,Pagada,157649
+PED-11754,2026-10-23 20:35,"Gómez, Sofía",Mercado Pago,46400.00,Pagada,
+PED-11755,2026-10-23 20:37,"Juárez, Martina",Tarjeta (Payway),47350.00,Pagada,889509
+PED-11756,2026-10-23 21:07,"Cabrera, Joaquín",Tarjeta (Payway),78450.00,Pagada,
+PED-11757,2026-10-23 21:21,"González, Martina",Tarjeta (Payway),65850.00,Pagada,802754
+PED-11758,2026-10-23 21:31,"Medina, Facundo",Mercado Pago,60050.00,Pagada,
+PED-11759,2026-10-23 22:20,"Castro, Julieta",Mercado Pago,119550.00,Pagada,
+PED-11760,2026-10-23 22:48,"Romero, Florencia",Transferencia,47100.00,Pagada,
+PED-11761,2026-10-23 23:13,"Ramírez, Lucía",Mercado Pago,62550.00,Pagada,
+PED-11762,2026-10-23 23:17,"Fernández, Nicolás",Mercado Pago,31200.00,Pagada,
+PED-11763,2026-10-23 23:24,"Torres, Tomás",Mercado Pago,115200.00,Pagada,
+PED-11764,2026-10-23 23:40,"Pérez, Tomás",Tarjeta (Payway),74650.00,Pagada,848670
+PED-11765,2026-10-23 23:59,"Molina, Tomás",Tarjeta (Payway),93150.00,Pagada,
+PED-11766,2026-10-24 08:04,"González, Martina",Mercado Pago,82950.00,Pagada,
+PED-11767,2026-10-24 08:08,"Ramírez, Lucía",Transferencia,58350.00,Pagada,
+PED-11768,2026-10-24 08:21,"Aguirre, Nicolás",Tarjeta (Payway),30000.00,Pagada,891392
+PED-11769,2026-10-24 08:35,"Martínez, Tomás",Mercado Pago,36550.00,Pagada,
+PED-11770,2026-10-24 08:54,"Benítez, Tomás",Tarjeta (Payway),32900.00,Pagada,919552
+PED-11771,2026-10-24 09:04,"Álvarez, Valentina",Mercado Pago,62850.00,Pagada,
+PED-11772,2026-10-24 09:07,"Sosa, Matías",Mercado Pago,60850.00,Pagada,
+PED-11773,2026-10-24 09:23,"Pérez, Tomás",Mercado Pago,49550.00,Pagada,
+PED-11774,2026-10-24 09:34,"Torres, Lucía",Mercado Pago,55800.00,Pagada,
+PED-11775,2026-10-24 09:37,"Aguirre, Mateo",Mercado Pago,72500.00,Pagada,
+PED-11776,2026-10-24 09:52,"Suárez, Florencia",Mercado Pago,111400.00,Pagada,
+PED-11777,2026-10-24 10:29,"Giménez, Matías",Mercado Pago,18000.00,Pagada,
+PED-11778,2026-10-24 10:31,"Ramírez, Facundo",Mercado Pago,42900.00,Pagada,
+PED-11779,2026-10-24 10:54,"Núñez, Ignacio",Tarjeta (Payway),29850.00,Pagada,600300
+PED-11780,2026-10-24 10:58,"Pérez, Tomás",Mercado Pago,55350.00,Pagada,
+PED-11781,2026-10-24 10:59,"González, Paula",Mercado Pago,25200.00,Pagada,
+PED-11782,2026-10-24 11:16,"Flores, Lautaro",Tarjeta (Payway),31300.00,Pagada,139816
+PED-11783,2026-10-24 11:25,"Sosa, Lucía",Mercado Pago,38500.00,Pagada,
+PED-11784,2026-10-24 11:27,"Medina, Joaquín",Tarjeta (Payway),48600.00,Pagada,158989
+PED-11785,2026-10-24 11:31,"Silva, Mateo",Mercado Pago,18000.00,Pagada,
+PED-11786,2026-10-24 11:38,"Medina, Matías",Mercado Pago,67100.00,Pagada,
+PED-11787,2026-10-24 11:41,"Luna, Micaela",Mercado Pago,109350.00,Pagada,
+PED-11788,2026-10-24 11:42,"Suárez, Tomás",Mercado Pago,78500.00,Pagada,
+PED-11789,2026-10-24 11:49,"Rodríguez, Franco",Tarjeta (Payway),47100.00,Pagada,630506
+PED-11790,2026-10-24 11:50,"Suárez, Lucía",Tarjeta (Payway),47250.00,Pagada,072365
+PED-11791,2026-10-24 11:59,"Romero, Sofía",Transferencia,50750.00,Cancelada,
+PED-11792,2026-10-24 12:08,"Romero, Martina",Mercado Pago,102100.00,Pagada,
+PED-11793,2026-10-24 12:08,"Sosa, Matías",Tarjeta (Payway),43450.00,Pagada,200067
+PED-11794,2026-10-24 12:16,"Cabrera, Mateo",Mercado Pago,74950.00,Pagada,
+PED-11795,2026-10-24 12:34,"Herrera, Lucía",Mercado Pago,60150.00,Pagada,
+PED-11796,2026-10-24 12:40,"Núñez, Paula",Mercado Pago,51500.00,Pagada,
+PED-11797,2026-10-24 12:55,"Medina, Micaela",Mercado Pago,64850.00,Pagada,
+PED-11798,2026-10-24 13:12,"Molina, Valentina",Transferencia,134250.00,Pagada,
+PED-11799,2026-10-24 13:20,"Acosta, Nicolás",Mercado Pago,97600.00,Pagada,
+PED-11800,2026-10-24 13:32,"Pérez, Franco",Mercado Pago,133500.00,Pagada,
+PED-11801,2026-10-24 13:43,"Giménez, Paula",Tarjeta (Payway),62700.00,Pagada,
+PED-11802,2026-10-24 14:07,"Ruiz, Camila",Mercado Pago,52250.00,Pagada,
+PED-11803,2026-10-24 14:18,"Molina, Valentina",Mercado Pago,50100.00,Pagada,
+PED-11804,2026-10-24 14:21,"Díaz, Tomás",Mercado Pago,40200.00,Pagada,
+PED-11805,2026-10-24 14:25,"Rodríguez, Santiago",Mercado Pago,31600.00,Pagada,
+PED-11806,2026-10-24 14:31,"Rodríguez, Paula",Mercado Pago,82550.00,Pagada,
+PED-11807,2026-10-24 14:32,"Flores, Florencia",Mercado Pago,64400.00,Pagada,
+PED-11808,2026-10-24 15:12,"Silva, Joaquín",Transferencia,66100.00,Pagada,
+PED-11809,2026-10-24 15:37,"Romero, Micaela",Mercado Pago,29400.00,Pagada,
+PED-11810,2026-10-24 16:03,"Rodríguez, Tomás",Transferencia,45350.00,Pagada,
+PED-11811,2026-10-24 16:07,"Rodríguez, Florencia",Mercado Pago,22600.00,Pagada,
+PED-11812,2026-10-24 16:09,"Luna, Lucía",Mercado Pago,102400.00,Pagada,
+PED-11813,2026-10-24 16:13,"Fernández, Camila",Mercado Pago,48550.00,Pagada,
+PED-11814,2026-10-24 16:41,"Romero, Santiago",Mercado Pago,39100.00,Pagada,
+PED-11815,2026-10-24 16:51,"Ortiz, Matías",Transferencia,44250.00,Pagada,
+PED-11816,2026-10-24 16:54,"Ortiz, Nicolás",Transferencia,83600.00,Pagada,
+PED-11817,2026-10-24 17:03,"Ramírez, Valentina",Tarjeta (Payway),93950.00,Cancelada,938805
+PED-11818,2026-10-24 17:16,"Rodríguez, Franco",Mercado Pago,105600.00,Pagada,
+PED-11819,2026-10-24 17:31,"Giménez, Joaquín",Mercado Pago,51950.00,Pagada,
+PED-11820,2026-10-24 17:35,"Díaz, Sofía",Mercado Pago,143650.00,Pagada,
+PED-11821,2026-10-24 17:36,"Martínez, Julieta",Mercado Pago,19450.00,Pagada,
+PED-11822,2026-10-24 17:54,"Juárez, Martina",Mercado Pago,57200.00,Pagada,
+PED-11823,2026-10-24 18:03,"González, Agustina",Tarjeta (Payway),23550.00,Pagada,903984
+PED-11824,2026-10-24 18:16,"Giménez, Sofía",Mercado Pago,114800.00,Pagada,
+PED-11825,2026-10-24 18:19,"Benítez, Santiago",Transferencia,132750.00,Pagada,
+PED-11826,2026-10-24 18:30,"Sosa, Lautaro",Mercado Pago,88750.00,Pagada,
+PED-11827,2026-10-24 18:53,"Herrera, Paula",Tarjeta (Payway),76950.00,Pagada,148403
+PED-11828,2026-10-24 19:09,"Rodríguez, Tomás",Mercado Pago,47850.00,Pagada,
+PED-11829,2026-10-24 19:09,"Aguirre, Matías",Transferencia,111250.00,Pagada,
+PED-11830,2026-10-24 19:12,"Ruiz, Joaquín",Mercado Pago,81100.00,Pagada,
+PED-11831,2026-10-24 19:15,"Medina, Lucía",Tarjeta (Payway),64000.00,Pagada,141652
+PED-11832,2026-10-24 19:37,"Sosa, Florencia",Mercado Pago,50450.00,Pagada,
+PED-11833,2026-10-24 19:42,"López, Tomás",Transferencia,65400.00,Pagada,
+PED-11834,2026-10-24 19:45,"Cabrera, Florencia",Transferencia,89000.00,Cancelada,
+PED-11835,2026-10-24 19:50,"Benítez, Sofía",Mercado Pago,46750.00,Pagada,
+PED-11836,2026-10-24 19:54,"Molina, Lucía",Mercado Pago,31400.00,Pagada,
+PED-11837,2026-10-24 20:07,"Luna, Mateo",Transferencia,29150.00,Pagada,
+PED-11838,2026-10-24 20:17,"Gómez, Matías",Mercado Pago,35650.00,Pagada,
+PED-11839,2026-10-24 20:19,"Romero, Tomás",Mercado Pago,33050.00,Pagada,
+PED-11840,2026-10-24 20:36,"Álvarez, Santiago",Tarjeta (Payway),26250.00,Pagada,881734
+PED-11841,2026-10-24 20:46,"Benítez, Paula",Mercado Pago,48350.00,Pagada,
+PED-11842,2026-10-24 21:05,"Gómez, Florencia",Mercado Pago,68650.00,Pagada,
+PED-11843,2026-10-24 21:15,"Aguirre, Franco",Mercado Pago,33050.00,Pagada,
+PED-11844,2026-10-24 21:23,"Medina, Mateo",Mercado Pago,108250.00,Pagada,
+PED-11845,2026-10-24 22:03,"Medina, Agustina",Tarjeta (Payway),52100.00,Pagada,570559
+PED-11846,2026-10-24 22:08,"Rodríguez, Santiago",Mercado Pago,70000.00,Pagada,
+PED-11847,2026-10-24 22:18,"Torres, Joaquín",Tarjeta (Payway),66900.00,Pagada,577123
+PED-11848,2026-10-24 22:33,"Martínez, Mateo",Tarjeta (Payway),37350.00,Pagada,078320
+PED-11849,2026-10-24 23:04,"Juárez, Facundo",Tarjeta (Payway),51400.00,Pagada,153468
+PED-11850,2026-10-24 23:26,"Silva, Lautaro",Transferencia,131650.00,Pagada,
+PED-11851,2026-10-24 23:35,"Gómez, Lautaro",Tarjeta (Payway),101800.00,Pagada,228290
+PED-11852,2026-10-24 23:39,"Gómez, Lautaro",Mercado Pago,39250.00,Pagada,
+PED-11853,2026-10-24 23:46,"Álvarez, Lucía",Tarjeta (Payway),46000.00,Pagada,394722
+PED-11854,2026-10-25 08:01,"Álvarez, Paula",Mercado Pago,34650.00,Pagada,
+PED-11855,2026-10-25 08:08,"Gómez, Franco",Mercado Pago,101400.00,Pagada,
+PED-11856,2026-10-25 08:16,"Flores, Camila",Mercado Pago,142050.00,Pagada,
+PED-11857,2026-10-25 08:21,"González, Micaela",Tarjeta (Payway),41600.00,Pagada,360545
+PED-11858,2026-10-25 09:27,"González, Joaquín",Mercado Pago,69250.00,Pagada,
+PED-11859,2026-10-25 09:43,"Pérez, Franco",Mercado Pago,233000.00,Pagada,
+PED-11860,2026-10-25 09:45,"Torres, Lautaro",Tarjeta (Payway),27650.00,Pagada,
+PED-11861,2026-10-25 09:49,"Álvarez, Julieta",Tarjeta (Payway),240000.00,Pagada,503378
+PED-11862,2026-10-25 09:50,"Ortiz, Agustina",Tarjeta (Payway),161650.00,Pagada,758772
+PED-11863,2026-10-25 09:59,"Romero, Matías",Tarjeta (Payway),58600.00,Pagada,013838
+PED-11864,2026-10-25 10:04,"Herrera, Sofía",Transferencia,128500.00,Pagada,
+PED-11865,2026-10-25 10:10,"Núñez, Lucía",Tarjeta (Payway),78500.00,Pagada,830451
+PED-11866,2026-10-25 10:17,"López, Mateo",Mercado Pago,153750.00,Pagada,
+PED-11867,2026-10-25 10:24,"Álvarez, Matías",Mercado Pago,101700.00,Pagada,
+PED-11868,2026-10-25 10:26,"Sosa, Sofía",Tarjeta (Payway),52150.00,Pagada,441892
+PED-11869,2026-10-25 10:49,"Aguirre, Nicolás",Mercado Pago,99150.00,Pagada,
+PED-11870,2026-10-25 11:13,"Romero, Ignacio",Mercado Pago,159350.00,Pagada,
+PED-11871,2026-10-25 11:21,"Díaz, Mateo",Mercado Pago,79850.00,Pagada,
+PED-11872,2026-10-25 11:31,"Medina, Santiago",Tarjeta (Payway),46100.00,Pagada,784386
+PED-11873,2026-10-25 11:40,"González, Camila",Mercado Pago,69850.00,Pagada,
+PED-11874,2026-10-25 11:41,"Cabrera, Tomás",Mercado Pago,82600.00,Pagada,
+PED-11875,2026-10-25 11:42,"Giménez, Lautaro",Mercado Pago,74300.00,Pagada,
+PED-11876,2026-10-25 12:03,"Ramírez, Valentina",Tarjeta (Payway),124650.00,Pagada,703978
+PED-11877,2026-10-25 12:04,"Martínez, Tomás",Transferencia,64750.00,Pagada,
+PED-11878,2026-10-25 12:05,"Flores, Tomás",Mercado Pago,59650.00,Pagada,
+PED-11879,2026-10-25 12:07,"Aguirre, Tomás",Mercado Pago,75850.00,Pagada,
+PED-11880,2026-10-25 12:16,"Giménez, Lautaro",Mercado Pago,33100.00,Pagada,
+PED-11881,2026-10-25 12:29,"Fernández, Florencia",Tarjeta (Payway),115300.00,Pagada,702146
+PED-11882,2026-10-25 12:32,"Sosa, Agustina",Tarjeta (Payway),65800.00,Pagada,395785
+PED-11883,2026-10-25 12:36,"Ortiz, Agustina",Tarjeta (Payway),106850.00,Pagada,720068
+PED-11884,2026-10-25 12:38,"Pérez, Franco",Tarjeta (Payway),65550.00,Pagada,983812
+PED-11885,2026-10-25 12:40,"Castro, Paula",Mercado Pago,37000.00,Pagada,
+PED-11886,2026-10-25 13:07,"Martínez, Florencia",Mercado Pago,70150.00,Pagada,
+PED-11887,2026-10-25 13:54,"Castro, Nicolás",Mercado Pago,62700.00,Pagada,
+PED-11888,2026-10-25 14:04,"Medina, Franco",Mercado Pago,112450.00,Pagada,
+PED-11889,2026-10-25 14:06,"Acosta, Santiago",Transferencia,101950.00,Pagada,
+PED-11890,2026-10-25 14:06,"Rodríguez, Mateo",Mercado Pago,88050.00,Pagada,
+PED-11891,2026-10-25 14:17,"Torres, Sofía",Mercado Pago,40050.00,Pagada,
+PED-11892,2026-10-25 14:23,"Aguirre, Joaquín",Mercado Pago,70950.00,Pagada,
+PED-11893,2026-10-25 14:40,"Aguirre, Tomás",Tarjeta (Payway),59200.00,Pagada,457168
+PED-11894,2026-10-25 14:43,"Molina, Lautaro",Mercado Pago,120800.00,Pagada,
+PED-11895,2026-10-25 14:55,"Juárez, Camila",Tarjeta (Payway),64300.00,Pagada,835161
+PED-11896,2026-10-25 15:03,"Medina, Nicolás",Mercado Pago,29300.00,Pagada,
+PED-11897,2026-10-25 15:14,"Álvarez, Tomás",Mercado Pago,116850.00,Pagada,
+PED-11898,2026-10-25 15:37,"Álvarez, Tomás",Mercado Pago,224850.00,Pagada,
+PED-11899,2026-10-25 15:52,"Medina, Matías",Tarjeta (Payway),151100.00,Pagada,228244
+PED-11900,2026-10-25 15:54,"Herrera, Agustina",Mercado Pago,113800.00,Pagada,
+PED-11901,2026-10-25 16:00,"Silva, Camila",Mercado Pago,40550.00,Pagada,
+PED-11902,2026-10-25 16:36,"Pérez, Lautaro",Mercado Pago,113100.00,Pagada,
+PED-11903,2026-10-25 16:42,"Torres, Lucía",Tarjeta (Payway),154800.00,Pagada,723262
+PED-11904,2026-10-25 16:56,"Torres, Valentina",Transferencia,38500.00,Pagada,
+PED-11905,2026-10-25 17:15,"Gómez, Valentina",Transferencia,60150.00,Pagada,
+PED-11906,2026-10-25 17:18,"Giménez, Nicolás",Mercado Pago,48600.00,Pagada,
+PED-11907,2026-10-25 17:29,"González, Valentina",Mercado Pago,70700.00,Pagada,
+PED-11908,2026-10-25 17:52,"Silva, Micaela",Transferencia,60450.00,Pagada,
+PED-11909,2026-10-25 17:58,"Torres, Matías",Mercado Pago,94700.00,Pagada,
+PED-11910,2026-10-25 18:11,"Medina, Mateo",Mercado Pago,32100.00,Pagada,
+PED-11911,2026-10-25 18:25,"Suárez, Julieta",Mercado Pago,58050.00,Pagada,
+PED-11912,2026-10-25 18:30,"Ruiz, Agustina",Mercado Pago,73100.00,Pagada,
+PED-11913,2026-10-25 18:30,"Díaz, Tomás",Mercado Pago,101700.00,Pagada,
+PED-11914,2026-10-25 18:47,"Ortiz, Lautaro",Tarjeta (Payway),239650.00,Pagada,507582
+PED-11915,2026-10-25 18:50,"Suárez, Micaela",Tarjeta (Payway),94850.00,Pagada,658609
+PED-11916,2026-10-25 19:13,"Ruiz, Camila",Tarjeta (Payway),47450.00,Pagada,293699
+PED-11917,2026-10-25 19:23,"Juárez, Valentina",Tarjeta (Payway),68950.00,Pagada,
+PED-11918,2026-10-25 19:24,"López, Sofía",Tarjeta (Payway),127500.00,Cancelada,295871
+PED-11919,2026-10-25 19:41,"Juárez, Tomás",Tarjeta (Payway),240000.00,Pagada,724945
+PED-11920,2026-10-25 19:46,"Giménez, Nicolás",Transferencia,45450.00,Pagada,
+PED-11921,2026-10-25 20:22,"Sosa, Tomás",Tarjeta (Payway),29950.00,Cancelada,660884
+PED-11922,2026-10-25 20:38,"Martínez, Micaela",Transferencia,35750.00,Pagada,
+PED-11923,2026-10-25 20:56,"Benítez, Facundo",Tarjeta (Payway),80750.00,Pagada,248932
+PED-11924,2026-10-25 21:18,"Medina, Sofía",Tarjeta (Payway),54450.00,Pagada,152427
+PED-11925,2026-10-25 21:19,"López, Paula",Mercado Pago,100400.00,Pagada,
+PED-11926,2026-10-25 21:35,"Gómez, Tomás",Mercado Pago,48600.00,Pagada,
+PED-11927,2026-10-25 22:07,"Ortiz, Facundo",Tarjeta (Payway),42050.00,Pagada,873208
+PED-11928,2026-10-25 22:17,"Silva, Joaquín",Mercado Pago,46250.00,Pagada,
+PED-11929,2026-10-25 22:41,"Torres, Facundo",Mercado Pago,109500.00,Pagada,
+PED-11930,2026-10-25 22:45,"Molina, Martina",Mercado Pago,45650.00,Pagada,
+PED-11931,2026-10-25 22:59,"Ramírez, Franco",Mercado Pago,50950.00,Pagada,
+PED-11932,2026-10-25 23:09,"Ruiz, Florencia",Mercado Pago,55550.00,Pagada,
+PED-11933,2026-10-26 08:06,"Medina, Valentina",Mercado Pago,34950.00,Pagada,
+PED-11934,2026-10-26 08:34,"Silva, Paula",Tarjeta (Payway),106150.00,Pagada,562496
+PED-11935,2026-10-26 08:44,"Cabrera, Ignacio",Mercado Pago,51000.00,Pagada,
+PED-11936,2026-10-26 08:53,"Suárez, Agustina",Tarjeta (Payway),60050.00,Pagada,
+PED-11937,2026-10-26 09:11,"Juárez, Lucía",Transferencia,127900.00,Pagada,
+PED-11938,2026-10-26 10:23,"Luna, Franco",Tarjeta (Payway),45350.00,Pagada,770298
+PED-11939,2026-10-26 10:29,"Ortiz, Agustina",Mercado Pago,116700.00,Pagada,
+PED-11940,2026-10-26 10:45,"Herrera, Nicolás",Mercado Pago,77750.00,Pagada,
+PED-11941,2026-10-26 11:07,"Suárez, Martina",Mercado Pago,23200.00,Pagada,
+PED-11942,2026-10-26 11:12,"Herrera, Micaela",Mercado Pago,80700.00,Pagada,
+PED-11943,2026-10-26 12:09,"Benítez, Franco",Mercado Pago,80800.00,Pagada,
+PED-11944,2026-10-26 12:10,"Ortiz, Julieta",Tarjeta (Payway),184650.00,Pagada,250659
+PED-11945,2026-10-26 12:20,"Fernández, Camila",Mercado Pago,35900.00,Pagada,
+PED-11946,2026-10-26 12:40,"Luna, Sofía",Mercado Pago,26250.00,Pagada,
+PED-11947,2026-10-26 12:46,"Romero, Matías",Tarjeta (Payway),34400.00,Pagada,181337
+PED-11948,2026-10-26 12:49,"Álvarez, Joaquín",Tarjeta (Payway),116300.00,Cancelada,611584
+PED-11949,2026-10-26 13:18,"Flores, Santiago",Mercado Pago,35400.00,Pagada,
+PED-11950,2026-10-26 13:21,"Ruiz, Joaquín",Mercado Pago,145000.00,Pagada,
+PED-11951,2026-10-26 13:32,"López, Joaquín",Mercado Pago,48400.00,Pagada,
+PED-11952,2026-10-26 13:41,"Ramírez, Franco",Mercado Pago,138150.00,Pagada,
+PED-11953,2026-10-26 13:42,"López, Camila",Transferencia,18000.00,Pagada,
+PED-11954,2026-10-26 13:44,"Flores, Matías",Mercado Pago,70550.00,Pagada,
+PED-11955,2026-10-26 13:48,"Molina, Santiago",Mercado Pago,126250.00,Pagada,
+PED-11956,2026-10-26 14:31,"Díaz, Micaela",Transferencia,53450.00,Pagada,
+PED-11957,2026-10-26 14:32,"Acosta, Julieta",Mercado Pago,93500.00,Pagada,
+PED-11958,2026-10-26 14:37,"González, Joaquín",Tarjeta (Payway),46250.00,Pagada,627196
+PED-11959,2026-10-26 14:49,"Giménez, Facundo",Tarjeta (Payway),53950.00,Pagada,845808
+PED-11960,2026-10-26 15:04,"Torres, Tomás",Tarjeta (Payway),35200.00,Pagada,075144
+PED-11961,2026-10-26 15:05,"Castro, Florencia",Tarjeta (Payway),69800.00,Pagada,343432
+PED-11962,2026-10-26 15:44,"Torres, Joaquín",Mercado Pago,52200.00,Pagada,
+PED-11963,2026-10-26 15:49,"Herrera, Matías",Tarjeta (Payway),58300.00,Pagada,890037
+PED-11964,2026-10-26 16:01,"López, Paula",Tarjeta (Payway),179000.00,Pagada,
+PED-11965,2026-10-26 16:09,"Flores, Mateo",Tarjeta (Payway),40400.00,Pagada,438772
+PED-11966,2026-10-26 16:27,"Sosa, Joaquín",Tarjeta (Payway),18000.00,Pagada,141762
+PED-11967,2026-10-26 16:49,"Benítez, Lucía",Tarjeta (Payway),84850.00,Pagada,682492
+PED-11968,2026-10-26 17:07,"Pérez, Nicolás",Mercado Pago,138950.00,Pagada,
+PED-11969,2026-10-26 17:11,"Suárez, Agustina",Mercado Pago,38750.00,Pagada,
+PED-11970,2026-10-26 17:35,"Castro, Sofía",Tarjeta (Payway),87700.00,Pagada,035533
+PED-11971,2026-10-26 18:05,"Gómez, Florencia",Tarjeta (Payway),95750.00,Pagada,804761
+PED-11972,2026-10-26 18:11,"Fernández, Lucía",Mercado Pago,28050.00,Pagada,
+PED-11973,2026-10-26 18:29,"Acosta, Agustina",Transferencia,110700.00,Pagada,
+PED-11974,2026-10-26 18:46,"Rodríguez, Valentina",Transferencia,34950.00,Pagada,
+PED-11975,2026-10-26 19:00,"Herrera, Lucía",Tarjeta (Payway),81050.00,Pagada,174566
+PED-11976,2026-10-26 19:24,"Romero, Valentina",Mercado Pago,69800.00,Pagada,
+PED-11977,2026-10-26 19:38,"Giménez, Mateo",Mercado Pago,50600.00,Pagada,
+PED-11978,2026-10-26 19:39,"Pérez, Joaquín",Mercado Pago,53800.00,Pagada,
+PED-11979,2026-10-26 19:48,"Medina, Matías",Mercado Pago,43750.00,Pagada,
+PED-11980,2026-10-26 20:45,"Romero, Sofía",Tarjeta (Payway),38050.00,Pagada,942029
+PED-11981,2026-10-26 20:49,"Ramírez, Tomás",Mercado Pago,53500.00,Pagada,
+PED-11982,2026-10-26 21:13,"Gómez, Micaela",Mercado Pago,92950.00,Pagada,
+PED-11983,2026-10-26 21:55,"Fernández, Martina",Tarjeta (Payway),88600.00,Pagada,498870
+PED-11984,2026-10-26 21:59,"Luna, Matías",Tarjeta (Payway),18000.00,Pagada,138916
+PED-11985,2026-10-26 22:04,"Pérez, Lucía",Tarjeta (Payway),78100.00,Cancelada,116129
+PED-11986,2026-10-26 22:06,"Acosta, Nicolás",Tarjeta (Payway),70300.00,Pagada,810139
+PED-11987,2026-10-26 22:14,"Cabrera, Santiago",Tarjeta (Payway),87200.00,Pagada,618516
+PED-11988,2026-10-26 22:28,"Martínez, Nicolás",Tarjeta (Payway),67000.00,Pagada,731166
+PED-11989,2026-10-26 22:30,"Fernández, Sofía",Transferencia,165900.00,Pagada,
+PED-11990,2026-10-26 22:31,"Sosa, Sofía",Mercado Pago,18000.00,Pagada,
+PED-11991,2026-10-26 22:48,"Castro, Camila",Tarjeta (Payway),92600.00,Pagada,199159
+PED-11992,2026-10-26 22:53,"Núñez, Valentina",Transferencia,57650.00,Pagada,
+PED-11993,2026-10-26 23:16,"Sosa, Agustina",Transferencia,43300.00,Pagada,
+PED-11994,2026-10-26 23:19,"Herrera, Matías",Mercado Pago,64300.00,Pagada,
+PED-11995,2026-10-26 23:43,"Núñez, Santiago",Tarjeta (Payway),67700.00,Pagada,453300
+PED-11996,2026-10-27 08:14,"Romero, Santiago",Tarjeta (Payway),71050.00,Pagada,712245
+PED-11997,2026-10-27 08:39,"Rodríguez, Florencia",Mercado Pago,107000.00,Pagada,
+PED-11998,2026-10-27 09:03,"Ruiz, Martina",Mercado Pago,51300.00,Pagada,
+PED-11999,2026-10-27 09:13,"Rodríguez, Martina",Tarjeta (Payway),37700.00,Pagada,092080
+PED-12000,2026-10-27 09:24,"Sosa, Camila",Mercado Pago,41150.00,Cancelada,
+PED-12001,2026-10-27 09:55,"Herrera, Lautaro",Transferencia,240000.00,Pagada,
+PED-12002,2026-10-27 10:28,"Giménez, Lautaro",Transferencia,33150.00,Pagada,
+PED-12003,2026-10-27 10:37,"Sosa, Tomás",Mercado Pago,191400.00,Pagada,
+PED-12004,2026-10-27 10:38,"Giménez, Ignacio",Tarjeta (Payway),36800.00,Pagada,378403
+PED-12005,2026-10-27 11:03,"Giménez, Ignacio",Tarjeta (Payway),46450.00,Pagada,443539
+PED-12006,2026-10-27 11:32,"Sosa, Julieta",Mercado Pago,24700.00,Pagada,
+PED-12007,2026-10-27 11:48,"Herrera, Lautaro",Tarjeta (Payway),78800.00,Pagada,533011
+PED-12008,2026-10-27 12:14,"Fernández, Florencia",Tarjeta (Payway),127050.00,Pagada,964021
+PED-12009,2026-10-27 12:21,"Molina, Lautaro",Mercado Pago,51550.00,Pagada,
+PED-12010,2026-10-27 12:25,"Álvarez, Sofía",Mercado Pago,73150.00,Pagada,
+PED-12011,2026-10-27 13:01,"Díaz, Santiago",Mercado Pago,68650.00,Pagada,
+PED-12012,2026-10-27 13:01,"Flores, Joaquín",Mercado Pago,28700.00,Pagada,
+PED-12013,2026-10-27 13:19,"Romero, Valentina",Mercado Pago,66250.00,Pagada,
+PED-12014,2026-10-27 13:22,"Castro, Lucía",Tarjeta (Payway),32900.00,Pagada,905029
+PED-12015,2026-10-27 13:44,"Sosa, Camila",Mercado Pago,74050.00,Pagada,
+PED-12016,2026-10-27 14:17,"González, Lucía",Mercado Pago,62150.00,Pagada,
+PED-12017,2026-10-27 14:34,"Ortiz, Sofía",Mercado Pago,36000.00,Pagada,
+PED-12018,2026-10-27 14:37,"González, Florencia",Mercado Pago,115350.00,Pagada,
+PED-12019,2026-10-27 15:07,"Ramírez, Facundo",Transferencia,123000.00,Pagada,
+PED-12020,2026-10-27 15:09,"Luna, Martina",Tarjeta (Payway),44700.00,Pagada,675535
+PED-12021,2026-10-27 15:18,"Núñez, Martina",Mercado Pago,100500.00,Pagada,
+PED-12022,2026-10-27 15:24,"Rodríguez, Santiago",Mercado Pago,43450.00,Pagada,
+PED-12023,2026-10-27 15:54,"Díaz, Joaquín",Mercado Pago,28950.00,Pagada,
+PED-12024,2026-10-27 15:55,"Cabrera, Micaela",Mercado Pago,96300.00,Pagada,
+PED-12025,2026-10-27 16:02,"López, Sofía",Tarjeta (Payway),58200.00,Pagada,488759
+PED-12026,2026-10-27 16:11,"Giménez, Lucía",Tarjeta (Payway),71300.00,Pagada,073130
+PED-12027,2026-10-27 16:12,"Flores, Lautaro",Mercado Pago,44400.00,Pagada,
+PED-12028,2026-10-27 16:20,"Sosa, Agustina",Mercado Pago,50750.00,Pagada,
+PED-12029,2026-10-27 16:30,"López, Lautaro",Mercado Pago,47500.00,Pagada,
+PED-12030,2026-10-27 17:09,"Núñez, Micaela",Mercado Pago,98950.00,Pagada,
+PED-12031,2026-10-27 17:14,"Ortiz, Facundo",Mercado Pago,37700.00,Pagada,
+PED-12032,2026-10-27 17:22,"Ortiz, Lautaro",Mercado Pago,20900.00,Pagada,
+PED-12033,2026-10-27 17:48,"Suárez, Franco",Tarjeta (Payway),99850.00,Pagada,085774
+PED-12034,2026-10-27 17:51,"Herrera, Santiago",Mercado Pago,83250.00,Pagada,
+PED-12035,2026-10-27 17:54,"Torres, Florencia",Mercado Pago,136250.00,Pagada,
+PED-12036,2026-10-27 17:55,"Díaz, Florencia",Mercado Pago,43400.00,Pagada,
+PED-12037,2026-10-27 17:59,"Juárez, Paula",Mercado Pago,44550.00,Cancelada,
+PED-12038,2026-10-27 18:00,"López, Tomás",Mercado Pago,50200.00,Pagada,
+PED-12039,2026-10-27 18:00,"Gómez, Santiago",Tarjeta (Payway),31650.00,Pagada,206208
+PED-12040,2026-10-27 18:07,"Castro, Martina",Tarjeta (Payway),22550.00,Pagada,785828
+PED-12041,2026-10-27 18:10,"Ramírez, Tomás",Mercado Pago,46200.00,Pagada,
+PED-12042,2026-10-27 18:14,"Gómez, Tomás",Transferencia,35350.00,Pagada,
+PED-12043,2026-10-27 18:18,"Suárez, Martina",Tarjeta (Payway),44050.00,Pagada,348625
+PED-12044,2026-10-27 18:21,"Herrera, Paula",Mercado Pago,60900.00,Pagada,
+PED-12045,2026-10-27 18:31,"Luna, Franco",Tarjeta (Payway),61250.00,Pagada,090582
+PED-12046,2026-10-27 19:04,"Núñez, Camila",Tarjeta (Payway),18000.00,Pagada,554149
+PED-12047,2026-10-27 19:07,"Juárez, Ignacio",Tarjeta (Payway),53450.00,Pagada,856445
+PED-12048,2026-10-27 19:09,"Suárez, Lautaro",Transferencia,64400.00,Pagada,
+PED-12049,2026-10-27 19:17,"Herrera, Julieta",Mercado Pago,64250.00,Pagada,
+PED-12050,2026-10-27 19:39,"Giménez, Paula",Mercado Pago,62300.00,Pagada,
+PED-12051,2026-10-27 19:51,"Ortiz, Martina",Transferencia,95650.00,Pagada,
+PED-12052,2026-10-27 19:59,"Aguirre, Paula",Mercado Pago,58300.00,Pagada,
+PED-12053,2026-10-27 20:11,"Núñez, Ignacio",Mercado Pago,119400.00,Pagada,
+PED-12054,2026-10-27 20:24,"Castro, Julieta",Mercado Pago,52100.00,Pagada,
+PED-12055,2026-10-27 20:40,"Fernández, Tomás",Mercado Pago,36250.00,Pagada,
+PED-12056,2026-10-27 20:48,"Molina, Santiago",Mercado Pago,24300.00,Pagada,
+PED-12057,2026-10-27 20:49,"Álvarez, Martina",Mercado Pago,43950.00,Pagada,
+PED-12058,2026-10-27 20:51,"Ramírez, Micaela",Mercado Pago,40850.00,Pagada,
+PED-12059,2026-10-27 21:16,"Sosa, Camila",Tarjeta (Payway),48950.00,Pagada,109940
+PED-12060,2026-10-27 21:27,"Benítez, Matías",Mercado Pago,57850.00,Pagada,
+PED-12061,2026-10-27 21:35,"Gómez, Joaquín",Mercado Pago,49750.00,Pagada,
+PED-12062,2026-10-27 21:52,"Molina, Florencia",Mercado Pago,35500.00,Pagada,
+PED-12063,2026-10-27 22:02,"Gómez, Lautaro",Transferencia,62450.00,Cancelada,
+PED-12064,2026-10-27 22:16,"Aguirre, Camila",Mercado Pago,137650.00,Pagada,
+PED-12065,2026-10-27 22:35,"Luna, Joaquín",Tarjeta (Payway),53250.00,Pagada,461909
+PED-12066,2026-10-27 22:52,"Molina, Tomás",Mercado Pago,189700.00,Pagada,
+PED-12067,2026-10-27 22:56,"Benítez, Joaquín",Mercado Pago,32850.00,Pagada,
+PED-12068,2026-10-27 22:58,"Flores, Paula",Transferencia,60600.00,Pagada,
+PED-12069,2026-10-27 23:20,"González, Lautaro",Tarjeta (Payway),42650.00,Pagada,725132
+PED-12070,2026-10-27 23:39,"González, Agustina",Mercado Pago,61900.00,Pagada,
+PED-12071,2026-10-27 23:48,"Flores, Agustina",Tarjeta (Payway),47950.00,Pagada,934243
+PED-12072,2026-10-27 23:58,"López, Micaela",Tarjeta (Payway),41100.00,Pagada,300318
+PED-12073,2026-10-27 23:59,"Herrera, Florencia",Mercado Pago,63350.00,Pagada,
+PED-12074,2026-10-28 08:06,"Díaz, Facundo",Mercado Pago,73950.00,Pagada,
+PED-12075,2026-10-28 08:09,"Silva, Sofía",Transferencia,53200.00,Pagada,
+PED-12076,2026-10-28 08:23,"Gómez, Micaela",Tarjeta (Payway),63650.00,Pagada,318384
+PED-12077,2026-10-28 08:31,"Molina, Joaquín",Mercado Pago,86350.00,Pagada,
+PED-12078,2026-10-28 08:49,"Castro, Franco",Transferencia,25200.00,Pagada,
+PED-12079,2026-10-28 09:06,"Ortiz, Franco",Tarjeta (Payway),40050.00,Pagada,553034
+PED-12080,2026-10-28 09:08,"Pérez, Paula",Transferencia,181650.00,Pagada,
+PED-12081,2026-10-28 09:12,"Flores, Camila",Tarjeta (Payway),48550.00,Pagada,964609
+PED-12082,2026-10-28 09:16,"Herrera, Franco",Tarjeta (Payway),69800.00,Pagada,427344
+PED-12083,2026-10-28 09:19,"Ramírez, Valentina",Mercado Pago,134750.00,Pagada,
+PED-12084,2026-10-28 09:19,"Sosa, Ignacio",Tarjeta (Payway),61250.00,Pagada,784315
+PED-12085,2026-10-28 09:26,"Díaz, Mateo",Mercado Pago,44700.00,Pagada,
+PED-12086,2026-10-28 09:37,"Ramírez, Micaela",Mercado Pago,69400.00,Pagada,
+PED-12087,2026-10-28 10:46,"Giménez, Nicolás",Tarjeta (Payway),124700.00,Pagada,506039
+PED-12088,2026-10-28 10:49,"Benítez, Valentina",Mercado Pago,102950.00,Pagada,
+PED-12089,2026-10-28 10:52,"Núñez, Agustina",Mercado Pago,35950.00,Pagada,
+PED-12090,2026-10-28 11:00,"Medina, Nicolás",Mercado Pago,100800.00,Pagada,
+PED-12091,2026-10-28 11:08,"Fernández, Sofía",Transferencia,21500.00,Pagada,
+PED-12092,2026-10-28 11:14,"Ramírez, Florencia",Mercado Pago,69650.00,Pagada,
+PED-12093,2026-10-28 11:18,"Molina, Florencia",Mercado Pago,161200.00,Pagada,
+PED-12094,2026-10-28 11:21,"Luna, Santiago",Tarjeta (Payway),55600.00,Pagada,266318
+PED-12095,2026-10-28 11:32,"Torres, Matías",Mercado Pago,90100.00,Pagada,
+PED-12096,2026-10-28 12:06,"Torres, Mateo",Mercado Pago,51350.00,Pagada,
+PED-12097,2026-10-28 12:26,"Molina, Martina",Mercado Pago,18000.00,Pagada,
+PED-12098,2026-10-28 12:36,"Castro, Tomás",Mercado Pago,38850.00,Pagada,
+PED-12099,2026-10-28 13:02,"Giménez, Nicolás",Mercado Pago,54850.00,Pagada,
+PED-12100,2026-10-28 13:05,"Castro, Julieta",Tarjeta (Payway),140950.00,Pagada,592986
+PED-12101,2026-10-28 13:08,"Rodríguez, Agustina",Tarjeta (Payway),116350.00,Pagada,935550
+PED-12102,2026-10-28 13:16,"Gómez, Valentina",Tarjeta (Payway),31850.00,Pagada,949577
+PED-12103,2026-10-28 13:38,"Molina, Valentina",Mercado Pago,88000.00,Pagada,
+PED-12104,2026-10-28 13:48,"Benítez, Lautaro",Tarjeta (Payway),196200.00,Pagada,
+PED-12105,2026-10-28 14:00,"Molina, Santiago",Transferencia,30350.00,Pagada,
+PED-12106,2026-10-28 14:02,"Aguirre, Martina",Mercado Pago,57600.00,Pagada,
+PED-12107,2026-10-28 14:23,"Benítez, Santiago",Transferencia,69500.00,Pagada,
+PED-12108,2026-10-28 14:33,"Aguirre, Lucía",Tarjeta (Payway),106050.00,Pagada,863426
+PED-12109,2026-10-28 14:49,"Cabrera, Paula",Mercado Pago,83350.00,Pagada,
+PED-12110,2026-10-28 15:07,"Juárez, Joaquín",Tarjeta (Payway),54750.00,Pagada,186507
+PED-12111,2026-10-28 15:10,"Suárez, Santiago",Tarjeta (Payway),18100.00,Pagada,546747
+PED-12112,2026-10-28 15:10,"Pérez, Martina",Tarjeta (Payway),93800.00,Pagada,096701
+PED-12113,2026-10-28 15:38,"Núñez, Facundo",Transferencia,75550.00,Pagada,
+PED-12114,2026-10-28 16:04,"González, Nicolás",Mercado Pago,151800.00,Pagada,
+PED-12115,2026-10-28 16:07,"Díaz, Agustina",Tarjeta (Payway),41700.00,Pagada,705991
+PED-12116,2026-10-28 16:13,"Ortiz, Franco",Tarjeta (Payway),54950.00,Pagada,998949
+PED-12117,2026-10-28 16:30,"Castro, Lucía",Tarjeta (Payway),118400.00,Pagada,244280
+PED-12118,2026-10-28 16:34,"Aguirre, Valentina",Mercado Pago,49350.00,Pagada,
+PED-12119,2026-10-28 16:37,"Luna, Martina",Mercado Pago,59300.00,Pagada,
+PED-12120,2026-10-28 17:00,"González, Sofía",Tarjeta (Payway),44600.00,Pagada,090647
+PED-12121,2026-10-28 17:03,"Luna, Ignacio",Tarjeta (Payway),38100.00,Pagada,707335
+PED-12122,2026-10-28 17:27,"González, Facundo",Mercado Pago,97400.00,Pagada,
+PED-12123,2026-10-28 17:34,"Silva, Martina",Transferencia,34850.00,Pagada,
+PED-12124,2026-10-28 17:51,"Sosa, Franco",Mercado Pago,50950.00,Pagada,
+PED-12125,2026-10-28 18:15,"Fernández, Florencia",Mercado Pago,49100.00,Pagada,
+PED-12126,2026-10-28 18:18,"Álvarez, Franco",Tarjeta (Payway),36450.00,Pagada,749065
+PED-12127,2026-10-28 18:40,"Juárez, Santiago",Mercado Pago,67150.00,Pagada,
+PED-12128,2026-10-28 18:52,"Aguirre, Matías",Mercado Pago,115100.00,Pagada,
+PED-12129,2026-10-28 18:55,"Gómez, Florencia",Mercado Pago,58950.00,Pagada,
+PED-12130,2026-10-28 18:57,"Benítez, Agustina",Tarjeta (Payway),45250.00,Pagada,705048
+PED-12131,2026-10-28 19:07,"Pérez, Tomás",Mercado Pago,43200.00,Cancelada,
+PED-12132,2026-10-28 19:12,"Juárez, Agustina",Mercado Pago,59850.00,Pagada,
+PED-12133,2026-10-28 19:13,"Torres, Micaela",Mercado Pago,57150.00,Pagada,
+PED-12134,2026-10-28 19:17,"Ortiz, Camila",Tarjeta (Payway),62250.00,Pagada,366904
+PED-12135,2026-10-28 19:21,"Díaz, Julieta",Mercado Pago,41000.00,Pagada,
+PED-12136,2026-10-28 19:28,"Flores, Ignacio",Tarjeta (Payway),83900.00,Pagada,859490
+PED-12137,2026-10-28 19:32,"López, Santiago",Transferencia,42250.00,Pagada,
+PED-12138,2026-10-28 19:53,"Gómez, Micaela",Tarjeta (Payway),47550.00,Pagada,158853
+PED-12139,2026-10-28 20:12,"Ramírez, Facundo",Mercado Pago,92650.00,Pagada,
+PED-12140,2026-10-28 20:32,"Medina, Julieta",Transferencia,35600.00,Pagada,
+PED-12141,2026-10-28 20:32,"Gómez, Camila",Tarjeta (Payway),37050.00,Pagada,597178
+PED-12142,2026-10-28 20:35,"Núñez, Ignacio",Tarjeta (Payway),42400.00,Pagada,020558
+PED-12143,2026-10-28 20:41,"Cabrera, Agustina",Tarjeta (Payway),49000.00,Pagada,302290
+PED-12144,2026-10-28 20:59,"Acosta, Mateo",Mercado Pago,43400.00,Pagada,
+PED-12145,2026-10-28 21:19,"Gómez, Lautaro",Mercado Pago,66250.00,Pagada,
+PED-12146,2026-10-28 21:36,"Benítez, Nicolás",Transferencia,60950.00,Pagada,
+PED-12147,2026-10-28 21:40,"Martínez, Lautaro",Mercado Pago,62850.00,Pagada,
+PED-12148,2026-10-28 21:42,"Flores, Joaquín",Tarjeta (Payway),89600.00,Pagada,773743
+PED-12149,2026-10-28 22:09,"Álvarez, Ignacio",Tarjeta (Payway),109600.00,Pagada,427965
+PED-12150,2026-10-28 22:31,"Suárez, Micaela",Tarjeta (Payway),23700.00,Pagada,163992
+PED-12151,2026-10-28 22:54,"Pérez, Facundo",Mercado Pago,53200.00,Pagada,
+PED-12152,2026-10-28 23:01,"Suárez, Tomás",Transferencia,69600.00,Pagada,
+PED-12153,2026-10-28 23:03,"Suárez, Micaela",Mercado Pago,26400.00,Cancelada,
+PED-12154,2026-10-28 23:13,"Torres, Joaquín",Mercado Pago,50650.00,Pagada,
+PED-12155,2026-10-28 23:20,"Fernández, Paula",Mercado Pago,55100.00,Pagada,
+PED-12156,2026-10-28 23:38,"Juárez, Joaquín",Tarjeta (Payway),68300.00,Pagada,
+PED-12157,2026-10-28 23:39,"Gómez, Tomás",Tarjeta (Payway),36450.00,Pagada,364840
+PED-12158,2026-10-28 23:53,"López, Micaela",Tarjeta (Payway),44900.00,Pagada,704366
+PED-12159,2026-10-29 08:05,"Pérez, Valentina",Mercado Pago,52450.00,Cancelada,
+PED-12160,2026-10-29 08:15,"Suárez, Agustina",Mercado Pago,27950.00,Pagada,
+PED-12161,2026-10-29 08:33,"Luna, Tomás",Tarjeta (Payway),82600.00,Pagada,901260
+PED-12162,2026-10-29 08:52,"Herrera, Matías",Mercado Pago,74250.00,Pagada,
+PED-12163,2026-10-29 09:10,"López, Valentina",Tarjeta (Payway),105000.00,Pagada,155556
+PED-12164,2026-10-29 09:11,"Gómez, Martina",Mercado Pago,124550.00,Pagada,
+PED-12165,2026-10-29 09:12,"Ortiz, Paula",Mercado Pago,105650.00,Pagada,
+PED-12166,2026-10-29 09:18,"Acosta, Lautaro",Mercado Pago,90050.00,Pagada,
+PED-12167,2026-10-29 10:05,"Álvarez, Lucía",Tarjeta (Payway),51650.00,Pagada,411566
+PED-12168,2026-10-29 11:00,"López, Facundo",Mercado Pago,30700.00,Pagada,
+PED-12169,2026-10-29 11:03,"Sosa, Nicolás",Mercado Pago,64400.00,Cancelada,
+PED-12170,2026-10-29 11:12,"Pérez, Franco",Tarjeta (Payway),42000.00,Pagada,887655
+PED-12171,2026-10-29 11:23,"Díaz, Paula",Mercado Pago,56750.00,Pagada,
+PED-12172,2026-10-29 11:34,"Herrera, Matías",Transferencia,55950.00,Pagada,
+PED-12173,2026-10-29 11:39,"Ortiz, Tomás",Mercado Pago,220050.00,Pagada,
+PED-12174,2026-10-29 11:53,"Torres, Sofía",Mercado Pago,62700.00,Pagada,
+PED-12175,2026-10-29 11:56,"Acosta, Julieta",Mercado Pago,66200.00,Pagada,
+PED-12176,2026-10-29 11:58,"Benítez, Sofía",Mercado Pago,80400.00,Pagada,
+PED-12177,2026-10-29 11:59,"Álvarez, Micaela",Tarjeta (Payway),33050.00,Cancelada,712009
+PED-12178,2026-10-29 12:10,"Díaz, Joaquín",Tarjeta (Payway),37850.00,Pagada,401798
+PED-12179,2026-10-29 12:20,"Acosta, Joaquín",Mercado Pago,124350.00,Pagada,
+PED-12180,2026-10-29 12:21,"Díaz, Ignacio",Transferencia,71550.00,Pagada,
+PED-12181,2026-10-29 12:24,"Benítez, Nicolás",Mercado Pago,74950.00,Pagada,
+PED-12182,2026-10-29 13:27,"Molina, Tomás",Tarjeta (Payway),49850.00,Pagada,528623
+PED-12183,2026-10-29 13:40,"Acosta, Nicolás",Tarjeta (Payway),61050.00,Pagada,752296
+PED-12184,2026-10-29 13:53,"Giménez, Micaela",Tarjeta (Payway),18000.00,Pagada,735819
+PED-12185,2026-10-29 13:53,"Pérez, Sofía",Mercado Pago,85200.00,Pagada,
+PED-12186,2026-10-29 14:17,"Juárez, Sofía",Mercado Pago,25150.00,Pagada,
+PED-12187,2026-10-29 14:39,"Juárez, Tomás",Tarjeta (Payway),85000.00,Pagada,404675
+PED-12188,2026-10-29 14:43,"Ramírez, Matías",Tarjeta (Payway),85500.00,Pagada,570075
+PED-12189,2026-10-29 14:44,"Núñez, Ignacio",Tarjeta (Payway),100200.00,Pagada,332944
+PED-12190,2026-10-29 14:58,"Suárez, Paula",Mercado Pago,88550.00,Pagada,
+PED-12191,2026-10-29 14:58,"Pérez, Florencia",Mercado Pago,50300.00,Pagada,
+PED-12192,2026-10-29 15:03,"Sosa, Ignacio",Transferencia,49050.00,Pagada,
+PED-12193,2026-10-29 15:07,"Díaz, Mateo",Tarjeta (Payway),28950.00,Pagada,585354
+PED-12194,2026-10-29 15:12,"Torres, Santiago",Transferencia,120750.00,Pagada,
+PED-12195,2026-10-29 15:19,"Díaz, Julieta",Mercado Pago,38300.00,Pagada,
+PED-12196,2026-10-29 15:21,"Rodríguez, Valentina",Transferencia,88000.00,Pagada,
+PED-12197,2026-10-29 15:25,"Cabrera, Micaela",Tarjeta (Payway),36800.00,Pagada,344223
+PED-12198,2026-10-29 15:33,"Luna, Lautaro",Mercado Pago,52050.00,Pagada,
+PED-12199,2026-10-29 15:35,"Suárez, Paula",Tarjeta (Payway),60600.00,Cancelada,803820
+PED-12200,2026-10-29 15:44,"López, Valentina",Tarjeta (Payway),160950.00,Pagada,328846
+PED-12201,2026-10-29 15:54,"Suárez, Lautaro",Transferencia,106500.00,Pagada,
+PED-12202,2026-10-29 16:00,"Castro, Facundo",Mercado Pago,35550.00,Pagada,
+PED-12203,2026-10-29 16:05,"Molina, Florencia",Transferencia,121950.00,Pagada,
+PED-12204,2026-10-29 16:15,"Pérez, Mateo",Mercado Pago,25600.00,Pagada,
+PED-12205,2026-10-29 16:36,"Torres, Tomás",Tarjeta (Payway),57000.00,Cancelada,195202
+PED-12206,2026-10-29 16:42,"Díaz, Tomás",Mercado Pago,97000.00,Pagada,
+PED-12207,2026-10-29 16:53,"González, Franco",Mercado Pago,119400.00,Pagada,
+PED-12208,2026-10-29 17:06,"Flores, Agustina",Tarjeta (Payway),51900.00,Pagada,680972
+PED-12209,2026-10-29 17:38,"Ramírez, Santiago",Mercado Pago,97050.00,Pagada,
+PED-12210,2026-10-29 17:43,"Núñez, Tomás",Tarjeta (Payway),61050.00,Pagada,923177
+PED-12211,2026-10-29 17:44,"Rodríguez, Micaela",Mercado Pago,26600.00,Pagada,
+PED-12212,2026-10-29 18:06,"Ruiz, Matías",Mercado Pago,55300.00,Pagada,
+PED-12213,2026-10-29 18:16,"Núñez, Facundo",Tarjeta (Payway),56000.00,Pagada,740649
+PED-12214,2026-10-29 18:25,"López, Paula",Mercado Pago,55500.00,Pagada,
+PED-12215,2026-10-29 18:32,"Molina, Facundo",Mercado Pago,51850.00,Pagada,
+PED-12216,2026-10-29 18:50,"López, Facundo",Tarjeta (Payway),96000.00,Pagada,156896
+PED-12217,2026-10-29 18:57,"Castro, Santiago",Transferencia,68900.00,Pagada,
+PED-12218,2026-10-29 19:02,"Flores, Santiago",Mercado Pago,32650.00,Pagada,
+PED-12219,2026-10-29 19:08,"Sosa, Julieta",Tarjeta (Payway),35050.00,Pagada,556131
+PED-12220,2026-10-29 19:39,"Luna, Sofía",Tarjeta (Payway),50700.00,Pagada,780336
+PED-12221,2026-10-29 19:48,"Acosta, Facundo",Tarjeta (Payway),41400.00,Pagada,782569
+PED-12222,2026-10-29 19:56,"Castro, Ignacio",Tarjeta (Payway),102150.00,Pagada,949924
+PED-12223,2026-10-29 20:15,"Flores, Santiago",Tarjeta (Payway),95150.00,Pagada,027605
+PED-12224,2026-10-29 20:21,"Aguirre, Lucía",Tarjeta (Payway),38300.00,Pagada,727506
+PED-12225,2026-10-29 20:27,"Núñez, Micaela",Mercado Pago,50750.00,Pagada,
+PED-12226,2026-10-29 20:34,"Ramírez, Agustina",Transferencia,70150.00,Pagada,
+PED-12227,2026-10-29 20:35,"Martínez, Martina",Tarjeta (Payway),45850.00,Pagada,260541
+PED-12228,2026-10-29 20:57,"Torres, Franco",Mercado Pago,40850.00,Pagada,
+PED-12229,2026-10-29 21:12,"Acosta, Santiago",Tarjeta (Payway),21750.00,Pagada,
+PED-12230,2026-10-29 21:31,"Cabrera, Santiago",Mercado Pago,28450.00,Pagada,
+PED-12231,2026-10-29 21:31,"Fernández, Matías",Transferencia,66350.00,Pagada,
+PED-12232,2026-10-29 21:42,"Benítez, Franco",Tarjeta (Payway),73750.00,Pagada,287874
+PED-12233,2026-10-29 21:46,"Suárez, Facundo",Transferencia,68850.00,Pagada,
+PED-12234,2026-10-29 21:47,"Gómez, Camila",Mercado Pago,77700.00,Pagada,
+PED-12235,2026-10-29 22:10,"Aguirre, Camila",Mercado Pago,27600.00,Pagada,
+PED-12236,2026-10-29 22:14,"Ruiz, Ignacio",Mercado Pago,32850.00,Pagada,
+PED-12237,2026-10-29 22:19,"Romero, Ignacio",Tarjeta (Payway),37650.00,Pagada,681374
+PED-12238,2026-10-29 22:44,"Martínez, Martina",Mercado Pago,48650.00,Pagada,
+PED-12239,2026-10-29 23:04,"Fernández, Julieta",Transferencia,29800.00,Pagada,
+PED-12240,2026-10-29 23:11,"Luna, Nicolás",Tarjeta (Payway),80300.00,Pagada,265828
+PED-12241,2026-10-29 23:23,"Silva, Lautaro",Tarjeta (Payway),106050.00,Pagada,164112
+PED-12242,2026-10-29 23:33,"Núñez, Lautaro",Mercado Pago,34300.00,Pagada,
+PED-12243,2026-10-29 23:43,"Díaz, Tomás",Mercado Pago,48550.00,Pagada,
+PED-12244,2026-10-30 08:07,"Juárez, Paula",Mercado Pago,56550.00,Pagada,
+PED-12245,2026-10-30 08:12,"Medina, Lautaro",Mercado Pago,75750.00,Pagada,
+PED-12246,2026-10-30 08:15,"Romero, Micaela",Mercado Pago,52600.00,Pagada,
+PED-12247,2026-10-30 08:19,"Torres, Matías",Mercado Pago,24800.00,Pagada,
+PED-12248,2026-10-30 08:19,"Acosta, Joaquín",Tarjeta (Payway),78850.00,Pagada,462984
+PED-12249,2026-10-30 08:27,"Juárez, Lucía",Mercado Pago,102200.00,Pagada,
+PED-12250,2026-10-30 08:39,"Martínez, Facundo",Tarjeta (Payway),186100.00,Pagada,303506
+PED-12251,2026-10-30 08:43,"Cabrera, Camila",Mercado Pago,46100.00,Pagada,
+PED-12252,2026-10-30 08:50,"Aguirre, Julieta",Transferencia,89250.00,Pagada,
+PED-12253,2026-10-30 08:55,"Álvarez, Valentina",Tarjeta (Payway),35100.00,Cancelada,085927
+PED-12254,2026-10-30 09:14,"Silva, Tomás",Mercado Pago,37150.00,Pagada,
+PED-12255,2026-10-30 09:21,"Castro, Facundo",Mercado Pago,48000.00,Pagada,
+PED-12256,2026-10-30 09:23,"Sosa, Lautaro",Tarjeta (Payway),38550.00,Pagada,109744
+PED-12257,2026-10-30 09:28,"Cabrera, Santiago",Tarjeta (Payway),57950.00,Pagada,420919
+PED-12258,2026-10-30 09:51,"Fernández, Julieta",Mercado Pago,48850.00,Pagada,
+PED-12259,2026-10-30 09:53,"Núñez, Ignacio",Tarjeta (Payway),80600.00,Pagada,464642
+PED-12260,2026-10-30 09:54,"Sosa, Camila",Transferencia,28100.00,Pagada,
+PED-12261,2026-10-30 09:55,"Benítez, Lautaro",Mercado Pago,35450.00,Pagada,
+PED-12262,2026-10-30 10:07,"Castro, Camila",Tarjeta (Payway),54750.00,Pagada,743680
+PED-12263,2026-10-30 10:13,"Castro, Paula",Mercado Pago,64750.00,Pagada,
+PED-12264,2026-10-30 10:13,"Aguirre, Matías",Tarjeta (Payway),56100.00,Pagada,030613
+PED-12265,2026-10-30 10:41,"Acosta, Sofía",Tarjeta (Payway),52050.00,Pagada,653249
+PED-12266,2026-10-30 11:00,"Luna, Julieta",Mercado Pago,39150.00,Pagada,
+PED-12267,2026-10-30 11:42,"Pérez, Camila",Mercado Pago,42350.00,Pagada,
+PED-12268,2026-10-30 11:48,"Giménez, Mateo",Tarjeta (Payway),38300.00,Pagada,420263
+PED-12269,2026-10-30 11:50,"Herrera, Joaquín",Tarjeta (Payway),27400.00,Pagada,771499
+PED-12270,2026-10-30 11:51,"Gómez, Florencia",Mercado Pago,48500.00,Pagada,
+PED-12271,2026-10-30 11:55,"Gómez, Lautaro",Tarjeta (Payway),166050.00,Pagada,928483
+PED-12272,2026-10-30 11:56,"Cabrera, Lautaro",Mercado Pago,37400.00,Pagada,
+PED-12273,2026-10-30 12:34,"Molina, Lautaro",Mercado Pago,138500.00,Pagada,
+PED-12274,2026-10-30 12:45,"López, Lucía",Tarjeta (Payway),31800.00,Pagada,546896
+PED-12275,2026-10-30 12:50,"Herrera, Paula",Tarjeta (Payway),60600.00,Pagada,846104
+PED-12276,2026-10-30 12:52,"González, Santiago",Mercado Pago,30800.00,Pagada,
+PED-12277,2026-10-30 12:53,"Cabrera, Ignacio",Mercado Pago,125200.00,Pagada,
+PED-12278,2026-10-30 13:03,"Ramírez, Camila",Tarjeta (Payway),135600.00,Pagada,468056
+PED-12279,2026-10-30 13:21,"Herrera, Ignacio",Mercado Pago,79700.00,Pagada,
+PED-12280,2026-10-30 13:33,"González, Paula",Tarjeta (Payway),62850.00,Pagada,267275
+PED-12281,2026-10-30 13:45,"Ramírez, Joaquín",Mercado Pago,62800.00,Pagada,
+PED-12282,2026-10-30 13:59,"Ramírez, Micaela",Mercado Pago,60900.00,Pagada,
+PED-12283,2026-10-30 14:14,"Molina, Micaela",Mercado Pago,72800.00,Pagada,
+PED-12284,2026-10-30 14:16,"Juárez, Florencia",Tarjeta (Payway),50050.00,Pagada,738298
+PED-12285,2026-10-30 14:16,"Flores, Nicolás",Mercado Pago,158550.00,Pagada,
+PED-12286,2026-10-30 14:26,"Rodríguez, Florencia",Tarjeta (Payway),37400.00,Pagada,057288
+PED-12287,2026-10-30 14:31,"Ramírez, Lautaro",Tarjeta (Payway),69950.00,Pagada,280637
+PED-12288,2026-10-30 14:49,"Herrera, Lautaro",Tarjeta (Payway),128650.00,Pagada,727752
+PED-12289,2026-10-30 14:50,"Pérez, Martina",Tarjeta (Payway),36750.00,Pagada,857449
+PED-12290,2026-10-30 15:03,"Díaz, Lucía",Transferencia,51850.00,Pagada,
+PED-12291,2026-10-30 15:10,"Juárez, Paula",Mercado Pago,70100.00,Pagada,
+PED-12292,2026-10-30 15:13,"Cabrera, Lautaro",Mercado Pago,76500.00,Pagada,
+PED-12293,2026-10-30 15:22,"Luna, Tomás",Mercado Pago,27250.00,Pagada,
+PED-12294,2026-10-30 15:46,"Aguirre, Ignacio",Mercado Pago,60850.00,Pagada,
+PED-12295,2026-10-30 15:47,"Medina, Micaela",Mercado Pago,55500.00,Pagada,
+PED-12296,2026-10-30 15:59,"Díaz, Nicolás",Tarjeta (Payway),44000.00,Pagada,258701
+PED-12297,2026-10-30 16:22,"Ortiz, Valentina",Mercado Pago,34450.00,Pagada,
+PED-12298,2026-10-30 16:29,"Ruiz, Sofía",Mercado Pago,122900.00,Pagada,
+PED-12299,2026-10-30 16:32,"Núñez, Paula",Mercado Pago,61250.00,Pagada,
+PED-12300,2026-10-30 17:11,"González, Ignacio",Mercado Pago,105450.00,Pagada,
+PED-12301,2026-10-30 17:35,"Núñez, Lucía",Tarjeta (Payway),101900.00,Pagada,
+PED-12302,2026-10-30 17:55,"Giménez, Micaela",Mercado Pago,96250.00,Pagada,
+PED-12303,2026-10-30 18:15,"Gómez, Sofía",Transferencia,23600.00,Pagada,
+PED-12304,2026-10-30 18:15,"Acosta, Nicolás",Mercado Pago,87850.00,Pagada,
+PED-12305,2026-10-30 18:23,"Pérez, Julieta",Mercado Pago,49450.00,Pagada,
+PED-12306,2026-10-30 18:24,"González, Micaela",Mercado Pago,48350.00,Pagada,
+PED-12307,2026-10-30 18:26,"Ruiz, Mateo",Tarjeta (Payway),59650.00,Pagada,796655
+PED-12308,2026-10-30 18:29,"Díaz, Paula",Mercado Pago,76550.00,Pagada,
+PED-12309,2026-10-30 18:36,"Medina, Lucía",Mercado Pago,52950.00,Pagada,
+PED-12310,2026-10-30 18:42,"Acosta, Sofía",Transferencia,47750.00,Pagada,
+PED-12311,2026-10-30 19:05,"Gómez, Facundo",Mercado Pago,85550.00,Pagada,
+PED-12312,2026-10-30 19:06,"Torres, Micaela",Transferencia,36100.00,Pagada,
+PED-12313,2026-10-30 19:10,"Gómez, Sofía",Transferencia,55900.00,Pagada,
+PED-12314,2026-10-30 19:37,"Ramírez, Tomás",Mercado Pago,240000.00,Pagada,
+PED-12315,2026-10-30 19:52,"Sosa, Sofía",Transferencia,99650.00,Pagada,
+PED-12316,2026-10-30 19:53,"González, Matías",Mercado Pago,240000.00,Pagada,
+PED-12317,2026-10-30 20:02,"Ruiz, Matías",Tarjeta (Payway),80950.00,Cancelada,058939
+PED-12318,2026-10-30 20:19,"Álvarez, Joaquín",Mercado Pago,209500.00,Pagada,
+PED-12319,2026-10-30 20:46,"Romero, Matías",Mercado Pago,74550.00,Pagada,
+PED-12320,2026-10-30 20:53,"Pérez, Julieta",Mercado Pago,76550.00,Pagada,
+PED-12321,2026-10-30 20:54,"Martínez, Matías",Tarjeta (Payway),79500.00,Pagada,575645
+PED-12322,2026-10-30 21:08,"Silva, Julieta",Mercado Pago,27300.00,Pagada,
+PED-12323,2026-10-30 21:26,"Torres, Micaela",Tarjeta (Payway),177100.00,Pagada,280760
+PED-12324,2026-10-30 21:39,"Ramírez, Agustina",Tarjeta (Payway),35900.00,Pagada,
+PED-12325,2026-10-30 21:42,"Rodríguez, Paula",Mercado Pago,44050.00,Pagada,
+PED-12326,2026-10-30 21:57,"Molina, Sofía",Tarjeta (Payway),170450.00,Pagada,384905
+PED-12327,2026-10-30 22:10,"Gómez, Paula",Mercado Pago,26700.00,Pagada,
+PED-12328,2026-10-30 22:11,"Cabrera, Mateo",Tarjeta (Payway),24800.00,Pagada,631232
+PED-12329,2026-10-30 22:12,"Núñez, Joaquín",Transferencia,87800.00,Pagada,
+PED-12330,2026-10-30 22:15,"Sosa, Martina",Mercado Pago,212150.00,Pagada,
+PED-12331,2026-10-30 22:17,"Suárez, Mateo",Tarjeta (Payway),92200.00,Pagada,750598
+PED-12332,2026-10-30 22:34,"Ruiz, Nicolás",Mercado Pago,52950.00,Pagada,
+PED-12333,2026-10-30 23:09,"Molina, Joaquín",Mercado Pago,23550.00,Pagada,
+PED-12334,2026-10-30 23:13,"Cabrera, Joaquín",Tarjeta (Payway),57750.00,Pagada,999513
+PED-12335,2026-10-30 23:22,"Álvarez, Agustina",Tarjeta (Payway),33900.00,Pagada,720227
+PED-12336,2026-10-30 23:58,"Suárez, Matías",Tarjeta (Payway),61550.00,Pagada,062947
+PED-12337,2026-10-31 08:35,"López, Micaela",Mercado Pago,38000.00,Pagada,
+PED-12338,2026-10-31 08:57,"Luna, Camila",Tarjeta (Payway),26600.00,Pagada,285604
+PED-12339,2026-10-31 09:02,"González, Mateo",Mercado Pago,35400.00,Pagada,
+PED-12340,2026-10-31 09:08,"Juárez, Agustina",Mercado Pago,89250.00,Pagada,
+PED-12341,2026-10-31 09:10,"Castro, Ignacio",Tarjeta (Payway),39550.00,Pagada,128332
+PED-12342,2026-10-31 09:25,"Benítez, Lucía",Mercado Pago,54800.00,Pagada,
+PED-12343,2026-10-31 09:48,"Medina, Julieta",Mercado Pago,37650.00,Pagada,
+PED-12344,2026-10-31 09:51,"Aguirre, Joaquín",Mercado Pago,23000.00,Pagada,
+PED-12345,2026-10-31 09:59,"Ortiz, Tomás",Mercado Pago,36900.00,Pagada,
+PED-12346,2026-10-31 10:01,"Aguirre, Joaquín",Tarjeta (Payway),33250.00,Pagada,389319
+PED-12347,2026-10-31 10:02,"Romero, Martina",Mercado Pago,58050.00,Pagada,
+PED-12348,2026-10-31 10:08,"Núñez, Julieta",Mercado Pago,54150.00,Pagada,
+PED-12349,2026-10-31 10:09,"Sosa, Agustina",Mercado Pago,50300.00,Pagada,
+PED-12350,2026-10-31 10:19,"Rodríguez, Mateo",Tarjeta (Payway),82500.00,Pagada,869146
+PED-12351,2026-10-31 10:22,"Ruiz, Agustina",Tarjeta (Payway),44650.00,Pagada,446464
+PED-12352,2026-10-31 10:46,"Sosa, Julieta",Tarjeta (Payway),57100.00,Cancelada,488098
+PED-12353,2026-10-31 11:25,"Juárez, Nicolás",Tarjeta (Payway),73200.00,Pagada,974530
+PED-12354,2026-10-31 11:36,"Martínez, Franco",Mercado Pago,54150.00,Pagada,
+PED-12355,2026-10-31 11:54,"Molina, Paula",Tarjeta (Payway),24750.00,Pagada,149900
+PED-12356,2026-10-31 12:19,"Aguirre, Santiago",Tarjeta (Payway),47550.00,Pagada,000571
+PED-12357,2026-10-31 12:31,"Aguirre, Mateo",Transferencia,77100.00,Pagada,
+PED-12358,2026-10-31 12:31,"Fernández, Julieta",Tarjeta (Payway),99100.00,Pagada,385389
+PED-12359,2026-10-31 12:54,"Aguirre, Facundo",Mercado Pago,91600.00,Pagada,
+PED-12360,2026-10-31 13:01,"Martínez, Micaela",Tarjeta (Payway),101950.00,Cancelada,783413
+PED-12361,2026-10-31 13:09,"Romero, Agustina",Mercado Pago,34500.00,Pagada,
+PED-12362,2026-10-31 13:22,"Juárez, Julieta",Mercado Pago,50650.00,Pagada,
+PED-12363,2026-10-31 13:53,"Díaz, Lucía",Mercado Pago,83450.00,Pagada,
+PED-12364,2026-10-31 14:33,"Flores, Camila",Mercado Pago,107750.00,Pagada,
+PED-12365,2026-10-31 14:41,"Benítez, Martina",Tarjeta (Payway),47250.00,Pagada,214538
+PED-12366,2026-10-31 14:51,"Fernández, Agustina",Tarjeta (Payway),57900.00,Pagada,517067
+PED-12367,2026-10-31 14:54,"Núñez, Tomás",Mercado Pago,114700.00,Pagada,
+PED-12368,2026-10-31 16:12,"Romero, Franco",Transferencia,55850.00,Pagada,
+PED-12369,2026-10-31 16:26,"Benítez, Lautaro",Mercado Pago,40450.00,Pagada,
+PED-12370,2026-10-31 16:26,"Díaz, Florencia",Mercado Pago,62650.00,Pagada,
+PED-12371,2026-10-31 16:28,"Castro, Paula",Tarjeta (Payway),24300.00,Pagada,310843
+PED-12372,2026-10-31 16:40,"Álvarez, Facundo",Mercado Pago,68400.00,Pagada,
+PED-12373,2026-10-31 17:03,"Acosta, Valentina",Transferencia,67750.00,Pagada,
+PED-12374,2026-10-31 17:09,"Castro, Micaela",Transferencia,87700.00,Pagada,
+PED-12375,2026-10-31 17:13,"Herrera, Tomás",Transferencia,60100.00,Pagada,
+PED-12376,2026-10-31 17:14,"Herrera, Paula",Tarjeta (Payway),68800.00,Pagada,025802
+PED-12377,2026-10-31 17:22,"Romero, Tomás",Mercado Pago,190200.00,Pagada,
+PED-12378,2026-10-31 17:34,"Gómez, Mateo",Mercado Pago,125800.00,Pagada,
+PED-12379,2026-10-31 17:39,"Álvarez, Camila",Tarjeta (Payway),82450.00,Pagada,300223
+PED-12380,2026-10-31 17:49,"Romero, Franco",Tarjeta (Payway),34200.00,Pagada,308347
+PED-12381,2026-10-31 18:20,"Flores, Camila",Tarjeta (Payway),44250.00,Pagada,246727
+PED-12382,2026-10-31 18:45,"López, Florencia",Mercado Pago,18000.00,Pagada,
+PED-12383,2026-10-31 18:46,"Ortiz, Santiago",Mercado Pago,80550.00,Pagada,
+PED-12384,2026-10-31 18:47,"Silva, Franco",Mercado Pago,65600.00,Pagada,
+PED-12385,2026-10-31 18:50,"Díaz, Ignacio",Mercado Pago,66300.00,Pagada,
+PED-12386,2026-10-31 19:11,"Rodríguez, Mateo",Mercado Pago,25000.00,Pagada,
+PED-12387,2026-10-31 19:17,"Torres, Tomás",Mercado Pago,115300.00,Pagada,
+PED-12388,2026-10-31 19:43,"Álvarez, Santiago",Tarjeta (Payway),35650.00,Pagada,606187
+PED-12389,2026-10-31 19:49,"Díaz, Ignacio",Mercado Pago,103600.00,Pagada,
+PED-12390,2026-10-31 20:47,"Martínez, Mateo",Mercado Pago,62150.00,Pagada,
+PED-12391,2026-10-31 21:10,"Fernández, Tomás",Mercado Pago,72700.00,Pagada,
+PED-12392,2026-10-31 21:55,"Acosta, Martina",Tarjeta (Payway),34000.00,Pagada,577703
+PED-12393,2026-10-31 22:00,"Medina, Camila",Mercado Pago,84200.00,Pagada,
+PED-12394,2026-10-31 22:58,"Aguirre, Santiago",Tarjeta (Payway),76500.00,Pagada,
+PED-12395,2026-10-31 23:02,"Molina, Santiago",Tarjeta (Payway),90100.00,Pagada,156996
+PED-12396,2026-10-31 23:11,"Díaz, Joaquín",Tarjeta (Payway),68550.00,Pagada,487316
+PED-12397,2026-10-31 23:34,"Luna, Mateo",Mercado Pago,18000.00,Pagada,
+PED-12398,2026-10-31 23:42,"Álvarez, Santiago",Tarjeta (Payway),43050.00,Pagada,
+PED-12399,2026-10-31 23:44,"Fernández, Joaquín",Tarjeta (Payway),23850.00,Pagada,734898
+PED-12400,2026-10-31 23:53,"Silva, Julieta",Tarjeta (Payway),32950.00,Pagada,260542

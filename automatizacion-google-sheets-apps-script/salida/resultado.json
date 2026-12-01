@@ -1,0 +1,152 @@
+{
+ "renglones": 222,
+ "corregidas": 112,
+ "desde": "2026-11-02",
+ "hasta": "2026-11-29",
+ "alertas": [
+  {
+   "tipo": "Duplicado",
+   "sucursal": "Shopping",
+   "fecha": "2026-11-25",
+   "detalle": "La fila 50 repite el turno Tarde de la fila 49; no se suma"
+  },
+  {
+   "tipo": "Día sin cargar",
+   "sucursal": "Universidad",
+   "fecha": "2026-11-18",
+   "detalle": "No hay ventas cargadas ese día"
+  }
+ ],
+ "resumen": {
+  "semDesde": "2026-11-23",
+  "hasta": "2026-11-29",
+  "antDesde": "2026-11-16",
+  "antHasta": "2026-11-22",
+  "sucursales": [
+   {
+    "sucursal": "Centro",
+    "semana": 3068808.02,
+    "anterior": 2922619.57,
+    "variacion": 0.05001966437937733,
+    "tickets": 429.0,
+    "ticketPromedio": 7153.398648018648,
+    "ayer": 321656.6
+   },
+   {
+    "sucursal": "Costanera",
+    "semana": 3081053.89,
+    "anterior": 2843955.32,
+    "variacion": 0.08336930201842985,
+    "tickets": 373.0,
+    "ticketPromedio": 8260.198096514745,
+    "ayer": 627967.8500000001
+   },
+   {
+    "sucursal": "Shopping",
+    "semana": 3611601.03,
+    "anterior": 3851639.73,
+    "variacion": -0.06232117145598148,
+    "tickets": 459.0,
+    "ticketPromedio": 7868.411830065359,
+    "ayer": 631150.6699999999
+   },
+   {
+    "sucursal": "Universidad",
+    "semana": 1721580.92,
+    "anterior": 1411062.33,
+    "variacion": 0.22006015141797453,
+    "tickets": 312.0,
+    "ticketPromedio": 5517.887564102564,
+    "ayer": 80259.70999999999
+   }
+  ],
+  "total": {
+   "sucursal": "Total",
+   "semana": 11483043.86,
+   "anterior": 11029276.95,
+   "tickets": 1573.0,
+   "ayer": 1661034.83,
+   "variacion": 0.04114203606066846,
+   "ticketPromedio": 7300.09145581691
+  },
+  "porDia": [
+   {
+    "fecha": "2026-11-23",
+    "valores": [
+     454348.92,
+     326013.2,
+     407420.26,
+     302649.39
+    ],
+    "total": 1490431.77
+   },
+   {
+    "fecha": "2026-11-24",
+    "valores": [
+     472088.69,
+     345938.1,
+     400166.14,
+     331722.89
+    ],
+    "total": 1549915.8199999998
+   },
+   {
+    "fecha": "2026-11-25",
+    "valores": [
+     481737.05999999994,
+     344117.49,
+     468579.86,
+     321712.15
+    ],
+    "total": 1616146.56
+   },
+   {
+    "fecha": "2026-11-26",
+    "valores": [
+     469582.4,
+     387640.85,
+     457089.25,
+     290374.44999999995
+    ],
+    "total": 1604686.95
+   },
+   {
+    "fecha": "2026-11-27",
+    "valores": [
+     504759.77,
+     473828.43,
+     544685.05,
+     270262.81
+    ],
+    "total": 1793536.06
+   },
+   {
+    "fecha": "2026-11-28",
+    "valores": [
+     364634.58,
+     575547.97,
+     702509.8,
+     124599.51999999999
+    ],
+    "total": 1767291.87
+   },
+   {
+    "fecha": "2026-11-29",
+    "valores": [
+     321656.6,
+     627967.8500000001,
+     631150.6699999999,
+     80259.70999999999
+    ],
+    "total": 1661034.83
+   }
+  ],
+  "ayer": 1661034.83,
+  "mismoDiaAnterior": 1593610.28,
+  "variacionAyer": 0.04230930914928588
+ },
+ "mail": {
+  "asunto": "Ventas del domingo 29/11: $ 1.661.035",
+  "html": "<div style=\"font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;max-width:620px\"><h2 style=\"color:#1F3864;margin:0 0 4px\">Ventas del domingo 29/11</h2><p style=\"margin:0 0 14px;color:#666\">Resumen automático de las 4 sucursales</p><p style=\"font-size:28px;font-weight:bold;color:#1F3864;margin:0\">$ 1.661.035</p><p style=\"margin:2px 0 18px;color:#548235\">+4,2 % contra el domingo 22/11</p><table style=\"border-collapse:collapse;width:100%;font-size:14px\"><tr style=\"background:#1F3864;color:#fff\"><th style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:left\">Sucursal</th><th style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">29/11</th><th style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">Últimos 7 días</th><th style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">vs. semana anterior</th></tr><tr><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;\">Centro</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">$ 321.657</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">$ 3.068.808</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;color:#548235\">+5,0 %</td></tr><tr><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;\">Costanera</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">$ 627.968</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">$ 3.081.054</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;color:#548235\">+8,3 %</td></tr><tr><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;\">Shopping</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">$ 631.151</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">$ 3.611.601</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;color:#C00000\">-6,2 %</td></tr><tr><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;\">Universidad</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">$ 80.260</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;\">$ 1.721.581</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;color:#548235\">+22,0 %</td></tr><tr><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;font-weight:bold;background:#DCE6F2;\">Total</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;font-weight:bold;background:#DCE6F2;\">$ 1.661.035</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;font-weight:bold;background:#DCE6F2;\">$ 11.483.044</td><td style=\"padding:6px 10px;border-bottom:1px solid #e3e3e3;text-align:right;white-space:nowrap;font-weight:bold;background:#DCE6F2;color:#548235\">+4,1 %</td></tr></table><p style=\"margin:18px 0 4px;font-weight:bold;color:#C00000\">Para revisar (2)</p><ul style=\"margin:0;padding-left:20px;font-size:14px\"><li>Duplicado · Shopping · 25/11: La fila 50 repite el turno Tarde de la fila 49; no se suma</li><li>Día sin cargar · Universidad · 18/11: No hay ventas cargadas ese día</li></ul><p style=\"margin:20px 0 0;font-size:13px;color:#666\">Detalle completo: <a href=\"https://docs.google.com/spreadsheets/d/ID-DE-TU-PLANILLA\">abrir la planilla</a></p></div>"
+ }
+}
